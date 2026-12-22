@@ -1,0 +1,1 @@
+const filter=document.querySelector("#lieu"); if(filter) filter.addEventListener("change",()=>{document.querySelectorAll(".gallery figure").forEach(f=>{f.hidden=!!filter.value&&!f.querySelector("figcaption").textContent.startsWith(filter.value);});});

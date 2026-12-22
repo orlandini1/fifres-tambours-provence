@@ -1,0 +1,3 @@
+SITE V0.2 — prototype local, non destiné à publication
+Décompresser toute l’archive puis ouvrir index.html.
+Les pages secondaires sont provisoires. Galerie : 8 entrées issues de la maquette, pas encore les 44 photos. Le JSON galerie est un inventaire, pas encore chargé dynamiquement. Agenda et archives JSON vides. Police Google Fonts distante comme dans la maquette ; hébergement local à faire. Version anglaise, contact et mentions légales à compléter. Navigation mobile : menu adaptatif sur plusieurs lignes, pas de hamburger à ce stade.
