@@ -172,3 +172,69 @@ jeu.
 
 Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de
 Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.
+
+## Le drapeau et sa garde
+
+Élément emblématique de notre identité visuelle, le drapeau de la formation reproduit aussi fidèlement que possible le drapeau d'ordonnance de l'ancien régiment de Provence.
+
+La croix blanche, caractéristique des drapeaux de l'infanterie royale française sous l'Ancien Régime, est associée à une composition de losanges rouges et noirs propre au régiment de Provence.
+
+L'écharpe blanche, traditionnellement appelée « cravate », reprend également un usage militaire remontant à la fin du XVIIe siècle. La seule adaptation volontaire concerne son inscription « La Miougrano de Fréjus », rappelant l'appartenance associative de la formation.
+
+Le mât du drapeau, réalisé par Paul Lyan, et les pertuisanes de sa garde, confectionnées par Grégory Lerda, témoignent également des savoir-faire artisanaux mis au service de la formation.
+
+## Des instruments et des savoir-faire
+
+### Le tambour français d’inspiration historique
+
+Les Fifres et Tambours du 1ᵉʳ Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.
+
+D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.
+
+Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.
+
+### Une esthétique d'inspiration historique
+
+Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.
+
+Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.
+
+### Un patrimoine instrumental restauré et enrichi
+
+Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.
+
+La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.
+
+### La rénovation
+
+Quatre tambours Cappelle et deux bachas ont été rénovés.
+
+### La fabrication
+
+Trois nouveaux tambours et deux tambours basses ont ensuite été fabriqués.
+
+### Un savoir-faire artisanal au service de la formation
+
+Charpentier-couvreur de métier, Grégory Lerda, d'abord tambour basse puis tambour au sein de la formation, a mis son savoir-faire professionnel au service de l'ensemble.
+
+Il a notamment réalisé les fûts en bois des trois nouveaux tambours et des deux nouveaux tambours basses. Il a également conçu et fabriqué une presse artisanale permettant la mise en tension des cordages.
+
+Son travail ne s'est pas limité aux instruments de musique, puisqu'il a aussi confectionné les pertuisanes qui équipent les gardes du drapeau.
+
+Par son investissement, son ingéniosité et ses compétences artisanales, Grégory a largement contribué à la construction de l'identité visuelle et instrumentale de la formation.
+
+### Les gestes et les savoir-faire
+
+## Légendes des photographies validées
+
+- Montage de la contre-partie du déclencheur
+- Perçage de l'évent par Grégory Lerda.
+- Mise en presse du tambour par Grégory Lerda, à l'aide de la presse artisanale qu'il a conçue et fabriquée.
+- Confection d'un œil cousu par Grégory Lerda.
+- Montage d'un tambour basse de type bachas par Paul Lyan.
+- Mise en peinture d'un cercle par Jérôme Orlandini.
+- Les quatre tambours Cappelle après rénovation.
+- Les trois nouveaux tambours après fabrication.
+- Montage d'une peau naturelle sur un tambour basse de type bachas par Paul Lyan, un savoir-faire traditionnel aujourd'hui peu répandu.
+- Détail de la fleur de lys ornant le sommet du mât du drapeau.
+- Paul Lyan présentant le mât du drapeau qu'il a réalisé.
