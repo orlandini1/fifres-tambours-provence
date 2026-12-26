@@ -11,3 +11,15 @@ Bandeaux : privilégier l'habit gris complet ; photos en gilet rouge sans veste 
 Origines : vidéos de la batterie-fanfare de la Bravade de Fréjus, puis demandes de prestations extérieures incompatibles avec l'usage des tenues de la Bravade. Recrutement parmi ces musiciens, dont plusieurs membres de La Miougrano. Choix du XVIIIe siècle pour le répertoire, les tenues et l'ancrage régional. Acquisition des uniformes et tricornes, rénovation et fabrication de tambours, adoption de fifres en si bémol, formation d'un pupitre de tambours basses et répétitions à Fréjus. Les textes existants validés font foi ; ne pas substituer ce résumé aux textes du site. L'accueil indique 2019 pour la fondation ; la date de première prestation officielle reste à confirmer.
 ## Direction artistique de Patrimoine
 Le responsable garde la maîtrise des textes et de l'iconographie. Il a accordé une liberté artistique pour une expérimentation graphique et interactive. Grande photo d'ouverture et encadré « Un héritage musical vivant » appréciés. Rechercher une navigation plus immersive, fluide et contemporaine, sans aspect figé ou scolaire, tout en préservant l'identité historique. Les effets doivent servir la lecture et non la gêner.
+
+## Orientations pour l’ensemble du site
+
+Patrimoine sert de laboratoire graphique et technique. Les essais sur cette page guideront les choix de typographie, de navigation, de mouvement et d’accessibilité à partager entre les pages. Chaque page conservera sa personnalité, adaptée à ses contenus. La validation d’un essai sur Patrimoine ne vaut pas décision de le généraliser.
+
+### Évolutions prévues, hors du périmètre de l’étape 3
+
+- **La formation** accueillera un trombinoscope des musiciens.
+- **Répertoire** proposera une bibliothèque d’enregistrements personnels mixés au format MP3.
+- Un lecteur audio permanent permettra de poursuivre une écoute lancée volontairement lors du passage d’une page à l’autre. Aucune lecture automatique. Prévoir sur ordinateur et smartphone une place distincte pour le lecteur et le bouton flottant du chapitre suivant. Les deux commandes devront rester accessibles sans se recouvrir ni masquer la lecture.
+- La démonstration pédagogique multipiste se limitera à un seul air ou extrait. Les autres pistes individuelles, les fichiers WAV originaux et les partitions des arrangements resteront privés et hors des ressources diffusées par le site.
+- Aucun bouton de téléchargement des enregistrements ne sera proposé. Les crédits et les droits seront mentionnés.
