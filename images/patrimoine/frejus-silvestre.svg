@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="agrandissement" viewBox="0 14 10540 2756" role="img" aria-labelledby="titre description">
+  <title id="titre">Fréjus vers 1650, Israël Silvestre</title>
+  <desc id="description">La mer et les vestiges de l’aqueduc à gauche, la ville fortifiée et un grand arbre à droite. Assemblage des deux gravures du Rijksmuseum.</desc>
+  <!-- Sans script, le lien direct ouvre le panorama à la hauteur de la fenêtre. -->
+  <style>svg:target { width: calc(100vh * 10540 / 2756); height: 100vh; }</style>
+  <!-- Les deux JPEG restent intacts. Les traits horizontaux des cadres gravés
+       se trouvent aux ordonnées 90 et 2469 à gauche, 101 et 2498 à droite. -->
+  <clipPath id="cadre"><rect y="14" width="10540" height="2756"/></clipPath>
+  <g clip-path="url(#cadre)">
+    <image href="frejus-silvestre-aqueduc.jpg" width="5308" height="2860" transform="translate(0 10.32) scale(1.007566)"/>
+    <g transform="translate(5122 0)">
+      <!-- Suivre le bord intérieur du cadre sans retoucher les traits gravés. -->
+      <clipPath id="bord"><path d="M134 0 L134 101 138 700 143 1400 145 1850 140 2498 134 2778 V2868 H5418 V0 Z"/></clipPath>
+      <image href="frejus-silvestre-ville.jpg" width="5418" height="2868" clip-path="url(#bord)"/>
+    </g>
+  </g>
+</svg>

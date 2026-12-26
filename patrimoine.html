@@ -403,6 +403,285 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
     .design-v2 .pat-arrival { animation: pat-entree .5s ease-out; }
 }
 
+/* Les deux feuilles sont assemblées dans un seul document SVG local. */
+.design-v2 #frejus .frejus-panorama {
+    grid-column: 1 / -1;
+    margin: 0 calc(-1 * clamp(22px, 5vw, 76px)) clamp(30px, 4vw, 56px);
+}
+#frejus .frejus-sheet { position: relative; background: #e7dcc8; }
+#frejus iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 10540 / 2756;
+    border: 0;
+    pointer-events: none;
+}
+#frejus .frejus-sheet a {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    cursor: zoom-in;
+    text-decoration: none;
+}
+#frejus .frejus-sheet a:focus-visible { outline: 3px solid #741e27; outline-offset: -3px; }
+#frejus .frejus-sheet span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #591820;
+    color: #fff8e9;
+    font: bold 14px/1.3 Arial, sans-serif;
+    padding: 12px 18px;
+    border-radius: 24px;
+    margin-right: clamp(16px, 4vw, 64px);
+    transform: translateY(calc(100% + 10px));
+    box-shadow: 0 2px 8px #24141330;
+}
+#frejus .frejus-sheet a:hover span { background: #741e27; }
+.design-v2 #frejus .frejus-panorama figcaption {
+    padding: 0 210px 0 clamp(22px, 5vw, 76px);
+    margin: 18px auto 0;
+    color: #504535;
+    text-align: left;
+}
+@media (max-width: 760px) {
+    #frejus .frejus-sheet a { justify-content: center; }
+    #frejus .frejus-sheet span { margin-right: 0; }
+    .design-v2 #frejus .frejus-panorama figcaption {
+        padding: 0 18px;
+        margin-top: 64px;
+        text-align: center;
+        text-wrap: balance;
+    }
+}
+#frejus .frejus-panorama a, #frejus .frejus-source a { text-decoration: underline; text-underline-offset: .2em; color: #741e27; }
+#frejus .frejus-panorama cite { font: italic 21px 'Cormorant Garamond', Georgia, serif; color: #591820; }
+html:has(#frejus-zoom[open]) { overflow: hidden; }
+body:has(#frejus-zoom[open]) .pat-next { visibility: hidden; }
+#frejus-zoom[open] {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 12px;
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    border: 0;
+    margin: 0;
+    padding: max(10px, env(safe-area-inset-top)) 0 max(10px, env(safe-area-inset-bottom));
+    background: #231b1a;
+    color: #fff8e9;
+}
+#frejus-zoom::backdrop { background: #231b1a; }
+#frejus-zoom .frejus-tools { display: flex; padding-inline: 8px; gap: 6px; justify-content: center; }
+#frejus-zoom button {
+    border: 1px solid #ad9058;
+    border-radius: 24px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 12px;
+    color: inherit;
+    background: transparent;
+    font: 14px Arial, sans-serif;
+    cursor: pointer;
+}
+#frejus-zoom button:is(.zoom-out, .zoom-in) { font-size: 22px; }
+#frejus-zoom button[aria-disabled="true"] { opacity: .5; cursor: default; }
+#frejus-zoom .zoom-close { background: #f8f5ed; color: #591820; }
+#frejus-zoom .frejus-stage {
+    display: flex;
+    min-width: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    cursor: grab;
+}
+#frejus-zoom .frejus-stage:active { cursor: grabbing; }
+#frejus-zoom .frejus-stage:focus-visible { outline: 2px solid #ad9058; outline-offset: -2px; }
+#frejus-zoom iframe { flex: none; margin: auto; align-self: flex-start; max-width: none; }
+#frejus-zoom p { text-align: center; font-size: 14px; padding: 0 12px; margin: 0; }
+
+/* Fréjus — les notices se lisent à la suite sans JavaScript. */
+.design-v2 #frejus { padding-top: clamp(42px, 5vw, 70px); }
+.design-v2 #frejus > .eyebrow { justify-content: center; }
+.design-v2 #frejus > h2 {
+    margin: 0 auto clamp(24px, 3vw, 36px);
+    max-width: 26ch;
+    font-size: clamp(36px, 5vw, 68px);
+    text-align: center;
+}
+#frejus .frejus-timeline {
+    grid-column: 1 / -1;
+    min-width: 0;
+    margin-bottom: clamp(38px, 6vw, 80px);
+}
+#frejus .frejus-controls, #frejus .frejus-dates {
+    display: flex;
+    align-items: center;
+}
+#frejus .frejus-controls { gap: clamp(4px, 1vw, 16px); margin-bottom: 20px; }
+#frejus .frejus-controls button {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    color: #591820;
+    background: transparent;
+    border-radius: 50%;
+    border: 1px solid #ad9058;
+    font-size: 23px;
+    cursor: pointer;
+}
+#frejus .frejus-controls button:hover { color: #fff8e9; background: #741e27; }
+#frejus .frejus-controls button[aria-disabled="true"] {
+    opacity: .48;
+    background: transparent;
+    color: #591820;
+    cursor: default;
+}
+#frejus .frejus-dates {
+    flex: 1;
+    scroll-margin-top: 85px;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #ad9058 transparent;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+}
+#frejus .frejus-dates a {
+    flex: 1 0 auto;
+    position: relative;
+    padding: 8px 13px 32px;
+    color: #62503c;
+    font: 600 18px/1.35 'Cormorant Garamond', Georgia, serif;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    scroll-snap-align: center;
+}
+#frejus .frejus-dates a::before, #frejus .frejus-dates a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 14px;
+    height: 2px;
+    background: #ad9058;
+}
+#frejus .frejus-dates a::after {
+    width: 10px;
+    height: 10px;
+    bottom: 9px;
+    margin: auto;
+    border: 1px solid #795622;
+    border-radius: 50%;
+    background: #eae2d2;
+}
+#frejus .frejus-dates a:is(:hover, [aria-selected="true"]) { color: #741e27; }
+#frejus .frejus-dates a[aria-selected="true"]::after {
+    background: #741e27;
+    box-shadow: 0 0 0 3px #eae2d2, 0 0 0 4px #ad9058;
+}
+#frejus .frejus-timeline :focus-visible, #frejus .frejus-source a:focus-visible {
+    outline: 2px solid #741e27;
+    outline-offset: 3px;
+}
+#frejus .frejus-dates a:focus-visible { outline-offset: -2px; }
+#frejus .frejus-dates[role="navigation"] { flex-wrap: wrap; }
+#frejus .frejus-records article {
+    scroll-margin-top: 85px;
+    background: #f8f5ed;
+    border-top: 2px solid #ad9058;
+    padding: clamp(22px, 4vw, 52px);
+}
+#frejus .frejus-records article:not([role]) + article { margin-top: 18px; }
+#frejus .frejus-records p { margin: 12px 0 0; max-width: 76ch; }
+#frejus .frejus-records h3 { margin: 22px 0 0; max-width: 35ch; text-wrap: pretty; }
+#frejus .frejus-records .record-date {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 18px;
+    margin: 0;
+    color: #741e27;
+    font: 500 clamp(32px, 4vw, 54px)/1.1 'Cormorant Garamond', Georgia, serif;
+}
+#frejus .record-date a { color: inherit; text-decoration: underline; text-underline-offset: .25em; }
+#frejus .record-date span {
+    font: bold 12px/1.5 Arial, sans-serif;
+    color: #795622;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    border-left: 1px solid #ad9058;
+    padding-left: 14px;
+}
+#frejus .frejus-account { display: grid; gap: 24px; align-items: center; }
+#frejus .frejus-account h3 span { white-space: nowrap; }
+#frejus table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+#frejus :is(th, td) { padding: 8px; text-align: center; border-bottom: 1px solid #d6c6a9; }
+#frejus th:first-child { text-align: left; }
+#frejus tbody th { font-weight: normal; }
+#frejus thead { color: #795622; }
+#frejus tfoot { background: #591820; color: #fff8e9; font-weight: bold; }
+#frejus .frejus-records .frejus-continuity {
+    border-left: 2px solid #ad9058;
+    padding-left: clamp(14px, 2vw, 28px);
+    margin-top: 32px;
+    max-width: none;
+    font: 500 clamp(20px, 1.8vw, 25px)/1.42 'Cormorant Garamond', Georgia, serif;
+    color: #591820;
+}
+#frejus .frejus-source h3 { margin: 0; }
+#frejus .frejus-source p { color: #62584a; }
+@media (min-width: 960px) {
+    .design-v2 #frejus { grid-template-rows: auto; column-gap: 5%; }
+    .design-v2 #frejus .editorial-body { grid-area: auto; }
+    .design-v2 #frejus > :is(h2, .eyebrow) { grid-column: 1 / -1; }
+    #frejus .frejus-account { grid-template-columns: 1.25fr 1fr; gap: 7%; }
+}
+@media (max-width: 959px) {
+    #frejus .frejus-source { margin-bottom: 32px; }
+}
+@media (max-width: 1199px) {
+    #frejus .frejus-dates[role="tablist"] {
+        --slots: 7;
+        align-items: stretch;
+        scroll-snap-type: x mandatory;
+    }
+    #frejus .frejus-dates[role="tablist"] a {
+        display: grid;
+        place-items: center;
+        flex: 0 0 calc(100% / var(--slots));
+        padding-inline: 2px;
+        white-space: normal;
+        font-size: 16px;
+    }
+}
+@media (max-width: 900px) {
+    #frejus .frejus-dates[role="tablist"] { --slots: 5; }
+}
+@media (max-width: 650px) {
+    #frejus .frejus-dates[role="tablist"] { --slots: 3; }
+}
+@media (max-width: 480px) {
+    #frejus .frejus-controls { margin-inline: -12px; }
+    #frejus .frejus-controls button { font-size: 20px; }
+    #frejus .frejus-dates[role="tablist"] a { font-size: 15px; }
+    #frejus .record-date span { font-size: 11px; letter-spacing: .05em; }
+    #frejus .frejus-records article { margin-inline: -12px; padding: 22px 14px; }
+    #frejus table { font-size: 14px; }
+    #frejus :is(th, td) { padding: 8px 4px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    #frejus .frejus-dates a::after { transition: background-color .2s, box-shadow .2s; }
+    #frejus [role="tabpanel"]:not([hidden]) { animation: pat-entree .28s ease-out; }
+}
+
 /* Raccourci de lecture après le sommaire dans l'ordre de tabulation. */
 .design-v2 .pat-section :is(a, button, summary) { scroll-margin-bottom: 100px; }
 .design-v2 .pat-next:not([hidden]) {
@@ -471,7 +750,113 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 <section id="drapeau" class="pat-section"><p class="eyebrow">02 · Les emblèmes</p><h2>Le drapeau et sa garde</h2><div class="flag-feature"><figure><a href="images/patrimoine/drapeau-garde.webp" target="_blank" rel="noopener"><img src="images/patrimoine/drapeau-garde.webp" alt="Le drapeau déployé avec sa garde." width="785" height="1200" loading="lazy"></a><figcaption>Le drapeau déployé avec sa garde.</figcaption></figure><div><p>Élément emblématique de notre identité visuelle, le drapeau de la formation reproduit aussi fidèlement que possible le drapeau d'ordonnance de l'ancien régiment de Provence.</p><p>La croix blanche, caractéristique des drapeaux de l'infanterie royale française sous l'Ancien Régime, est associée à une composition de losanges rouges et noirs propre au régiment de Provence.</p><p>L'écharpe blanche, traditionnellement appelée « cravate », reprend également un usage militaire remontant à la fin du XVIIe siècle. La seule adaptation volontaire concerne son inscription « La Miougrano de Fréjus », rappelant l'appartenance associative de la formation.</p><p>Le mât du drapeau, réalisé par Paul Lyan, et les pertuisanes de sa garde, confectionnées par Grégory Lerda, témoignent également des savoir-faire artisanaux mis au service de la formation.</p></div></div><div class="flag-artisans explore-gallery" data-gallery aria-label="Les artisans du drapeau"><figure><a href="images/patrimoine/paul-lyan-mat.webp" target="_blank" rel="noopener"><img src="images/patrimoine/paul-lyan-mat.webp" alt="Paul Lyan présentant le mât du drapeau qu'il a réalisé." width="675" height="1200" loading="lazy"></a><figcaption>Paul Lyan présentant le mât du drapeau qu'il a réalisé.</figcaption></figure><figure><a href="images/patrimoine/fleur-de-lys.webp" target="_blank" rel="noopener"><img src="images/patrimoine/fleur-de-lys.webp" alt="Détail de la fleur de lys ornant le sommet du mât du drapeau." width="1200" height="1195" loading="lazy"></a><figcaption>Détail de la fleur de lys ornant le sommet du mât du drapeau.</figcaption></figure><figure><a href="images/patrimoine/pertuisanes.webp" target="_blank" rel="noopener"><img src="images/patrimoine/pertuisanes.webp" alt="Les pertuisanes confectionnées par Grégory Lerda." width="839" height="1200" loading="lazy"></a><figcaption>Les pertuisanes confectionnées par Grégory Lerda.</figcaption></figure></div></section>
 <section id="tenue" class="pat-section"><p class="eyebrow">03 · L'identité visuelle</p><h2>Une tenue d'inspiration historique</h2><div class="tenue-layout"><div><p>La tenue des Fifres et Tambours du 1er Régiment de Provence s'inspire des uniformes de l'infanterie française du premier tiers du XVIIIᵉ siècle, et plus particulièrement de ceux du régiment de Provence.</p><p>Fruit d'importantes recherches historiques menées lors de la création de la formation, elle résulte également de choix artistiques assumés. Si elle reprend les principales caractéristiques vestimentaires de cette époque, elle ne prétend pas en constituer une reconstitution à l'identique.</p><p>Le choix d'une tenue commune aux fifres et aux tambours, alors que ces derniers portaient historiquement la livrée du roi au sein du régiment de Provence, répond à la volonté de donner à l'ensemble une identité visuelle propre et une unité esthétique.</p><p>Au-delà de la fidélité historique, la volonté première de la formation est de développer une identité visuelle et sonore qui lui soit propre, en associant patrimoine historique, tradition musicale et liberté artistique.</p></div><figure><a href="images/patrimoine/tenue-colmars.webp" target="_blank" rel="noopener"><img src="images/patrimoine/tenue-colmars.webp" alt="Un tambour et une fifre en tenue complète à Colmars-les-Alpes." width="1000" height="1333" loading="lazy"></a><figcaption>Fifre et tambour en tenue complète à Colmars-les-Alpes.</figcaption></figure></div></section>
 <section id="musique" class="pat-section"><p class="eyebrow">04 · L'héritage musical</p><h2>Les fifres et tambours sous l'Ancien Régime</h2><details class="explore" open><summary><h3>Des origines militaires</h3></summary><div class="explore-content"><div class="hist-split"><figure><a href="images/patrimoine/arbeau.jpg" target="_blank" rel="noopener"><img src="images/patrimoine/arbeau.jpg" alt="Thoinot Arbeau, Orchésographie (première édition : 1589)." width="553" height="630" loading="lazy"></a><figcaption>Thoinot Arbeau, Orchésographie (première édition : 1589).</figcaption></figure><div><p>Sous l'influence des troupes suisses, l'usage du fifre et du tambour se développe dans les armées européennes à la fin du Moyen Âge et au début de la Renaissance.</p><p>En France, leur présence est attestée dès le début du XVIᵉ siècle. En 1534, François Ier prévoit leur rémunération lors de la réorganisation de son infanterie.</p><p>Instrument d'ordonnance, le tambour permet, par ses différentes batteries, de transmettre les ordres, de rythmer les déplacements et de ponctuer la vie militaire. Le fifre, petite flûte traversière au timbre aigu, apporte une dimension mélodique à certaines de ces batteries.</p><p>En 1683, sous le règne de Louis XIV, les effectifs sont limités à un tambour par compagnie et à un fifre par régiment d'infanterie française.</p></div></div></div></details><details class="explore" ><summary><h3>Un précieux patrimoine musical</h3></summary><div class="explore-content"><div class="hist-split hist-reverse"><div><p>Plusieurs ouvrages anciens témoignent de la richesse de ce patrimoine. Dès 1589, Thoinot Arbeau présente dans son Orchésographie des batteries de tambour militaire. En 1636, Marin Mersenne en décrit plusieurs dans son Harmonie universelle.</p><p>Sous le règne de Louis XIV, André Danican Philidor, garde de la bibliothèque de musique du roi, rassemble dans son célèbre recueil de 1705 de nombreuses marches et batteries de tambour françaises et étrangères, accompagnées d'airs de fifre et de hautbois. Parmi ces compositions figurent notamment des œuvres de Jean-Baptiste Lully.</p><p>Ces sources constituent aujourd'hui de précieux témoignages du patrimoine musical de l'Ancien Régime.</p></div><figure><a href="images/patrimoine/philidor.jpg" target="_blank" rel="noopener"><img class="philidor-crop" src="images/patrimoine/philidor.jpg" alt="Recueil de Philidor (1705), extrait des marches et batteries de tambour." width="580" height="935" loading="lazy"></a><figcaption>Recueil de Philidor (1705), extrait des marches et batteries de tambour.</figcaption></figure></div></div></details><details class="explore" ><summary><h3>Le tambour au service de la tactique militaire</h3></summary><div class="explore-content"><div class="hist-split hist-tactics"><figure><a href="images/patrimoine/marbot.webp" target="_blank" rel="noopener"><img src="images/patrimoine/marbot.webp" alt="Tambour et fifre de l’infanterie française en 1757. Alfred de Marbot, Uniformes Louis XV, planche 177." width="460" height="461" loading="lazy"></a><figcaption>Tambour et fifre de l’infanterie française en 1757. Alfred de Marbot, Uniformes Louis XV, planche 177.</figcaption></figure><div><p>Élaborée sous l'impulsion de Bombelles, l'Instruction pour les tambours de 1754 marque une étape majeure dans l'histoire du tambour militaire français. Elle définit les principes techniques de l'instrument, uniformise les batteries d'ordonnance et fixe les cadences du pas ordinaire à 60 pas par minute et du pas redoublé à 120 pas par minute.</p><p>Pour diffuser ces nouvelles pratiques, 112 tambours reçoivent une instruction commune pendant deux mois à l'hôtel des Invalides, avant d'être passés en revue par Louis XV à Versailles, le 1ᵉʳ décembre 1754.</p><p>En 1756, Caro, premier tambour de la première compagnie des Mousquetaires du Roi, présente dans ses Principes pour les tambours une technique instrumentale particulièrement élaborée.</p><div class="lirou-detail"><figure><a href="images/patrimoine/lirou.webp" target="_blank" rel="noopener"><img src="images/patrimoine/lirou.webp" alt="Jean-François de Lirou, compositeur de la Marche tactique (1767). Source : Wikipédia." width="377" height="448" loading="lazy"></a><figcaption>Jean-François de Lirou, compositeur de la Marche tactique (1767). Source : Wikipédia.</figcaption></figure><p>En 1767, le chevalier de Lirou, officier de la deuxième compagnie des Mousquetaires du Roi, compose sa Marche tactique à partir des batteries d'ordonnance de 1754. Exécutée devant Louis XV sur la plaine des Sablons, cette œuvre associe tambours et instruments à vent pour accompagner les déplacements et les exercices militaires.</p></div></div></div><div class="hist-docs explore-gallery" data-gallery aria-label="Documents historiques"><figure><a href="images/patrimoine/instruction.jpg" target="_blank" rel="noopener"><img src="images/patrimoine/instruction.jpg" alt="Instruction pour les tambours (1754), principes techniques." width="965" height="413" loading="lazy"></a><figcaption>Instruction pour les tambours (1754), principes techniques.</figcaption></figure><figure><a href="images/patrimoine/caro.jpg" target="_blank" rel="noopener"><img src="images/patrimoine/caro.jpg" alt="Caro, Principes pour les tambours, manuscrit (1756)." width="931" height="663" loading="lazy"></a><figcaption>Caro, Principes pour les tambours, manuscrit (1756).</figcaption></figure></div></div></details><div class="heritage-conclusion"><h3 id="heritage-vivant">Un héritage musical vivant</h3><p>Au-delà de leurs fonctions militaires, les fifres et les tambours occupent également une place dans les traditions populaires, les fêtes, les cérémonies et les processions.</p><p>En Provence, ces instruments constituent aujourd'hui encore une composante du patrimoine musical de plusieurs communautés, notamment à travers la tradition des bravades.</p><p>C'est à la croisée de ces héritages militaires et populaires que s'inscrivent les Fifres et Tambours du 1ᵉʳ Régiment de Provence, associant patrimoine historique, tradition musicale et liberté artistique.</p></div></section>
-<section id="frejus" class="pat-section"><p class="eyebrow">05 · Le patrimoine fréjusien</p><h2>Les fifres et tambours à Fréjus à travers les siècles</h2><div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Une tradition attestée dès le XVIᵉ siècle</h3></summary><div class="explore-content"><p>Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la cité.</p><p>Dès 1541, la communauté rémunère un tambour de guerre au service de la ville. Le 8 avril 1543, une délibération municipale mentionne le versement de gages à un « taborin et fiffre ».</p><p>Au cours du XVIᵉ siècle, plusieurs délibérations attestent l'utilisation du tambour pour le recrutement et le rassemblement des hommes en armes.</p></div></details><details class="editorial-unit explore"><summary><h3>Au service de la communauté</h3></summary><div class="explore-content"><p>À la fin du XVIIᵉ siècle et au début du XVIIIᵉ siècle, les archives mentionnent également les tambours de la garde de la ville et de la milice fréjusienne.</p><p>En 1721, durant la période de la grande peste de Provence, la communauté rémunère un tambour chargé de battre la relève des postes de garde de la porte Saint-François.</p></div></details><details class="editorial-unit explore"><summary><h3>Les fifres et tambours dans la tradition des bravades</h3></summary><div class="explore-content"><p>En 1783, à l'occasion de la fête de saint François de Paule, les délibérations municipales prévoient la participation de cinquante fusiliers à la procession, ainsi que la rémunération de quatre tambours avec leurs fifres. À cette occasion, la communauté renouvelle également le vœu formulé en 1720.</p><p>Ce témoignage atteste la présence des fifres et tambours au sein de la Bravade de Fréjus dès le XVIIIᵉ siècle.</p><p>Aujourd'hui, les Fifres et Tambours du 1ᵉʳ Régiment de Provence contribuent à faire vivre un patrimoine musical dont les archives fréjusiennes témoignent depuis près de cinq siècles.</p></div></details></div></section><section id="instruments" class="pat-section"><p class="eyebrow">06 · Les instruments</p><h2>Des instruments et des savoir-faire</h2><div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Le fifre, une identité sonore singulière</h3></summary><div class="explore-content"><p>Le fifre est une petite flûte traversière sans clés, traditionnellement percée de six trous de jeu, voire de sept dans certaines régions, notamment dans le pays niçois et le Sud-Ouest de la France. Sa sonorité caractéristique est traditionnellement associée au tambour, aussi bien dans les musiques militaires que dans les traditions populaires.</p><p>Si la plupart des formations françaises actuelles utilisent des fifres en mi bémol, les Fifres et Tambours du 1ᵉʳ Régiment de Provence se distinguent par l'utilisation de fifres en si bémol.</p><p>Ce choix instrumental s'inscrit dans une démarche entreprise à Fréjus dès 2009. Il répond à des exigences de qualité instrumentale, mais également à une recherche esthétique privilégiant une sonorité moins stridente, plus chaleureuse et offrant de belles possibilités d'expression musicale.</p></div></details><details class="editorial-unit explore"><summary><h3>Des instruments de qualité</h3></summary><div class="explore-content"><p>Le modèle de référence de la formation est le fifre à six trous.</p><p>Certains musiciens utilisent également des modèles de facture plus élaborée, à six ou même à dix trous. Ces derniers facilitent notamment l'exécution de certaines notes chromatiques et élargissent les possibilités de jeu.</p><p>Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.</p></div></details><details class="editorial-unit explore"><summary><h3>Le tambour français d’inspiration historique</h3></summary><div class="explore-content"><p>Les Fifres et Tambours du 1<sup>er</sup> Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.</p><p>D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.</p><p>Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.</p></div></details><details class="editorial-unit explore"><summary><h3>Une esthétique d'inspiration historique</h3></summary><div class="explore-content"><p>Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.</p><p>Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.</p></div></details><details class="editorial-unit explore"><summary><h3>Un patrimoine instrumental restauré et enrichi</h3></summary><div class="explore-content"><p>Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.</p><p>La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.</p></div></details><div class="pat-split"><div><h3>La rénovation</h3><p>Quatre tambours Cappelle et deux bachas ont été rénovés.</p><figure class="pat-placeholder">Les quatre tambours Cappelle après rénovation</figure></div><div><h3>La fabrication</h3><p>Trois nouveaux tambours et deux tambours basses ont ensuite été fabriqués.</p><figure class="pat-placeholder">Les trois nouveaux tambours terminés</figure></div></div><div class="pat-artisan"><div><h3>Un savoir-faire artisanal au service de la formation</h3><p>Charpentier-couvreur de métier, Grégory Lerda, d'abord tambour basse puis tambour au sein de la formation, a mis son savoir-faire professionnel au service de l'ensemble.</p><p>Il a notamment réalisé les fûts en bois des trois nouveaux tambours et des deux nouveaux tambours basses. Il a également conçu et fabriqué une presse artisanale permettant la mise en tension des cordages.</p><p>Son travail ne s'est pas limité aux instruments de musique, puisqu'il a aussi confectionné les pertuisanes qui équipent les gardes du drapeau.</p><p>Par son investissement, son ingéniosité et ses compétences artisanales, Grégory a largement contribué à la construction de l'identité visuelle et instrumentale de la formation.</p></div><figure class="pat-placeholder">Grégory Lerda et sa presse artisanale</figure></div><h3>Les gestes et les savoir-faire</h3><div class="pat-mosaic"><figure class="pat-placeholder">Montage de la contre-partie du déclencheur</figure><figure class="pat-placeholder">Perçage de l'évent par Grégory Lerda</figure><figure class="pat-placeholder">Confection d'un œil cousu par Grégory Lerda</figure><figure class="pat-placeholder">Montage d'une peau naturelle sur un tambour basse de type bachas par Paul Lyan, un savoir-faire traditionnel aujourd'hui peu répandu.</figure><figure class="pat-placeholder">Montage d'un tambour basse de type bachas par Paul Lyan</figure><figure class="pat-placeholder">Mise en peinture d'un cercle par Jérôme Orlandini</figure></div></div></section>
+<section id="frejus" class="pat-section"><p class="eyebrow">05 · Le patrimoine fréjusien</p><h2>Les fifres et tambours à Fréjus à travers les siècles</h2>
+<figure class="frejus-panorama">
+    <div class="frejus-sheet">
+        <iframe src="images/patrimoine/frejus-silvestre.svg" title="Fréjus, de l’aqueduc à la ville fortifiée" loading="lazy" aria-hidden="true" tabindex="-1"></iframe>
+        <a href="images/patrimoine/frejus-silvestre.svg#agrandissement" aria-label="Agrandir le panorama de Fréjus, de la mer et de l’aqueduc à gauche jusqu’à la ville fortifiée à droite">
+            <span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M6 10h8m-4-4v8"/></svg>Agrandir</span>
+        </a>
+    </div>
+    <figcaption><cite>Fréjus vers 1650</cite>, Israël Silvestre. Assemblage numérique de deux gravures du Rijksmuseum
+        (<a href="https://id.rijksmuseum.nl/200255468">partie gauche</a> et <a href="https://id.rijksmuseum.nl/200255467">partie droite</a>).
+    </figcaption>
+</figure>
+<dialog id="frejus-zoom" aria-label="Fréjus vers 1650, panorama d’Israël Silvestre">
+    <div class="frejus-tools">
+        <button type="button" class="zoom-out" aria-label="Réduire">−</button>
+        <button type="button" class="zoom-fit">Vue entière</button>
+        <button type="button" class="zoom-in" aria-label="Agrandir">+</button>
+        <button type="button" class="zoom-close" aria-label="Fermer le panorama" autofocus>Fermer ×</button>
+    </div>
+    <div class="frejus-stage" tabindex="0" role="region" aria-label="Parcourir la gravure avec les flèches du clavier ou par glissement"></div>
+    <p>Fréjus vers 1650 · Israël Silvestre · Rijksmuseum</p>
+</dialog>
+<div class="frejus-timeline" role="region" aria-label="Chronologie des archives de Fréjus">
+    <div class="frejus-controls">
+        <button type="button" class="earlier" aria-label="Date précédente" hidden>←</button>
+        <div class="frejus-dates" role="navigation" aria-label="Dates des témoignages">
+            <a href="#frejus-1541">1541</a>
+            <a href="#frejus-1543">8 avril 1543</a>
+            <a href="#frejus-1676">1676–1677</a>
+            <a href="#frejus-1687">1687–1688</a>
+            <a href="#frejus-1715">1715–1716</a>
+            <a href="#frejus-1721">1721</a>
+            <a href="#frejus-1753">1753–1754</a>
+            <a href="#frejus-1754">1754–1755</a>
+            <a href="#frejus-1783">1783</a>
+        </div>
+        <button type="button" class="later" aria-label="Date suivante" hidden>→</button>
+    </div>
+    <div class="frejus-records">
+        <article id="frejus-1541">
+            <p class="record-date">1541 <span>Archives municipales</span></p>
+            <h3>Un tambour au service de la ville</h3>
+            <p>La communauté de Fréjus rémunère un tambour de guerre.</p>
+        </article>
+        <article id="frejus-1543">
+            <p class="record-date">8 avril 1543 <span>Délibération municipale</span></p>
+            <h3>« Taborin et fiffre »</h3>
+            <p>Ces mots figurent dans une délibération qui mentionne le versement de gages. Au XVIᵉ siècle, le tambour sert notamment à recruter et à rassembler les hommes en armes.</p>
+        </article>
+        <article id="frejus-1676">
+            <p class="record-date">1676–1677 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf#page=112" aria-label="CC 141, page 99 de l’inventaire (PDF)">CC 141 · p. 99</a></span></p>
+            <h3>Dix musiciens pour accueillir le nouvel évêque</h3>
+            <p>Dix musiciens participent à l’accueil du nouvel évêque de Fréjus. Certains viennent de Roquebrune, de Flayosc, de Fayence et de Trans.</p>
+        </article>
+        <article id="frejus-1687">
+            <p class="record-date">1687–1688 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf#page=117" aria-label="CC 151, page 104 de l’inventaire (PDF)">CC 151 · p. 104</a></span></p>
+            <h3>La convalescence de Louis XIV</h3>
+            <p>Cinq fifres et tambours participent pendant deux jours aux réjouissances célébrant la convalescence de Louis XIV.</p>
+            <h3>Le passage de la comtesse de Melgar</h3>
+            <p>Deux tambours et un fifre sont rémunérés pendant quatre jours à l’occasion de son passage.</p>
+        </article>
+        <article id="frejus-1715">
+            <div class="frejus-account">
+                <div>
+                    <p class="record-date">1715–1716 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf#page=137" aria-label="CC 179, page 124 de l’inventaire (PDF)">CC 179 · p. 124</a></span></p>
+                    <h3>L’accueil de l’évêque <span>Pierre-Joseph</span> de Castellane</h3>
+                    <p>Treize musiciens viennent de quatre communes extérieures à Fréjus pour accueillir l’évêque. Ce total ne comprend pas les tambours mentionnés séparément dans les comptes.</p>
+                </div>
+                <table aria-label="Musiciens des quatre communes extérieures à Fréjus, CC 179">
+                    <thead><tr><th scope="col">Commune</th><th scope="col">Fifres</th><th scope="col">Tambours</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Callas</th><td>2</td><td>2</td></tr>
+                        <tr><th scope="row">Grasse</th><td>2</td><td>2</td></tr>
+                        <tr><th scope="row">Roquebrune</th><td>1</td><td>0</td></tr>
+                        <tr><th scope="row">Callian</th><td>2</td><td>2</td></tr>
+                    </tbody>
+                    <tfoot><tr><th scope="row">Total</th><td>7</td><td>6</td></tr></tfoot>
+                </table>
+            </div>
+            <p class="frejus-continuity">Il est particulièrement remarquable de constater que trois des communes mentionnées dans ces archives — Callas, Roquebrune-sur-Argens et Callian — accueillent aujourd'hui encore des bravadeurs fréjusiens à l'occasion de leurs fêtes traditionnelles, notamment celles communément appelées “petites bravades”. À trois siècles de distance, ces échanges témoignent de la vitalité d'un patrimoine partagé entre les communautés provençales.</p>
+        </article>
+        <article id="frejus-1721">
+            <p class="record-date">1721 <span>Archives municipales</span></p>
+            <h3>La relève à la porte Saint-François</h3>
+            <p>Pendant la grande peste de Provence, la communauté rémunère un tambour pour battre la relève des postes de garde de la porte Saint-François.</p>
+        </article>
+        <article id="frejus-1753">
+            <p class="record-date">1753–1754 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf#page=162" aria-label="CC 217, page 149–150 de l’inventaire (PDF)">CC 217 · p. 149–150</a></span></p>
+            <h3>Une bravade pour le passage de l’Infante et du duc de Villars</h3>
+            <p>Les fifres et tambours participent aux festivités, qui comprennent une bravade.</p>
+        </article>
+        <article id="frejus-1754">
+            <p class="record-date">1754–1755 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf#page=163" aria-label="CC 218, page 150–151 de l’inventaire (PDF)">CC 218 · p. 150–151</a></span></p>
+            <h3>Le rassemblement de la garde bourgeoise</h3>
+            <p>À l’occasion du passage du duc de Penthièvre, un fifre et deux tambours sont chargés de rassembler la garde bourgeoise.</p>
+        </article>
+        <article id="frejus-1783">
+            <p class="record-date">1783 <span>Délibérations municipales</span></p>
+            <h3>La fête de saint François de Paule</h3>
+            <p>La communauté prévoit cinquante fusiliers pour la procession et la rémunération de quatre tambours avec leurs fifres. Elle renouvelle le vœu formulé en 1720.</p>
+        </article>
+    </div>
+</div>
+<aside class="frejus-source"><h3>Les comptes communaux</h3>
+    <p><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf">Inventaire sommaire des archives communales de Fréjus antérieures à 1790</a>, dit d’Anthoine, série CC (PDF).</p>
+</aside>
+<div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Une tradition attestée dès le XVIᵉ siècle</h3></summary><div class="explore-content"><p>Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la cité.</p><p>Dès 1541, la communauté rémunère un tambour de guerre au service de la ville. Le 8 avril 1543, une délibération municipale mentionne le versement de gages à un « taborin et fiffre ».</p><p>Au cours du XVIᵉ siècle, plusieurs délibérations attestent l'utilisation du tambour pour le recrutement et le rassemblement des hommes en armes.</p></div></details><details class="editorial-unit explore"><summary><h3>Au service de la communauté</h3></summary><div class="explore-content"><p>À la fin du XVIIᵉ siècle et au début du XVIIIᵉ siècle, les archives mentionnent également les tambours de la garde de la ville et de la milice fréjusienne.</p><p>En 1721, durant la période de la grande peste de Provence, la communauté rémunère un tambour chargé de battre la relève des postes de garde de la porte Saint-François.</p></div></details><details class="editorial-unit explore"><summary><h3>Les fifres et tambours dans la tradition des bravades</h3></summary><div class="explore-content"><p>En 1783, à l'occasion de la fête de saint François de Paule, les délibérations municipales prévoient la participation de cinquante fusiliers à la procession, ainsi que la rémunération de quatre tambours avec leurs fifres. À cette occasion, la communauté renouvelle également le vœu formulé en 1720.</p><p>Ce témoignage atteste la présence des fifres et tambours au sein de la Bravade de Fréjus dès le XVIIIᵉ siècle.</p><p>Aujourd'hui, les Fifres et Tambours du 1ᵉʳ Régiment de Provence contribuent à faire vivre un patrimoine musical dont les archives fréjusiennes témoignent depuis près de cinq siècles.</p></div></details></div></section><section id="instruments" class="pat-section"><p class="eyebrow">06 · Les instruments</p><h2>Des instruments et des savoir-faire</h2><div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Le fifre, une identité sonore singulière</h3></summary><div class="explore-content"><p>Le fifre est une petite flûte traversière sans clés, traditionnellement percée de six trous de jeu, voire de sept dans certaines régions, notamment dans le pays niçois et le Sud-Ouest de la France. Sa sonorité caractéristique est traditionnellement associée au tambour, aussi bien dans les musiques militaires que dans les traditions populaires.</p><p>Si la plupart des formations françaises actuelles utilisent des fifres en mi bémol, les Fifres et Tambours du 1ᵉʳ Régiment de Provence se distinguent par l'utilisation de fifres en si bémol.</p><p>Ce choix instrumental s'inscrit dans une démarche entreprise à Fréjus dès 2009. Il répond à des exigences de qualité instrumentale, mais également à une recherche esthétique privilégiant une sonorité moins stridente, plus chaleureuse et offrant de belles possibilités d'expression musicale.</p></div></details><details class="editorial-unit explore"><summary><h3>Des instruments de qualité</h3></summary><div class="explore-content"><p>Le modèle de référence de la formation est le fifre à six trous.</p><p>Certains musiciens utilisent également des modèles de facture plus élaborée, à six ou même à dix trous. Ces derniers facilitent notamment l'exécution de certaines notes chromatiques et élargissent les possibilités de jeu.</p><p>Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.</p></div></details><details class="editorial-unit explore"><summary><h3>Le tambour français d’inspiration historique</h3></summary><div class="explore-content"><p>Les Fifres et Tambours du 1<sup>er</sup> Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.</p><p>D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.</p><p>Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.</p></div></details><details class="editorial-unit explore"><summary><h3>Une esthétique d'inspiration historique</h3></summary><div class="explore-content"><p>Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.</p><p>Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.</p></div></details><details class="editorial-unit explore"><summary><h3>Un patrimoine instrumental restauré et enrichi</h3></summary><div class="explore-content"><p>Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.</p><p>La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.</p></div></details><div class="pat-split"><div><h3>La rénovation</h3><p>Quatre tambours Cappelle et deux bachas ont été rénovés.</p><figure class="pat-placeholder">Les quatre tambours Cappelle après rénovation</figure></div><div><h3>La fabrication</h3><p>Trois nouveaux tambours et deux tambours basses ont ensuite été fabriqués.</p><figure class="pat-placeholder">Les trois nouveaux tambours terminés</figure></div></div><div class="pat-artisan"><div><h3>Un savoir-faire artisanal au service de la formation</h3><p>Charpentier-couvreur de métier, Grégory Lerda, d'abord tambour basse puis tambour au sein de la formation, a mis son savoir-faire professionnel au service de l'ensemble.</p><p>Il a notamment réalisé les fûts en bois des trois nouveaux tambours et des deux nouveaux tambours basses. Il a également conçu et fabriqué une presse artisanale permettant la mise en tension des cordages.</p><p>Son travail ne s'est pas limité aux instruments de musique, puisqu'il a aussi confectionné les pertuisanes qui équipent les gardes du drapeau.</p><p>Par son investissement, son ingéniosité et ses compétences artisanales, Grégory a largement contribué à la construction de l'identité visuelle et instrumentale de la formation.</p></div><figure class="pat-placeholder">Grégory Lerda et sa presse artisanale</figure></div><h3>Les gestes et les savoir-faire</h3><div class="pat-mosaic"><figure class="pat-placeholder">Montage de la contre-partie du déclencheur</figure><figure class="pat-placeholder">Perçage de l'évent par Grégory Lerda</figure><figure class="pat-placeholder">Confection d'un œil cousu par Grégory Lerda</figure><figure class="pat-placeholder">Montage d'une peau naturelle sur un tambour basse de type bachas par Paul Lyan, un savoir-faire traditionnel aujourd'hui peu répandu.</figure><figure class="pat-placeholder">Montage d'un tambour basse de type bachas par Paul Lyan</figure><figure class="pat-placeholder">Mise en peinture d'un cercle par Jérôme Orlandini</figure></div></div></section>
 <section id="sources" class="pat-section"><p class="eyebrow">07 · Documentation</p><h2>Sources et références</h2><ul><li>Louis Susane, Histoire de l'infanterie française.</li><li>Thoinot Arbeau, Orchésographie, 1589.</li><li>Marin Mersenne, Harmonie universelle, 1636.</li><li>André Danican Philidor, recueil de marches et batteries, 1705.</li><li>Instruction des tambours, 1754.</li><li>Lucien Rousselot, L'Infanterie française 1720–1736.</li><li>Thierry Bouzard, travaux sur le tambour militaire français.</li></ul><p class="pat-note">Maquette de travail : références détaillées, textes et iconographie à compléter avant publication.</p></section></main><footer id="contact"><div><strong>Fifres et Tambours du 1<sup class="ordinal">er</sup> Régiment de Provence</strong><br/>Fréjus · Var · France</div><div><a class="facebook-link" href="https://www.facebook.com/profile.php?id=100063363240680" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="16" fill="#1877F2"/><path fill="#fff" d="M18.5 32V19h4.4l.7-5h-5.1v-3.2c0-1.5.5-2.5 2.6-2.5h2.7V3.8c-.5-.1-2.1-.3-4-.3-4 0-6.7 2.4-6.7 6.8V14H9v5h4.1v13Z"/></svg><span>Suivez-nous sur Facebook</span></a><br/><a href="https://www.lamiougranodefrejus.fr/" rel="noopener noreferrer" target="_blank">La Miougrano de Fréjus – Site officiel</a></div><div><a href="mentions-legales.html">Mentions légales</a></div></footer><script src="js/main.js" defer></script>
 <dialog class="pat-viewer" aria-label="Visionneuse du patrimoine">
     <div class="viewer-tools">
@@ -699,6 +1084,164 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
         });
     }
 
+    // La même composition locale s'ouvre seule par son lien si dialog est indisponible.
+    function initFrejusPanorama() {
+        const link = root.querySelector('.frejus-sheet a');
+        const dialog = root.querySelector('#frejus-zoom');
+        if (typeof dialog.showModal !== 'function') return;
+        const stage = dialog.querySelector('.frejus-stage');
+        const zoomIn = dialog.querySelector('.zoom-in');
+        const zoomOut = dialog.querySelector('.zoom-out');
+        const sheet = link.previousElementSibling.cloneNode(false);
+        sheet.loading = 'eager';
+        const ratio = 10540 / 2756;
+        let width;
+        function zoom(requested) {
+            // Garder le détail observé au centre lors des changements d'échelle.
+            const x = stage.scrollWidth > stage.clientWidth ? (stage.scrollLeft + stage.clientWidth / 2) / sheet.offsetWidth : .5;
+            const y = stage.scrollHeight > stage.clientHeight ? (stage.scrollTop + stage.clientHeight / 2) / sheet.offsetHeight : .5;
+            const fit = Math.min(stage.clientWidth, stage.clientHeight * ratio);
+            width = Math.min(10540, Math.max(fit, requested));
+            sheet.style.width = width + 'px';
+            stage.scrollLeft = x * sheet.offsetWidth - stage.clientWidth / 2;
+            stage.scrollTop = y * sheet.offsetHeight - stage.clientHeight / 2;
+            zoomOut.setAttribute('aria-disabled', String(width === fit));
+            zoomIn.setAttribute('aria-disabled', String(width === 10540));
+        }
+        link.setAttribute('aria-haspopup', 'dialog');
+        link.addEventListener('click', event => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            dialog.showModal();
+            if (!sheet.isConnected) stage.append(sheet);
+            zoom(Math.max(stage.clientWidth * 1.5, stage.clientHeight * ratio));
+            // Sur un écran étroit, ouvrir sur la ville, à droite du raccord.
+            const center = stage.clientWidth < 760 ? .61 : .5;
+            stage.scrollLeft = stage.scrollWidth * center - stage.clientWidth / 2;
+            stage.scrollTop = (stage.scrollHeight - stage.clientHeight) / 2;
+        });
+        zoomIn.addEventListener('click', () => zoom(width * 1.5));
+        zoomOut.addEventListener('click', () => zoom(width / 1.5));
+        dialog.querySelector('.zoom-fit').addEventListener('click', () => zoom(0));
+        dialog.querySelector('.zoom-close').addEventListener('click', () => dialog.close());
+        dialog.addEventListener('close', () => link.focus({ preventScroll: true }));
+        dialog.addEventListener('keydown', event => {
+            if (event.ctrlKey || event.metaKey || event.altKey) return;
+            if (event.key === '+') zoomIn.click();
+            if (event.key === '-') zoomOut.click();
+            if (event.key.startsWith('Arrow')) stage.focus({ preventScroll: true });
+        });
+        // Le tactile utilise le défilement natif, la souris peut saisir le panorama.
+        let drag;
+        stage.addEventListener('pointerdown', event => {
+            if (event.pointerType !== 'mouse' || event.button !== 0) return;
+            stage.setPointerCapture(event.pointerId);
+            drag = { x: event.clientX + stage.scrollLeft, y: event.clientY + stage.scrollTop };
+        });
+        stage.addEventListener('pointermove', event => {
+            if (!drag) return;
+            stage.scrollLeft = drag.x - event.clientX;
+            stage.scrollTop = drag.y - event.clientY;
+        });
+        stage.addEventListener('lostpointercapture', () => { drag = null; });
+    }
+    initFrejusPanorama();
+
+    // Fréjus : les liens d'ancrage et les notices complètes fonctionnent aussi sans script.
+    function initFrejusTimeline(timeline) {
+        const dates = timeline.querySelector('.frejus-dates');
+        const records = timeline.querySelector('.frejus-records');
+        const tabs = Array.from(dates.querySelectorAll('a'));
+        const panels = tabs.map(tab => document.getElementById(tab.hash.slice(1)));
+        const earlier = timeline.querySelector('.earlier');
+        const later = timeline.querySelector('.later');
+        dates.setAttribute('role', 'tablist');
+        tabs.forEach((tab, i) => {
+            tab.id = panels[i].id + '-tab';
+            tab.setAttribute('role', 'tab');
+            tab.setAttribute('aria-controls', panels[i].id);
+            panels[i].setAttribute('role', 'tabpanel');
+            panels[i].setAttribute('aria-labelledby', tab.id);
+            panels[i].tabIndex = 0;
+            tab.addEventListener('click', event => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                select(i, true);
+            });
+        });
+
+        let active;
+        function select(index, focus = false) {
+            if (!tabs[index]) return;
+            active = index;
+            tabs.forEach((tab, i) => {
+                tab.tabIndex = i === index ? 0 : -1;
+                tab.setAttribute('aria-selected', String(i === index));
+                panels[i].hidden = i !== index;
+            });
+            earlier.setAttribute('aria-disabled', String(index === 0));
+            later.setAttribute('aria-disabled', String(index === tabs.length - 1));
+            const tab = tabs[index];
+            if (focus) tab.focus({ preventScroll: true });
+            // Centrer uniquement la bande de dates, sans déplacer la page.
+            const item = tab.getBoundingClientRect();
+            const strip = dates.getBoundingClientRect();
+            dates.scrollBy({
+                left: item.left - strip.left + (item.width - strip.width) / 2,
+                behavior: focus && !reducedMotion.matches ? 'smooth' : 'instant'
+            });
+            // Une date en bord d'écran doit laisser voir la notice qu'elle ouvre.
+            if (focus && (strip.top < 65 || strip.bottom > window.innerHeight * .48)) {
+                dates.scrollIntoView({ block: 'start' });
+            }
+        }
+
+        earlier.hidden = later.hidden = false;
+        earlier.addEventListener('click', () => select(active - 1, true));
+        later.addEventListener('click', () => select(active + 1, true));
+        dates.addEventListener('keydown', event => {
+            if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+            const keys = {
+                ArrowLeft: (active + tabs.length - 1) % tabs.length,
+                ArrowRight: (active + 1) % tabs.length,
+                Home: 0, End: tabs.length - 1, ' ': active
+            };
+            if (!Object.hasOwn(keys, event.key)) return;
+            event.preventDefault();
+            select(keys[event.key], true);
+        });
+
+        // Le fil se parcourt par défilement natif. Seule la notice réagit au balayage.
+        let start;
+        records.addEventListener('touchstart', event => {
+            start = event.touches.length === 1 ? event.touches[0] : null;
+        }, { passive: true });
+        records.addEventListener('touchcancel', () => { start = null; });
+        records.addEventListener('touchend', event => {
+            const origin = start;
+            start = null;
+            if (!origin || event.touches.length || !window.getSelection().isCollapsed) return;
+            const end = event.changedTouches[0];
+            const dx = end.clientX - origin.clientX;
+            if (Math.abs(dx) < 48 || Math.abs(dx) < 1.6 * Math.abs(end.clientY - origin.clientY)) return;
+            const index = active + (dx < 0 ? 1 : -1);
+            if (!tabs[index]) return;
+            select(index, true);
+        }, { passive: true });
+
+        // Conserver les liens directs vers les notices, y compris au retour dans l'historique.
+        const linkedDate = () => tabs.findIndex(tab => tab.hash === location.hash);
+        const initial = linkedDate();
+        select(initial < 0 ? panels.findIndex(panel => panel.id === 'frejus-1715') : initial);
+        window.addEventListener('hashchange', () => {
+            const index = linkedDate();
+            if (index < 0) return;
+            select(index);
+            dates.scrollIntoView({ block: 'start' });
+        });
+    }
+    initFrejusTimeline(root.querySelector('#frejus .frejus-timeline'));
+
     const nav = root.querySelector('.pat-nav');
     const chapters = Array.from(nav.querySelectorAll('a[href^="#"]'), link => ({
         link, section: document.getElementById(link.hash.slice(1))
@@ -724,7 +1267,10 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     });
 
     // Laisser les commandes et les légendes utilisables au bord de l'écran.
-    const protectedElements = Array.from(root.querySelectorAll('summary, figcaption, .gallery-ready'));
+    const protectedElements = Array.from(root.querySelectorAll(
+        'summary, figcaption, .gallery-ready, #frejus .frejus-controls, #frejus table, ' +
+        '#frejus .record-date a, #frejus .frejus-source, #frejus .frejus-panorama'
+    ));
     function avoidOverlap() {
         if (next.hidden) return;
         const area = next.getBoundingClientRect();

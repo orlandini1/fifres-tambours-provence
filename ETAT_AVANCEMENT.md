@@ -2,7 +2,7 @@
 
 ## Situation actuelle
 
-Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 est en cours de validation sur `patrimoine-design-v2`. La dernière section de ce fichier décrit les modifications locales et les contrôles réalisés.
+Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. La validation graphique et ergonomique définitive reste liée aux essais sur Netlify. Le complément consacré à Fréjus est en attente de validation locale. L’étape 4 n’est pas engagée.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -50,9 +50,9 @@ Travail réalisé sur `patrimoine-design-v2` à partir de `b42e4be`. Les correct
 - Les 28 accès aux chapitres au premier clic ont réussi. Contrôle du chargement retardé, de la réduction des animations et du fonctionnement sans JavaScript. Les volets, les liens et les cinq illustrations des deux grilles restent disponibles sans script.
 - Comparaison avec `b42e4be` effectuée pour les textes, liens, illustrations, légendes et règles de recadrage. Le réseau de test bloque toujours Google Fonts et le portrait Wikimedia. Le portrait reste sur la page et ne rejoint la visionneuse qu’après chargement. Rendu de ces ressources, appareils physiques et Safari iOS non vérifiés.
 
-## Étape 3 — immersion et identité graphique, en attente de validation
+## Étape 3 — immersion et identité graphique, validation technique acquise
 
-Travail local sur `patrimoine-design-v2`, initialement propre et au même commit `9b2b12f` que la branche distante. Aucun commit, envoi, déploiement ou changement de branche. Seuls `patrimoine.html`, `CONTEXTE_PROJET.md` et le présent fichier sont concernés.
+L’étape 3 est passée de `9b2b12f` à `01d1446` sur `patrimoine-design-v2` après validation technique. Seuls `patrimoine.html`, `CONTEXTE_PROJET.md` et le présent fichier sont concernés.
 
 ### Parcours de la page Patrimoine
 
@@ -75,3 +75,39 @@ Travail local sur `patrimoine-design-v2`, initialement propre et au même commit
 Le réseau de test bloque Google Fonts et le portrait de Grignan sur Wikimedia. Les contrôles ont donc utilisé les polices de repli. Vérifier la typographie, le chargement du portrait et la place du bouton en bas de l’écran avec les barres mobiles rétractables, notamment dans Safari sur iPhone. Aucun appareil physique utilisé pour cette étape.
 
 Les orientations générales figurent dans `CONTEXTE_PROJET.md`. Le trombinoscope, les fonctions audio et la démonstration multipiste restent à l’état de projet. Aucun carrousel de chapitres. L’étape 4 reste en attente.
+
+## Complément au chapitre 05 — Les fifres et tambours à Fréjus à travers les siècles
+
+Travail local sur `patrimoine-design-v2`, à partir de `01d1446`. Le balisage des autres chapitres et celui des trois volets historiques de Fréjus ont été comparés à cette version et conservés intégralement. Aucune autre page modifiée. Aucun commit ni envoi de ce complément avant validation.
+
+### Panorama de Fréjus vers 1650
+
+Le réseau de développement refusait les requêtes vers le Rijksmuseum et la Société d’histoire de Fréjus. Les deux originaux transmis dans `Gravures_Frejus_Silvestre_HD.zip` ont été copiés dans `images/patrimoine/` et comparés octet par octet aux fichiers de l’archive.
+
+- À gauche, `frejus-silvestre-aqueduc.jpg`, 5 308 × 2 860 pixels, [Rijksmuseum 200255468](https://id.rijksmuseum.nl/200255468).
+- À droite, `frejus-silvestre-ville.jpg`, 5 418 × 2 868 pixels, [Rijksmuseum 200255467](https://id.rijksmuseum.nl/200255467).
+
+Le fichier `frejus-silvestre.svg` assemble les deux JPEG par liens relatifs. Ces trois fichiers doivent rester ensemble. Le montage aligne les filets supérieur et inférieur des cadres par translation et mise à l’échelle uniforme de la partie gauche (+0,76 %). Les marges de montage sont masquées dans la composition. Les inscriptions gravées sont conservées et le trait de jonction reste perceptible à fort grossissement. Aucun dessin reconstitué et aucune retouche des originaux.
+
+Dans `patrimoine.html`, le panorama occupe la largeur du chapitre. La légende crédite Israël Silvestre et renvoie aux deux notices du Rijksmuseum. La commande Agrandir ouvre une visionneuse propre à Fréjus, avec zoom, vue entière, glissement tactile, déplacement à la souris ou avec les flèches et fermeture par Échap ou par bouton. Sur téléphone, l’agrandissement s’ouvre sur la ville. Sans JavaScript, le lien ouvre directement le SVG agrandi.
+
+### Frise et références
+
+La frise dorée comporte neuf dates de 1541 à 1783. Les références du chapitre initial sont reprises et les deux événements de 1687–1688 partagent une date. La sélection initiale met en valeur CC 179. Le tableau distingue sept fifres et six tambours venant de Callas, Grasse, Roquebrune et Callian des tambours comptés séparément. Le paragraphe fourni sur les « petites bravades » suit le tableau.
+
+Les six nouveaux témoignages ont été contrôlés dans les 232 pages du PDF fourni, `Inventaire_Anthoine_Frejus_serie_CC.pdf`. Chaque cote renvoie au début du passage dans le [PDF de la série CC](https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf). La page imprimée est indiquée dans la frise. Le PDF sert de référence et n’a pas été ajouté au dépôt.
+
+| Comptes | Cote | Pages imprimées | Pages du PDF | Témoignages |
+| --- | --- | --- | --- | --- |
+| 1676–1677 | CC 141 | 99 | 112 | Dix musiciens pour l’arrivée de l’évêque |
+| 1687–1688 | CC 151 | 104 | 117 | Convalescence de Louis XIV et passage de la comtesse de Melgar |
+| 1715–1716 | CC 179 | 124 | 137 | Accueil de Pierre-Joseph de Castellane et effectifs par commune |
+| 1753–1754 | CC 217 | 149–150 | 162–163 | Passage de l’Infante et du duc de Villars, bravade |
+| 1754–1755 | CC 218 | 150–151 | 163–164 | Passage du duc de Penthièvre et rassemblement de la garde bourgeoise |
+
+### Vérifications et limites
+
+- Chromium 156 sur ordinateur en 1 440 × 900 et 1 920 × 1 080, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification du raccord, des inscriptions, de l’agrandissement, du déplacement, de la vue entière, de la fermeture par Échap et du retour du focus sans perte de la position de lecture.
+- Neuf sélections directes par format, parcours avant et arrière, tabulation, flèches, Début et Fin, ouverture des trois volets d’origine, transitions et réduction des animations. Balayages dans les deux sens et défilement vertical vérifiés sur les deux formats mobiles.
+- Sans JavaScript, les neuf dates fonctionnent comme ancres vers les neuf notices lisibles à la suite. Tableau, liens et agrandissement du SVG accessibles aux quatre tailles. Aucun débordement horizontal de la page observé.
+- À vérifier en conditions réelles sur Netlify, notamment dans Safari mobile, le chargement des deux JPEG (6,81 Mo au total), les gestes tactiles, les polices distantes et l’ouverture des liens externes. Le positionnement dans l’inventaire par numéro de page dépend de la visionneuse PDF utilisée.
