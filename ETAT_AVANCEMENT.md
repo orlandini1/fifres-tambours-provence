@@ -26,3 +26,20 @@ L’audit intégral figure dans `AUDIT_CODEX_2026-12-24.md` (commit `065ce34`). 
 - Contrôle du contenu par comparaison avec `065ce34`. Textes, légendes, fichiers images, liens et règles de recadrage validées sont inchangés.
 - Chromium 156, ordinateur 1440 × 900 et 1920 × 1080, émulation tactile 390 × 844 et 320 × 568. Les 28 accès directs aux chapitres au premier clic ont réussi. L’ancre Musique est restée à 85 px du haut même en retardant la photo de Tenue. Vérification des deux galeries, du clavier, du défilement dans les deux sens, de la préférence de réduction des animations et des onze volets sans JavaScript.
 - Le réseau de test bloque Google Fonts et le portrait Wikimedia. Leur rendu réel reste à vérifier. Aucun essai sur appareil physique. Les étapes 2 à 4 restent en attente.
+
+## Étape 2 — fluidité et interactivité, en attente de validation
+
+Travail local sur `patrimoine-design-v2` à partir de `b42e4be`. Les corrections de l’étape 1 ont été conservées. Aucun commit ni envoi sur GitHub avant validation du responsable. Les étapes 3 et 4 restent en attente.
+
+### Modifications de patrimoine.html
+
+- Les onze volets natifs s’ouvrent et se referment progressivement, avec un indicateur +/− animé. Le premier volet de chaque chapitre concerné est ouvert directement en HTML. Les navigateurs qui ne prennent pas en charge la transition CSS conservent le comportement natif.
+- Les deux galeries proposent un fondu de 280 ms et le balayage horizontal. Aucun défilement automatique. La préférence de réduction des animations désactive les mouvements et les fondus.
+- La visionneuse occupe la fenêtre et propose le plein écran du navigateur lorsque celui-ci le permet. Elle conserve les légendes et les cadrages. Chaque galerie dispose de sa propre série. Les illustrations hors galerie se parcourent séparément.
+- Navigation par boutons, flèches du clavier ou balayage. Fermeture par Échap, bouton Fermer ou appui sur le fond. Le focus revient à l’illustration consultée dans la galerie, ou au lien d’origine pour les images hors galerie.
+
+### Vérifications
+
+- Chromium 156 sur ordinateur en 1440 × 900 et 1920 × 1080, puis en émulation tactile 390 × 844 et 320 × 568. Ouverture et fermeture des onze volets, commandes rapides, fondus dans les deux galeries et la visionneuse, plein écran, tabulation, fermeture, retour du focus et conservation de la position de lecture vérifiés. Balayages dans les deux sens et défilement vertical vérifiés aux deux formats mobiles.
+- Les 28 accès aux chapitres au premier clic ont réussi. Contrôle du chargement retardé, de la réduction des animations et du fonctionnement sans JavaScript. Les volets, les liens et les cinq illustrations des deux grilles restent disponibles sans script.
+- Comparaison avec `b42e4be` effectuée pour les textes, liens, illustrations, légendes et règles de recadrage. Le réseau de test bloque toujours Google Fonts et le portrait Wikimedia. Le portrait reste sur la page et ne rejoint la visionneuse qu’après chargement. Rendu de ces ressources, appareils physiques et Safari iOS non vérifiés.
