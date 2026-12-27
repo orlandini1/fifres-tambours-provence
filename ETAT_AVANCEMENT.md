@@ -2,7 +2,7 @@
 
 ## Situation actuelle
 
-Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Les quatre volets introductifs illustrés et les corrections définitives des légendes restent locaux en attente d’autorisation de commit et d’envoi. L’étape 4 n’est pas engagée.
+Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -166,9 +166,10 @@ Les numéros du tableau correspondent aux positions avant retrait dans `0a46dd7`
 
 Les 39 vues conservent leur ordre relatif. Seize légendes ont été corrigées et les 23 autres sont inchangées. Le photogramme `gestes/01-bachas-montage-paul-lyan-vue-video.webp` et la vue `03-lerda/05-declencheur.webp` restent dans le dépôt sans figurer dans les reportages. Aucune vidéo ajoutée.
 
-### Contrôles locaux et validation attendue
+### Contrôles locaux et validation du chapitre 06
 
 - Comparaison avec `0a46dd7` des 13 paragraphes introductifs, des titres conservés, de l’ordre des images et des légendes par position initiale. Vérification des deux fichiers retirés des galeries, des liens locaux et de l’identité du balisage des zones préservées.
 - Chromium 156 en 1 440 × 900 et 1 920 × 1 080 sur ordinateur, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des quatre volets, du cadrage et de la disposition des images, du clavier, du balayage sur mobile, de la fermeture et du retour du focus. Parcours des 39 vues en galerie et dans la visionneuse avec vérification des légendes, des compteurs et du passage de la dernière à la première vue.
 - Contrôles avec réduction des animations et sans JavaScript. Les quatre figures et les 39 vues restent accessibles par les volets natifs, sans débordement horizontal constaté. Vérification des sept ancres et du chapitre actif, des dix autres illustrations du chapitre 06, des galeries Drapeau et Musique, du panorama et de la frise de Fréjus.
-- À confirmer lors des essais sur Netlify après autorisation d’envoi, en particulier sur téléphone réel, le rendu des quatre volets, le choix des deux illustrations de tambours et les légendes introductives. Les deux photos de fifres ont été choisies par le responsable.
+
+La validation technique, visuelle et éditoriale porte sur l’ensemble du chapitre, y compris les quatre volets introductifs illustrés et les corrections définitives des légendes envoyés au commit `04a4a9b`. Des retouches mineures pourront intervenir lors de la relecture finale du site.
