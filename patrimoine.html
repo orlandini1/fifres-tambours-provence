@@ -355,7 +355,29 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
 }
 .design-v2 #frejus [open] summary::before { background: #741e27; }
 .design-v2 #frejus summary h3 { font-size: clamp(24px, 2.4vw, 33px); }
-.design-v2 #instruments .explore-content { max-width: 74ch; }
+.design-v2 #instruments .editorial-unit .explore-content { max-width: none; }
+.design-v2 #instruments .instrument-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 39%;
+    gap: clamp(24px, 4vw, 56px);
+    align-items: center;
+}
+.design-v2 #instruments .instrument-layout figure {
+    width: 100%;
+    max-width: 480px;
+    justify-self: center;
+}
+.design-v2 #instruments .instrument-layout .instrument-portrait {
+    max-width: 280px;
+    max-width: min(280px, 42svh);
+}
+.design-v2 #instruments .instrument-layout a { scroll-margin-top: 85px; }
+@media (max-width: 760px) {
+    .design-v2 #instruments .instrument-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+}
 .design-v2 #instruments .pat-split { margin-block: 48px; }
 .design-v2 #instruments .pat-split > div { min-width: 0; }
 .design-v2 #instruments figure a { display: block; }
@@ -424,6 +446,7 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
     .design-v2 #instruments .gallery-ready figcaption { grid-row: 3; }
 }
 .design-v2 #instruments .drum-report :focus-visible,
+.design-v2 #instruments .instrument-layout a:focus-visible,
 .design-v2 #instruments .drum-photo a:focus-visible { outline: 2px solid #741e27; outline-offset: 3px; }
 .design-v2 #instruments .pat-artisan { align-items: center; border-left: 3px solid #ad9058; }
 .design-v2 #instruments .pat-artisan h3 { margin-top: 0; }
@@ -956,7 +979,73 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 <aside class="frejus-source"><h3>Les comptes communaux</h3>
     <p><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf">Inventaire sommaire des archives communales de Fréjus antérieures à 1790</a>, dit d’Anthoine, série CC (PDF).</p>
 </aside>
-<div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Une tradition attestée dès le XVIᵉ siècle</h3></summary><div class="explore-content"><p>Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la cité.</p><p>Dès 1541, la communauté rémunère un tambour de guerre au service de la ville. Le 8 avril 1543, une délibération municipale mentionne le versement de gages à un « taborin et fiffre ».</p><p>Au cours du XVIᵉ siècle, plusieurs délibérations attestent l'utilisation du tambour pour le recrutement et le rassemblement des hommes en armes.</p></div></details><details class="editorial-unit explore"><summary><h3>Au service de la communauté</h3></summary><div class="explore-content"><p>À la fin du XVIIᵉ siècle et au début du XVIIIᵉ siècle, les archives mentionnent également les tambours de la garde de la ville et de la milice fréjusienne.</p><p>En 1721, durant la période de la grande peste de Provence, la communauté rémunère un tambour chargé de battre la relève des postes de garde de la porte Saint-François.</p></div></details><details class="editorial-unit explore"><summary><h3>Les fifres et tambours dans la tradition des bravades</h3></summary><div class="explore-content"><p>En 1783, à l'occasion de la fête de saint François de Paule, les délibérations municipales prévoient la participation de cinquante fusiliers à la procession, ainsi que la rémunération de quatre tambours avec leurs fifres. À cette occasion, la communauté renouvelle également le vœu formulé en 1720.</p><p>Ce témoignage atteste la présence des fifres et tambours au sein de la Bravade de Fréjus dès le XVIIIᵉ siècle.</p><p>Aujourd'hui, les Fifres et Tambours du 1ᵉʳ Régiment de Provence contribuent à faire vivre un patrimoine musical dont les archives fréjusiennes témoignent depuis près de cinq siècles.</p></div></details></div></section><section id="instruments" class="pat-section"><p class="eyebrow">06 · Les instruments</p><h2>Des instruments et des savoir-faire</h2><div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Le fifre, une identité sonore singulière</h3></summary><div class="explore-content"><p>Le fifre est une petite flûte traversière sans clés, traditionnellement percée de six trous de jeu, voire de sept dans certaines régions, notamment dans le pays niçois et le Sud-Ouest de la France. Sa sonorité caractéristique est traditionnellement associée au tambour, aussi bien dans les musiques militaires que dans les traditions populaires.</p><p>Si la plupart des formations françaises actuelles utilisent des fifres en mi bémol, les Fifres et Tambours du 1ᵉʳ Régiment de Provence se distinguent par l'utilisation de fifres en si bémol.</p><p>Ce choix instrumental s'inscrit dans une démarche entreprise à Fréjus dès 2009. Il répond à des exigences de qualité instrumentale, mais également à une recherche esthétique privilégiant une sonorité moins stridente, plus chaleureuse et offrant de belles possibilités d'expression musicale.</p></div></details><details class="editorial-unit explore"><summary><h3>Des instruments de qualité</h3></summary><div class="explore-content"><p>Le modèle de référence de la formation est le fifre à six trous.</p><p>Certains musiciens utilisent également des modèles de facture plus élaborée, à six ou même à dix trous. Ces derniers facilitent notamment l'exécution de certaines notes chromatiques et élargissent les possibilités de jeu.</p><p>Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.</p></div></details><details class="editorial-unit explore"><summary><h3>Le tambour français d’inspiration historique</h3></summary><div class="explore-content"><p>Les Fifres et Tambours du 1<sup>er</sup> Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.</p><p>D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.</p><p>Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.</p></div></details><details class="editorial-unit explore"><summary><h3>Une esthétique d'inspiration historique</h3></summary><div class="explore-content"><p>Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.</p><p>Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.</p></div></details><details class="editorial-unit explore"><summary><h3>Un patrimoine instrumental restauré et enrichi</h3></summary><div class="explore-content"><p>Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.</p><p>La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.</p></div></details><div class="pat-split"><div><h3>La rénovation</h3><p>Quatre tambours Cappelle et deux bachas ont été rénovés.</p>
+<div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Une tradition attestée dès le XVIᵉ siècle</h3></summary><div class="explore-content"><p>Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la cité.</p><p>Dès 1541, la communauté rémunère un tambour de guerre au service de la ville. Le 8 avril 1543, une délibération municipale mentionne le versement de gages à un « taborin et fiffre ».</p><p>Au cours du XVIᵉ siècle, plusieurs délibérations attestent l'utilisation du tambour pour le recrutement et le rassemblement des hommes en armes.</p></div></details><details class="editorial-unit explore"><summary><h3>Au service de la communauté</h3></summary><div class="explore-content"><p>À la fin du XVIIᵉ siècle et au début du XVIIIᵉ siècle, les archives mentionnent également les tambours de la garde de la ville et de la milice fréjusienne.</p><p>En 1721, durant la période de la grande peste de Provence, la communauté rémunère un tambour chargé de battre la relève des postes de garde de la porte Saint-François.</p></div></details><details class="editorial-unit explore"><summary><h3>Les fifres et tambours dans la tradition des bravades</h3></summary><div class="explore-content"><p>En 1783, à l'occasion de la fête de saint François de Paule, les délibérations municipales prévoient la participation de cinquante fusiliers à la procession, ainsi que la rémunération de quatre tambours avec leurs fifres. À cette occasion, la communauté renouvelle également le vœu formulé en 1720.</p><p>Ce témoignage atteste la présence des fifres et tambours au sein de la Bravade de Fréjus dès le XVIIIᵉ siècle.</p><p>Aujourd'hui, les Fifres et Tambours du 1ᵉʳ Régiment de Provence contribuent à faire vivre un patrimoine musical dont les archives fréjusiennes témoignent depuis près de cinq siècles.</p></div></details></div></section><section id="instruments" class="pat-section"><p class="eyebrow">06 · Les instruments</p><h2>Des instruments et des savoir-faire</h2><div class="editorial-body">
+<details class="editorial-unit explore" open>
+    <summary><h3>Le fifre, une identité sonore singulière</h3></summary>
+    <div class="explore-content">
+        <div class="instrument-layout">
+            <div>
+                <p>Le fifre est une petite flûte traversière sans clés, traditionnellement percée de six trous de jeu, voire de sept dans certaines régions, notamment dans le pays niçois et le Sud-Ouest de la France. Sa sonorité caractéristique est traditionnellement associée au tambour, aussi bien dans les musiques militaires que dans les traditions populaires.</p>
+                <p>Si la plupart des formations françaises actuelles utilisent des fifres en mi bémol, les Fifres et Tambours du 1ᵉʳ Régiment de Provence se distinguent par l'utilisation de fifres en si bémol.</p>
+                <p>Ce choix instrumental s'inscrit dans une démarche entreprise à Fréjus dès 2009. Il répond à des exigences de qualité instrumentale, mais également à une recherche esthétique privilégiant une sonorité moins stridente, plus chaleureuse et offrant de belles possibilités d'expression musicale.</p>
+            </div>
+            <figure data-viewer-group="instruments-intro" class="instrument-portrait">
+                <a href="images/patrimoine/instruments/fifres/fifres-six-trous.webp"><img src="images/patrimoine/instruments/fifres/fifres-six-trous.webp" width="600" height="973" loading="lazy" decoding="async" alt="Quatre fifres en bois de teintes différentes, à six trous et aux extrémités dorées."></a>
+                <figcaption>Fifres à six trous.</figcaption>
+            </figure>
+        </div>
+    </div>
+</details>
+<details class="editorial-unit explore">
+    <summary><h3>Des instruments de qualité</h3></summary>
+    <div class="explore-content">
+        <div class="instrument-layout">
+            <div>
+                <p>Le modèle de référence de la formation est le fifre à six trous.</p>
+                <p>Certains musiciens utilisent également des modèles de facture plus élaborée, à six ou même à dix trous. Ces derniers facilitent notamment l'exécution de certaines notes chromatiques et élargissent les possibilités de jeu.</p>
+                <p>Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.</p>
+            </div>
+            <figure data-viewer-group="instruments-intro">
+                <a href="images/patrimoine/instruments/fifres/fifre-dix-trous.webp"><img src="images/patrimoine/instruments/fifres/fifre-dix-trous.webp" width="600" height="271" loading="lazy" decoding="async" alt="Fifre sombre à dix trous avec une bague claire au milieu du corps, sur fond rouge."></a>
+                <figcaption>Fifre à dix trous.</figcaption>
+            </figure>
+        </div>
+    </div>
+</details>
+<details class="editorial-unit explore">
+    <summary><h3>Le tambour français d’inspiration historique</h3></summary>
+    <div class="explore-content">
+        <div class="instrument-layout">
+            <div>
+                <p>Les Fifres et Tambours du 1<sup>er</sup> Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.</p>
+                <p>D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.</p>
+                <p>Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.</p>
+                <p>Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.</p>
+                <p>Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.</p>
+            </div>
+            <figure data-viewer-group="instruments-intro">
+                <a href="images/patrimoine/instruments/03-lerda/09-tambours-en-prestation.webp"><img src="images/patrimoine/instruments/03-lerda/09-tambours-en-prestation.webp" width="2048" height="1683" loading="lazy" decoding="async" alt="Trois musiciens en tenue jouant du tambour en extérieur."></a>
+                <figcaption>Les tambours en prestation, au sein de la formation.</figcaption>
+            </figure>
+        </div>
+    </div>
+</details>
+<details class="editorial-unit explore">
+    <summary><h3>Un patrimoine instrumental restauré et enrichi</h3></summary>
+    <div class="explore-content">
+        <div class="instrument-layout">
+            <div>
+                <p>Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.</p>
+                <p>La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.</p>
+            </div>
+            <figure data-viewer-group="instruments-intro">
+                <a href="images/patrimoine/instruments/04-basses-lerda/05-comparaison-gabarits.webp"><img src="images/patrimoine/instruments/04-basses-lerda/05-comparaison-gabarits.webp" width="1027" height="577" loading="lazy" decoding="async" alt="Deux tambours de tailles différentes placés côte à côte."></a>
+                <figcaption>Comparaison du gabarit d’un tambour basse en cours de montage avec celui d’un tambour terminé.</figcaption>
+            </figure>
+        </div>
+    </div>
+</details>
+<div class="pat-split"><div><h3>La rénovation</h3><p>Quatre tambours Cappelle et deux bachas ont été rénovés.</p>
 <figure class="drum-photo">
     <a href="images/patrimoine/instruments/principales/cappelle-quatre-tambours-renoves.webp"><img src="images/patrimoine/instruments/principales/cappelle-quatre-tambours-renoves.webp" width="2048" height="761" loading="lazy" decoding="async" alt="Quatre tambours à fût de bois, cercles et tirants noirs, alignés côte à côte."></a>
     <figcaption>Les quatre tambours Cappelle après rénovation</figcaption>
@@ -975,19 +1064,19 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/03-fut-bois.webp"><img src="images/patrimoine/instruments/01-cappelle/03-fut-bois.webp" width="1770" height="1680" loading="lazy" decoding="async" alt="Fût cylindrique en bois clair mis à nu."></a>
-    <figcaption>Le fût en bois, débarrassé de son ancien revêtement.</figcaption>
+    <figcaption>Le fût en bois, débarrassé de son ancien revêtement, est poncé.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/04-tirants-anciens.webp"><img src="images/patrimoine/instruments/01-cappelle/04-tirants-anciens.webp" width="2048" height="302" loading="lazy" decoding="async" alt="Rangée de tirants clairs retirés du tambour."></a>
-    <figcaption>Les anciens tirants clairs.</figcaption>
+    <figcaption>Les anciens tirants blancs après ponçage.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/05-tirants-noirs.webp"><img src="images/patrimoine/instruments/01-cappelle/05-tirants-noirs.webp" width="2048" height="339" loading="lazy" decoding="async" alt="Rangée de tirants noirs neufs."></a>
-    <figcaption>Les tirants noirs destinés au remontage.</figcaption>
+    <figcaption>Les tirants peints en noir, destinés au remontage.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/06-declencheur.webp"><img src="images/patrimoine/instruments/01-cappelle/06-declencheur.webp" width="2048" height="2005" loading="lazy" decoding="async" alt="Déclencheur métallique fixé sur le fût en bois verni."></a>
-    <figcaption>Le fût après finition, équipé de son déclencheur.</figcaption>
+    <figcaption>Le fût après vernissage, équipé de son déclencheur.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/07-cercles.webp"><img src="images/patrimoine/instruments/01-cappelle/07-cercles.webp" width="1740" height="2048" loading="lazy" decoding="async" alt="Fût et cercles noirs assemblés sans le cordage."></a>
@@ -995,30 +1084,30 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/08-tambour-remonte.webp"><img src="images/patrimoine/instruments/01-cappelle/08-tambour-remonte.webp" width="2048" height="2041" loading="lazy" decoding="async" alt="Vue de face du tambour remonté, avec son déclencheur et ses tirants."></a>
-    <figcaption>Le tambour remonté, avec son cordage et son timbre.</figcaption>
+    <figcaption>Le tambour entièrement rénové et remonté.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/01-cappelle/09-tambour-porte.webp"><img src="images/patrimoine/instruments/01-cappelle/09-tambour-porte.webp" width="1725" height="2048" loading="lazy" decoding="async" alt="Tambour rénové suspendu à un baudrier blanc."></a>
-    <figcaption>Le tambour rénové avec son baudrier.</figcaption>
+    <figcaption>Test final du tambour rénové.</figcaption>
 </figure>
         </div>
     </div>
 </details>
 <details class="explore drum-report">
-    <summary><span>Rénovation des deux bachas</span> <small>11 vues</small></summary>
+    <summary><span>Rénovation des deux bachas</span> <small>10 vues</small></summary>
     <div class="explore-content">
         <div class="drum-gallery" data-gallery aria-label="Rénovation des deux bachas">
 <figure>
     <a href="images/patrimoine/instruments/02-bachas/01-fut-nu.webp"><img src="images/patrimoine/instruments/02-bachas/01-fut-nu.webp" width="1964" height="2048" loading="lazy" decoding="async" alt="Fût de bachas au bois encore grisé."></a>
-    <figcaption>Un fût de bachas avant la rénovation de sa finition.</figcaption>
+    <figcaption>Ponçage de l’ancienne peinture bleue.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/02-bachas/02-fut-bois.webp"><img src="images/patrimoine/instruments/02-bachas/02-fut-bois.webp" width="2048" height="2048" loading="lazy" decoding="async" alt="Surface du bois après rénovation du fût."></a>
-    <figcaption>Le bois du fût après rénovation.</figcaption>
+    <figcaption>Vernissage du fût.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/02-bachas/03-cercles.webp"><img src="images/patrimoine/instruments/02-bachas/03-cercles.webp" width="2047" height="1164" loading="lazy" decoding="async" alt="Deux cercles de bois croisés sur une table."></a>
-    <figcaption>Les cercles de bois.</figcaption>
+    <figcaption>Ponçage des cercles.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/gestes/07-bachas-peinture-cercles-jerome-orlandini.webp"><img src="images/patrimoine/instruments/gestes/07-bachas-peinture-cercles-jerome-orlandini.webp" width="2048" height="1576" loading="lazy" decoding="async" alt="Jérôme Orlandini applique au pinceau la peinture noire sur le cercle posé à plat."></a>
@@ -1045,12 +1134,8 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     <figcaption>Montage d’un bachas par Paul Lyan.</figcaption>
 </figure>
 <figure>
-    <a href="images/patrimoine/instruments/gestes/01-bachas-montage-paul-lyan-vue-video.webp"><img src="images/patrimoine/instruments/gestes/01-bachas-montage-paul-lyan-vue-video.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Paul Lyan ajuste le cordage au bas du fût posé sur l’établi."></a>
-    <figcaption>Montage d’un bachas par Paul Lyan (image extraite de la vidéo).</figcaption>
-</figure>
-<figure>
     <a href="images/patrimoine/instruments/02-bachas/08-bachas-remonte.webp"><img src="images/patrimoine/instruments/02-bachas/08-bachas-remonte.webp" width="1152" height="2048" loading="lazy" decoding="async" alt="Bachas remonté, posé sur une table d’atelier."></a>
-    <figcaption>Un bachas remonté, à l’atelier.</figcaption>
+    <figcaption>Bachas rénové et remonté à l’atelier.</figcaption>
 </figure>
         </div>
     </div>
@@ -1061,16 +1146,16 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     <figcaption>Les trois nouveaux tambours terminés</figcaption>
 </figure>
 <details class="explore drum-report">
-    <summary><span>Fabrication des trois tambours Lerda</span> <small>13 vues</small></summary>
+    <summary><span>Fabrication des trois tambours Lerda</span> <small>12 vues</small></summary>
     <div class="explore-content">
         <div class="drum-gallery" data-gallery aria-label="Fabrication des trois tambours Lerda">
 <figure>
     <a href="images/patrimoine/instruments/03-lerda/01-fut-bois-brut.webp"><img src="images/patrimoine/instruments/03-lerda/01-fut-bois-brut.webp" width="1937" height="2048" loading="lazy" decoding="async" alt="Fût en bois brut assemblé, vu de trois quarts."></a>
-    <figcaption>Le fût en bois assemblé, avant finition.</figcaption>
+    <figcaption>Fût en bois assemblé et poncé.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/03-lerda/02-finition-bois.webp"><img src="images/patrimoine/instruments/03-lerda/02-finition-bois.webp" width="1570" height="2048" loading="lazy" decoding="async" alt="Détail du veinage du bois après finition."></a>
-    <figcaption>Le veinage du bois du fût après finition.</figcaption>
+    <figcaption>Fût en bois verni.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/gestes/03-lerda-percage-fixations-declencheur.webp"><img src="images/patrimoine/instruments/gestes/03-lerda-percage-fixations-declencheur.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda tient la perceuse face au fût du tambour."></a>
@@ -1078,7 +1163,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/03-lerda/03-percages-fut.webp"><img src="images/patrimoine/instruments/03-lerda/03-percages-fut.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Perçages alignés sur le flanc du fût."></a>
-    <figcaption>Les perçages du fût pour recevoir les accessoires.</figcaption>
+    <figcaption>Fût en bois verni avec œillet de l’évent.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/gestes/02-lerda-montage-contrepartie.webp"><img src="images/patrimoine/instruments/gestes/02-lerda-montage-contrepartie.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda visse la contrepartie noire sur le fût en bois."></a>
@@ -1089,12 +1174,8 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     <figcaption>Le fût équipé de la contre-partie du déclencheur, dans la presse.</figcaption>
 </figure>
 <figure>
-    <a href="images/patrimoine/instruments/03-lerda/05-declencheur.webp"><img src="images/patrimoine/instruments/03-lerda/05-declencheur.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Montage du mécanisme noir sur le côté du fût."></a>
-    <figcaption>Le montage du déclencheur sur le fût.</figcaption>
-</figure>
-<figure>
     <a href="images/patrimoine/instruments/03-lerda/06-tambour-presse.webp"><img src="images/patrimoine/instruments/03-lerda/06-tambour-presse.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Tambour et cercles maintenus entre les plateaux de la presse."></a>
-    <figcaption>Le tambour et ses cercles placés dans la presse artisanale.</figcaption>
+    <figcaption>Tambour dans la presse avant montage du cordage.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/gestes/04-lerda-oeil-cousu.webp"><img src="images/patrimoine/instruments/gestes/04-lerda-oeil-cousu.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda passe le fil autour du cordage replié en boucle."></a>
@@ -1102,7 +1183,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/03-lerda/07-mise-en-tension.webp"><img src="images/patrimoine/instruments/03-lerda/07-mise-en-tension.webp" width="1825" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda ajuste les cordages du tambour sous la presse."></a>
-    <figcaption>Grégory Lerda travaille à la mise en tension du cordage avec sa presse.</figcaption>
+    <figcaption>Grégory Lerda monte le cordage du tambour sous presse.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/gestes/05-lerda-boyaux-timbre.webp"><img src="images/patrimoine/instruments/gestes/05-lerda-boyaux-timbre.webp" width="720" height="960" loading="lazy" decoding="async" alt="Le tambour couché sur ses genoux, Grégory Lerda fixe les boyaux du timbre."></a>
@@ -1145,7 +1226,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/04-basses-lerda/06-cordage.webp"><img src="images/patrimoine/instruments/04-basses-lerda/06-cordage.webp" width="1061" height="1634" loading="lazy" decoding="async" alt="Cordage et tirants installés sur un fût en bois clair."></a>
-    <figcaption>Pose du cordage et des tirants, avant la finition du bois.</figcaption>
+    <figcaption>Prémontage du cordage et des tirants.</figcaption>
 </figure>
 <figure>
     <a href="images/patrimoine/instruments/04-basses-lerda/07-basse-terminee.webp"><img src="images/patrimoine/instruments/04-basses-lerda/07-basse-terminee.webp" width="1890" height="2048" loading="lazy" decoding="async" alt="Tambour basse terminé, vu de trois quarts au-dessus de la peau."></a>
@@ -1368,10 +1449,11 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
                 event.preventDefault();
                 opener = link;
                 gallery = galleries.get(figure.closest('[data-gallery]'));
-                // Les figures du chapitre 06 se consultent séparément des autres chapitres.
+                // Isoler les volets introductifs des autres illustrations du chapitre 06.
                 const instruments = figure.closest('#instruments');
                 group = gallery ? gallery.slides : figures.filter(item =>
                     item.closest('#instruments') === instruments &&
+                    item.dataset.viewerGroup === figure.dataset.viewerGroup &&
                     !item.closest('[data-gallery]') && item.querySelector('a[aria-haspopup="dialog"]')
                 );
                 displayPhoto(group.indexOf(figure));
@@ -1607,7 +1689,8 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 
     // Laisser les commandes et les légendes utilisables au bord de l'écran.
     const protectedElements = Array.from(root.querySelectorAll(
-        'summary, figcaption, .gallery-ready, #instruments .drum-photo a, #frejus .frejus-controls, #frejus table, ' +
+        'summary, figcaption, .gallery-ready, #instruments .drum-photo a, #instruments .instrument-layout a, ' +
+        '#frejus .frejus-controls, #frejus table, ' +
         '#frejus .record-date a, #frejus .frejus-source, #frejus .frejus-panorama'
     ));
     function avoidOverlap() {

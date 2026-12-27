@@ -2,7 +2,7 @@
 
 ## Situation actuelle
 
-Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. La validation graphique et ergonomique définitive reste liée aux essais sur Netlify. L’iconographie du chapitre 06 est intégrée localement et attend l’accord du responsable avant tout commit ou envoi. L’étape 4 n’est pas engagée.
+Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Les quatre volets introductifs illustrés et les corrections définitives des légendes restent locaux en attente d’autorisation de commit et d’envoi. L’étape 4 n’est pas engagée.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -114,7 +114,7 @@ Les six nouveaux témoignages ont été contrôlés dans les 232 pages du PDF fo
 
 ## Chapitre 06 — Des instruments et des savoir-faire
 
-Travail local sur `patrimoine-design-v2` à partir de `dab6f37`, selon le fichier `LISEZ-MOI-CODEX.md` de l’archive `Patrimoine_06_photos_tambours.zip`. Aucun commit ni envoi de cette intégration.
+Travail sur `patrimoine-design-v2` à partir de `dab6f37`, selon le fichier `LISEZ-MOI-CODEX.md` de l’archive `Patrimoine_06_photos_tambours.zip`. Les deux premiers dossiers photographiques ont été réunis dans le commit `0a46dd7`.
 
 ### Premier dossier photographique
 
@@ -145,6 +145,30 @@ Le dossier `Patrimoine_06_complement_gestes.zip` complète les cinq emplacements
 - Chromium 156 en 1 440 × 900, 1 920 × 1 080, 390 × 844 et 320 × 568. Vérification des 41 vues en galerie, des dix autres illustrations en visionneuse, du clavier, du retour du focus, des volets, de la réduction des animations et des liens sans JavaScript. Balayage testé en émulation tactile. La photographie de Jérôme Orlandini montre les mains, le pinceau et le cercle dans le reportage comme dans la mosaïque.
 - Le chargement différé de deux images de la mosaïque décalait l’ancre Sources. Les dimensions HTML réservent désormais l’espace nécessaire. Position et chapitre actif inchangés avant et après chargement retardé aux quatre formats et en 768 × 1 024.
 
-### À valider
+### Quatre volets introductifs illustrés — travail local après `0a46dd7`
 
-L’ordre des vues dans les reportages, les nouvelles légendes, le classement de l’œil cousu et la disposition de la mosaïque attendent la validation visuelle du responsable. Le MP4 muet reste hors du dépôt. Seul le photogramme fourni à deux secondes est utilisé. Pour les 13,2 secondes de vidéo muette, la proposition à confirmer est un lecteur séparé avec commandes, chargé et lancé uniquement sur demande, sans lecture automatique ni ajout de son. Les essais sur appareil réel et sur Netlify restent à faire après autorisation d’envoi.
+Le responsable a validé sur le plan visuel l’équilibre entre textes et photos de « La rénovation », « La fabrication », « Un savoir-faire artisanal au service de la formation » et « Les gestes et les savoir-faire ». Leur mise en page, les photographies principales et la mosaïque restent inchangées.
+
+- Les deux volets sur le tambour sont réunis sous « Le tambour français d’inspiration historique ». Seul le titre redondant est supprimé. Les cinq paragraphes sont repris dans leur ordre initial. Des quatre volets, seul le premier est ouvert au chargement.
+- Les fichiers `fifres-six-trous.webp` et `fifre-dix-trous.webp` de `Patrimoine_06_illustrations_instruments.zip` sont copiés à l’identique dans `images/patrimoine/instruments/fifres/`. Les volets suivants réutilisent les images de la prestation et de la comparaison des gabarits sans les dupliquer.
+- Chaque figure s’affiche à droite des paragraphes sur ordinateur et en dessous jusqu’à 760 px de large. Les quatre images conservent leurs proportions et se parcourent ensemble dans la visionneuse, indépendamment des reportages et des dix autres illustrations. Sans JavaScript, le lien ouvre directement le WebP.
+
+### Corrections définitives des galeries du chapitre 06
+
+Les numéros du tableau correspondent aux positions avant retrait dans `0a46dd7`. Les compteurs des volets, des galeries et de la visionneuse reprennent les effectifs définitifs.
+
+| Reportage | Légendes corrigées | Vue retirée | Vues restantes |
+| --- | --- | --- | ---: |
+| Rénovation des quatre tambours Cappelle | 3, 4, 5, 6, 8, 9 | — | 9 |
+| Rénovation des deux bachas | 1, 2, 3, 11 | 10 | 10 |
+| Fabrication des trois tambours Lerda | 1, 2, 4, 8, 10 | 7 | 12 |
+| Fabrication des deux tambours basses Lerda | 6 | — | 8 |
+
+Les 39 vues conservent leur ordre relatif. Seize légendes ont été corrigées et les 23 autres sont inchangées. Le photogramme `gestes/01-bachas-montage-paul-lyan-vue-video.webp` et la vue `03-lerda/05-declencheur.webp` restent dans le dépôt sans figurer dans les reportages. Aucune vidéo ajoutée.
+
+### Contrôles locaux et validation attendue
+
+- Comparaison avec `0a46dd7` des 13 paragraphes introductifs, des titres conservés, de l’ordre des images et des légendes par position initiale. Vérification des deux fichiers retirés des galeries, des liens locaux et de l’identité du balisage des zones préservées.
+- Chromium 156 en 1 440 × 900 et 1 920 × 1 080 sur ordinateur, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des quatre volets, du cadrage et de la disposition des images, du clavier, du balayage sur mobile, de la fermeture et du retour du focus. Parcours des 39 vues en galerie et dans la visionneuse avec vérification des légendes, des compteurs et du passage de la dernière à la première vue.
+- Contrôles avec réduction des animations et sans JavaScript. Les quatre figures et les 39 vues restent accessibles par les volets natifs, sans débordement horizontal constaté. Vérification des sept ancres et du chapitre actif, des dix autres illustrations du chapitre 06, des galeries Drapeau et Musique, du panorama et de la frise de Fréjus.
+- À confirmer lors des essais sur Netlify après autorisation d’envoi, en particulier sur téléphone réel, le rendu des quatre volets, le choix des deux illustrations de tambours et les légendes introductives. Les deux photos de fifres ont été choisies par le responsable.
