@@ -2,7 +2,7 @@
 
 ## Situation actuelle
 
-Le chapitre 07 « Sources et références » et le complément de 1675 au chapitre 05 sont intégrés localement sur `patrimoine-design-v2` à partir de `db9346d`. Le responsable a accepté le compte rendu du chapitre 07. L’ensemble reste en attente de son accord avant tout commit ou envoi sur GitHub.
+Le chapitre 07 « Sources et références » et le complément de 1675 au chapitre 05 ont été envoyés sur `patrimoine-design-v2` au commit `7ac8f1b`. Après les essais sur Netlify, la correction de la navigation dans la visionneuse reste locale, en attente d’autorisation avant tout commit ou envoi sur GitHub.
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
@@ -204,3 +204,27 @@ La notice et la rubrique « Histoire locale et traditions fréjusiennes » renvo
 - Chromium 156 en 1 440 × 900 et 1 920 × 1 080, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des dix dates, des commandes de la frise, du clavier, du balayage sur mobile, de l’accès direct à 1675, de la réduction des animations et des ancres sans JavaScript.
 - Vérification des sept chapitres dans le menu, du raccourci flottant, du panorama, des galeries Drapeau et Musique, des illustrations du chapitre 06 et du parcours au clavier des onze liens du chapitre 07. Aucune régression observée.
 - Les deux renvois vers BB 22 reprennent exactement l’adresse fournie. Le réseau de l’environnement a refusé l’accès au PDF (HTTP 403). La correspondance avec la page imprimée reste à vérifier en ligne.
+
+## Retour des essais sur Netlify après le commit `7ac8f1b`
+
+### Liens documentaires
+
+Le responsable confirme que tous les liens documentaires fonctionnent à l’exception de la [notice du portrait du comte de Grignan, musée Carnavalet, P2209](https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-francois-adhemar-de-monteil-comte-de-grignan-1629-1714). L’onglet affiche le titre de la notice, mais la page reste blanche. Les deux renvois vers Paris Musées des chapitres 01 et 07 sont conservés à l’identique. Vérifier ultérieurement l’affichage de la notice.
+
+### Visionneuse photographique
+
+Hors du chapitre Instruments, le script réunissait dans une même série les illustrations sans groupe déclaré, quel que soit leur chapitre. Dans Instruments, il associait les trois photographies principales à la mosaïque.
+
+- Les onze illustrations isolées s’agrandissent individuellement, sans flèches ni compteur. Les touches directionnelles et le balayage ne déclenchent aucun changement d’image. La tabulation suit uniquement les commandes visibles.
+- Les trois vues des artisans du drapeau et les deux documents historiques conservent leurs galeries respectives. Les quatre illustrations introductives des instruments restent groupées dans leur chapitre.
+- Les sept photographies des gestes et des savoir-faire se parcourent exclusivement dans la mosaïque. Les quatre reportages conservent chacun leur propre série de 9, 10, 12 et 8 vues.
+- Comparaison avec `7ac8f1b` effectuée. Dans `patrimoine.html`, seul le JavaScript de la visionneuse a changé. Balisage, textes, légendes, liens, photographies, règles de cadrage et styles conservés.
+
+### Vérifications locales
+
+Chromium 156 sur ordinateur en 1 440 × 900 et 1 920 × 1 080, puis en émulation tactile en 390 × 844 et 320 × 568.
+
+- Parcours des huit séries, vérification des images, légendes et compteurs, bouclage dans les deux sens, boutons, clavier et balayage sur mobile. Fermeture par bouton et par Échap, retour du focus et synchronisation des galeries avec la dernière vue consultée.
+- Contrôle des dix images isolées locales. Pour le portrait distant de Grignan, le chargement de l’image Wikimedia a été simulé dans le navigateur de test afin de vérifier les commandes. Le rendu du portrait distant et la notice Paris Musées n’ont pas été contrôlés localement.
+- Essais avec animations normales et réduites, avec et sans commande de plein écran, retour de la mosaïque à une image isolée, ouverture du panorama et sélection de 1675. Aucun échec JavaScript observé.
+- Sans JavaScript, ouverture au clavier des volets natifs, accès aux illustrations et aux liens, sans débordement horizontal constaté. Le contrôle sur téléphone physique reste à faire après autorisation d’envoi.

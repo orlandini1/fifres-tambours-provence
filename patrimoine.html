@@ -1490,9 +1490,24 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
         const caption = viewer.querySelector('.viewer-caption');
         const count = viewer.querySelector('.viewer-count');
         const fullscreen = viewer.querySelector('.viewer-fullscreen');
+        const arrows = viewer.querySelectorAll('.gallery-prev, .gallery-next');
         const figures = Array.from(root.querySelectorAll('figure img'), img => img.closest('figure'));
         let group, index, gallery, opener;
         let enteredFullscreen = false;
+
+        function groupFor(figure) {
+            const mosaic = figure.closest('.pat-mosaic');
+            if (mosaic) return Array.from(mosaic.querySelectorAll(':scope > figure'));
+
+            // Sans groupe explicite, une illustration s'ouvre seule.
+            const name = figure.dataset.viewerGroup;
+            const chapter = figure.closest('.pat-section');
+            if (!name || !chapter) return [figure];
+            return figures.filter(item =>
+                item.dataset.viewerGroup === name && item.closest('.pat-section') === chapter &&
+                !item.closest('[data-gallery], .pat-mosaic') && item.querySelector('a[aria-haspopup="dialog"]')
+            );
+        }
 
         function displayPhoto(next) {
             index = (next + group.length) % group.length;
@@ -1514,7 +1529,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
             const previous = stage.firstElementChild;
             stage.replaceChildren(photo);
             dissolve(previous, photo);
-            count.textContent = (index + 1) + ' / ' + group.length;
+            count.textContent = group.length > 1 ? (index + 1) + ' / ' + group.length : '';
             caption.textContent = figure.querySelector('figcaption').textContent;
         }
 
@@ -1538,24 +1553,22 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
                 event.preventDefault();
                 opener = link;
                 gallery = galleries.get(figure.closest('[data-gallery]'));
-                // Isoler les volets introductifs des autres illustrations du chapitre 06.
-                const instruments = figure.closest('#instruments');
-                group = gallery ? gallery.slides : figures.filter(item =>
-                    item.closest('#instruments') === instruments &&
-                    item.dataset.viewerGroup === figure.dataset.viewerGroup &&
-                    !item.closest('[data-gallery]') && item.querySelector('a[aria-haspopup="dialog"]')
-                );
+                group = gallery ? gallery.slides : groupFor(figure);
+                arrows.forEach(button => { button.hidden = group.length === 1; });
                 displayPhoto(group.indexOf(figure));
                 viewer.showModal();
             });
         }
         figures.forEach(enableViewer);
 
-        bindNavigation(viewer, stage, delta => displayPhoto(index + delta));
+        bindNavigation(viewer, stage, delta => {
+            if (group.length > 1) displayPhoto(index + delta);
+        });
         viewer.addEventListener('keydown', event => {
             if (event.key !== 'Tab') return;
-            const first = viewer.querySelector('button:not([hidden])');
-            const last = viewer.querySelector('.gallery-next');
+            const buttons = viewer.querySelectorAll('button:not([hidden])');
+            const first = buttons[0];
+            const last = buttons[buttons.length - 1];
             if (event.target === (event.shiftKey ? first : last)) {
                 event.preventDefault();
                 (event.shiftKey ? last : first).focus();
