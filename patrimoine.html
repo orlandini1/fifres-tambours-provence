@@ -357,25 +357,127 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
 .design-v2 #frejus summary h3 { font-size: clamp(24px, 2.4vw, 33px); }
 .design-v2 #instruments .explore-content { max-width: 74ch; }
 .design-v2 #instruments .pat-split { margin-block: 48px; }
+.design-v2 #instruments .pat-split > div { min-width: 0; }
+.design-v2 #instruments figure a { display: block; }
+.design-v2 #instruments figcaption { text-align: center; }
+.design-v2 #instruments .pat-split .drum-photo { margin-bottom: 24px; }
+@media (min-width: 761px) {
+    .design-v2 #instruments .pat-split > div > p { min-height: 2lh; }
+    .design-v2 #instruments .pat-split .drum-photo a {
+        display: grid;
+        align-items: center;
+        aspect-ratio: 2048 / 1216;
+        background: #eee7d9;
+    }
+}
+/* Les reportages conservent leurs liens et leurs légendes sans script. */
+.design-v2 #instruments .drum-report summary { gap: 12px; padding-block: 16px; }
+.design-v2 #instruments .drum-report summary span {
+    flex: 1;
+    color: #591820;
+    font: 600 clamp(19px, 1.65vw, 24px)/1.18 'Cormorant Garamond', Georgia, serif;
+    text-wrap: pretty;
+}
+.design-v2 #instruments .drum-report summary small { white-space: nowrap; color: #795622; }
+.design-v2 #instruments .drum-report .explore-content { max-width: none; }
+.design-v2 #instruments .drum-gallery:not(.gallery-ready) {
+    display: grid;
+    gap: 24px 16px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    align-items: center;
+}
+.design-v2 #instruments .gallery-ready figure a {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    aspect-ratio: 5 / 4;
+    width: 100%;
+    max-height: 48vh;
+    background: #eee7d9;
+}
+.design-v2 #instruments .gallery-ready figure img {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: none;
+}
+.design-v2 #instruments .gallery-controls {
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    color: #591820;
+}
+.design-v2 #instruments .gallery-controls button { position: static; transform: none; }
+/* Garder les flèches sous le cadre, quelle que soit la longueur de la légende. */
+@supports (grid-template-rows: subgrid) {
+    .design-v2 #instruments .drum-gallery.gallery-ready {
+        display: grid;
+        grid-template-rows: auto auto auto;
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .design-v2 #instruments .gallery-ready figure:not([hidden]) {
+        display: grid;
+        grid-area: 1 / 1 / 4;
+        grid-template-rows: subgrid;
+    }
+    .design-v2 #instruments .gallery-controls { grid-area: 2 / 1; position: relative; }
+    .design-v2 #instruments .gallery-ready figcaption { grid-row: 3; }
+}
+.design-v2 #instruments .drum-report :focus-visible,
+.design-v2 #instruments .drum-photo a:focus-visible { outline: 2px solid #741e27; outline-offset: 3px; }
 .design-v2 #instruments .pat-artisan { align-items: center; border-left: 3px solid #ad9058; }
 .design-v2 #instruments .pat-artisan h3 { margin-top: 0; }
-.design-v2 #instruments .pat-placeholder {
-    min-height: 0;
-    border: 0;
-    border-top: 1px solid #ad9058;
-    padding: 18px 0;
-    background: transparent;
-    text-align: left;
-    place-items: start;
-    font: 19px/1.35 'Cormorant Garamond', Georgia, serif;
+.design-v2 #instruments .pat-mosaic {
+    margin-top: 28px;
+    gap: 32px clamp(16px, 2vw, 28px);
+    grid-template-columns: minmax(0, 1fr);
+    counter-reset: geste;
 }
-.design-v2 #instruments .pat-mosaic { margin-top: 28px; gap: 12px 32px; counter-reset: geste; }
-.design-v2 #instruments .pat-mosaic .pat-placeholder::before {
+.design-v2 #instruments .pat-mosaic figure {
+    border-top: 1px solid #ad9058;
+    padding-top: 12px;
+}
+.design-v2 #instruments .pat-mosaic figure::before {
+    display: block;
     counter-increment: geste;
     content: "0" counter(geste) " " / "";
     font: bold 13px/1.5 Arial, sans-serif;
     color: #795622;
     margin-bottom: 12px;
+}
+.design-v2 #instruments .pat-mosaic img {
+    max-height: 65vh;
+    object-fit: contain;
+    background: #eee7d9;
+}
+.design-v2 #instruments .pat-mosaic figcaption {
+    text-align: left;
+    color: #591820;
+    text-wrap: pretty;
+    font: 500 clamp(19px, 1.55vw, 23px)/1.3 'Cormorant Garamond', Georgia, serif;
+}
+@media (min-width: 600px) {
+    .design-v2 #instruments .pat-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .design-v2 #instruments .pat-mosaic img { max-height: none; }
+    .design-v2 #instruments .pat-mosaic figure:nth-child(6) img { aspect-ratio: 3 / 4; }
+    .design-v2 #instruments .pat-mosaic figure:last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+    .design-v2 #instruments .pat-mosaic figure:nth-child(5) img { aspect-ratio: 3 / 4; }
+    .design-v2 #instruments .pat-mosaic figure:last-child {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        column-gap: 24px;
+        align-items: center;
+    }
+    .design-v2 #instruments .pat-mosaic figure:last-child::before { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+    /* Quatre portraits, puis trois vues de bachas de formats différents. */
+    .design-v2 #instruments .pat-mosaic { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .design-v2 #instruments .pat-mosaic figure { grid-column: span 3; }
+    .design-v2 #instruments .pat-mosaic figure:nth-child(5) { grid-column: span 4; }
+    .design-v2 #instruments .pat-mosaic figure:last-child { grid-column: span 5; }
 }
 .design-v2 #sources { border-top: 1px solid #ad9058; }
 .design-v2 #sources ul { margin: 0; padding: 0; list-style: none; }
@@ -388,8 +490,6 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
     .design-v2 #frejus .explore-content p { line-height: 1.8; }
     .design-v2 #musique .hist-split { margin-top: 8px; gap: 20px; }
     .design-v2 #musique details:first-of-type .hist-split figure { width: 84%; margin-inline: auto; }
-    .design-v2 #instruments .pat-mosaic { grid-template-columns: 1fr; gap: 0; }
-    .design-v2 #instruments .pat-mosaic .pat-placeholder { grid-template-columns: 34px 1fr; }
 }
 
 /* Le contenu est visible par défaut, même en l'absence de script. */
@@ -856,7 +956,243 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 <aside class="frejus-source"><h3>Les comptes communaux</h3>
     <p><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf">Inventaire sommaire des archives communales de Fréjus antérieures à 1790</a>, dit d’Anthoine, série CC (PDF).</p>
 </aside>
-<div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Une tradition attestée dès le XVIᵉ siècle</h3></summary><div class="explore-content"><p>Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la cité.</p><p>Dès 1541, la communauté rémunère un tambour de guerre au service de la ville. Le 8 avril 1543, une délibération municipale mentionne le versement de gages à un « taborin et fiffre ».</p><p>Au cours du XVIᵉ siècle, plusieurs délibérations attestent l'utilisation du tambour pour le recrutement et le rassemblement des hommes en armes.</p></div></details><details class="editorial-unit explore"><summary><h3>Au service de la communauté</h3></summary><div class="explore-content"><p>À la fin du XVIIᵉ siècle et au début du XVIIIᵉ siècle, les archives mentionnent également les tambours de la garde de la ville et de la milice fréjusienne.</p><p>En 1721, durant la période de la grande peste de Provence, la communauté rémunère un tambour chargé de battre la relève des postes de garde de la porte Saint-François.</p></div></details><details class="editorial-unit explore"><summary><h3>Les fifres et tambours dans la tradition des bravades</h3></summary><div class="explore-content"><p>En 1783, à l'occasion de la fête de saint François de Paule, les délibérations municipales prévoient la participation de cinquante fusiliers à la procession, ainsi que la rémunération de quatre tambours avec leurs fifres. À cette occasion, la communauté renouvelle également le vœu formulé en 1720.</p><p>Ce témoignage atteste la présence des fifres et tambours au sein de la Bravade de Fréjus dès le XVIIIᵉ siècle.</p><p>Aujourd'hui, les Fifres et Tambours du 1ᵉʳ Régiment de Provence contribuent à faire vivre un patrimoine musical dont les archives fréjusiennes témoignent depuis près de cinq siècles.</p></div></details></div></section><section id="instruments" class="pat-section"><p class="eyebrow">06 · Les instruments</p><h2>Des instruments et des savoir-faire</h2><div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Le fifre, une identité sonore singulière</h3></summary><div class="explore-content"><p>Le fifre est une petite flûte traversière sans clés, traditionnellement percée de six trous de jeu, voire de sept dans certaines régions, notamment dans le pays niçois et le Sud-Ouest de la France. Sa sonorité caractéristique est traditionnellement associée au tambour, aussi bien dans les musiques militaires que dans les traditions populaires.</p><p>Si la plupart des formations françaises actuelles utilisent des fifres en mi bémol, les Fifres et Tambours du 1ᵉʳ Régiment de Provence se distinguent par l'utilisation de fifres en si bémol.</p><p>Ce choix instrumental s'inscrit dans une démarche entreprise à Fréjus dès 2009. Il répond à des exigences de qualité instrumentale, mais également à une recherche esthétique privilégiant une sonorité moins stridente, plus chaleureuse et offrant de belles possibilités d'expression musicale.</p></div></details><details class="editorial-unit explore"><summary><h3>Des instruments de qualité</h3></summary><div class="explore-content"><p>Le modèle de référence de la formation est le fifre à six trous.</p><p>Certains musiciens utilisent également des modèles de facture plus élaborée, à six ou même à dix trous. Ces derniers facilitent notamment l'exécution de certaines notes chromatiques et élargissent les possibilités de jeu.</p><p>Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.</p></div></details><details class="editorial-unit explore"><summary><h3>Le tambour français d’inspiration historique</h3></summary><div class="explore-content"><p>Les Fifres et Tambours du 1<sup>er</sup> Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.</p><p>D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.</p><p>Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.</p></div></details><details class="editorial-unit explore"><summary><h3>Une esthétique d'inspiration historique</h3></summary><div class="explore-content"><p>Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.</p><p>Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.</p></div></details><details class="editorial-unit explore"><summary><h3>Un patrimoine instrumental restauré et enrichi</h3></summary><div class="explore-content"><p>Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.</p><p>La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.</p></div></details><div class="pat-split"><div><h3>La rénovation</h3><p>Quatre tambours Cappelle et deux bachas ont été rénovés.</p><figure class="pat-placeholder">Les quatre tambours Cappelle après rénovation</figure></div><div><h3>La fabrication</h3><p>Trois nouveaux tambours et deux tambours basses ont ensuite été fabriqués.</p><figure class="pat-placeholder">Les trois nouveaux tambours terminés</figure></div></div><div class="pat-artisan"><div><h3>Un savoir-faire artisanal au service de la formation</h3><p>Charpentier-couvreur de métier, Grégory Lerda, d'abord tambour basse puis tambour au sein de la formation, a mis son savoir-faire professionnel au service de l'ensemble.</p><p>Il a notamment réalisé les fûts en bois des trois nouveaux tambours et des deux nouveaux tambours basses. Il a également conçu et fabriqué une presse artisanale permettant la mise en tension des cordages.</p><p>Son travail ne s'est pas limité aux instruments de musique, puisqu'il a aussi confectionné les pertuisanes qui équipent les gardes du drapeau.</p><p>Par son investissement, son ingéniosité et ses compétences artisanales, Grégory a largement contribué à la construction de l'identité visuelle et instrumentale de la formation.</p></div><figure class="pat-placeholder">Grégory Lerda et sa presse artisanale</figure></div><h3>Les gestes et les savoir-faire</h3><div class="pat-mosaic"><figure class="pat-placeholder">Montage de la contre-partie du déclencheur</figure><figure class="pat-placeholder">Perçage de l'évent par Grégory Lerda</figure><figure class="pat-placeholder">Confection d'un œil cousu par Grégory Lerda</figure><figure class="pat-placeholder">Montage d'une peau naturelle sur un tambour basse de type bachas par Paul Lyan, un savoir-faire traditionnel aujourd'hui peu répandu.</figure><figure class="pat-placeholder">Montage d'un tambour basse de type bachas par Paul Lyan</figure><figure class="pat-placeholder">Mise en peinture d'un cercle par Jérôme Orlandini</figure></div></div></section>
+<div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Une tradition attestée dès le XVIᵉ siècle</h3></summary><div class="explore-content"><p>Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la cité.</p><p>Dès 1541, la communauté rémunère un tambour de guerre au service de la ville. Le 8 avril 1543, une délibération municipale mentionne le versement de gages à un « taborin et fiffre ».</p><p>Au cours du XVIᵉ siècle, plusieurs délibérations attestent l'utilisation du tambour pour le recrutement et le rassemblement des hommes en armes.</p></div></details><details class="editorial-unit explore"><summary><h3>Au service de la communauté</h3></summary><div class="explore-content"><p>À la fin du XVIIᵉ siècle et au début du XVIIIᵉ siècle, les archives mentionnent également les tambours de la garde de la ville et de la milice fréjusienne.</p><p>En 1721, durant la période de la grande peste de Provence, la communauté rémunère un tambour chargé de battre la relève des postes de garde de la porte Saint-François.</p></div></details><details class="editorial-unit explore"><summary><h3>Les fifres et tambours dans la tradition des bravades</h3></summary><div class="explore-content"><p>En 1783, à l'occasion de la fête de saint François de Paule, les délibérations municipales prévoient la participation de cinquante fusiliers à la procession, ainsi que la rémunération de quatre tambours avec leurs fifres. À cette occasion, la communauté renouvelle également le vœu formulé en 1720.</p><p>Ce témoignage atteste la présence des fifres et tambours au sein de la Bravade de Fréjus dès le XVIIIᵉ siècle.</p><p>Aujourd'hui, les Fifres et Tambours du 1ᵉʳ Régiment de Provence contribuent à faire vivre un patrimoine musical dont les archives fréjusiennes témoignent depuis près de cinq siècles.</p></div></details></div></section><section id="instruments" class="pat-section"><p class="eyebrow">06 · Les instruments</p><h2>Des instruments et des savoir-faire</h2><div class="editorial-body"><details class="editorial-unit explore" open><summary><h3>Le fifre, une identité sonore singulière</h3></summary><div class="explore-content"><p>Le fifre est une petite flûte traversière sans clés, traditionnellement percée de six trous de jeu, voire de sept dans certaines régions, notamment dans le pays niçois et le Sud-Ouest de la France. Sa sonorité caractéristique est traditionnellement associée au tambour, aussi bien dans les musiques militaires que dans les traditions populaires.</p><p>Si la plupart des formations françaises actuelles utilisent des fifres en mi bémol, les Fifres et Tambours du 1ᵉʳ Régiment de Provence se distinguent par l'utilisation de fifres en si bémol.</p><p>Ce choix instrumental s'inscrit dans une démarche entreprise à Fréjus dès 2009. Il répond à des exigences de qualité instrumentale, mais également à une recherche esthétique privilégiant une sonorité moins stridente, plus chaleureuse et offrant de belles possibilités d'expression musicale.</p></div></details><details class="editorial-unit explore"><summary><h3>Des instruments de qualité</h3></summary><div class="explore-content"><p>Le modèle de référence de la formation est le fifre à six trous.</p><p>Certains musiciens utilisent également des modèles de facture plus élaborée, à six ou même à dix trous. Ces derniers facilitent notamment l'exécution de certaines notes chromatiques et élargissent les possibilités de jeu.</p><p>Ces choix instrumentaux contribuent à façonner l'identité sonore des Fifres et Tambours du 1ᵉʳ Régiment de Provence et accompagnent leur volonté d'explorer un répertoire musical diversifié.</p></div></details><details class="editorial-unit explore"><summary><h3>Le tambour français d’inspiration historique</h3></summary><div class="explore-content"><p>Les Fifres et Tambours du 1<sup>er</sup> Régiment de Provence utilisent des tambours à cordes dont les caractéristiques instrumentales s'inscrivent dans la tradition française.</p><p>D'un diamètre de 15 pouces (38,1 cm), ils sont équipés d'un timbre constitué de quatre boyaux et d'un déclencheur permettant de jouer avec ou sans timbre.</p><p>Si les tambours sont systématiquement utilisés avec leur timbre lors des représentations, la possibilité de jouer détimbré permet notamment de réduire le niveau sonore lors des répétitions.</p></div></details><details class="editorial-unit explore"><summary><h3>Une esthétique d'inspiration historique</h3></summary><div class="explore-content"><p>Dans un souci de cohérence avec les tenues de la formation, les tambours adoptent une esthétique sobre, inspirée des instruments de l'Ancien Régime.</p><p>Les fûts en bois verni, conservant leur aspect naturel, les cercles noirs, les tirants noirs et les baguettes noires contribuent à l'unité visuelle de l'ensemble.</p></div></details><details class="editorial-unit explore"><summary><h3>Un patrimoine instrumental restauré et enrichi</h3></summary><div class="explore-content"><p>Une partie des instruments provient du parc de tambours de La Miougrano de Fréjus datant de la fin des années 1980. Ces tambours ont fait l'objet d'une restauration afin de leur donner une nouvelle vie et de les intégrer à l'identité visuelle de la formation.</p><p>La fabrication de nouveaux tambours a permis de compléter progressivement cet ensemble instrumental, tout en conservant les mêmes caractéristiques esthétiques.</p></div></details><div class="pat-split"><div><h3>La rénovation</h3><p>Quatre tambours Cappelle et deux bachas ont été rénovés.</p>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/principales/cappelle-quatre-tambours-renoves.webp"><img src="images/patrimoine/instruments/principales/cappelle-quatre-tambours-renoves.webp" width="2048" height="761" loading="lazy" decoding="async" alt="Quatre tambours à fût de bois, cercles et tirants noirs, alignés côte à côte."></a>
+    <figcaption>Les quatre tambours Cappelle après rénovation</figcaption>
+</figure>
+<details class="explore drum-report">
+    <summary><span>Rénovation des quatre tambours Cappelle</span> <small>9 vues</small></summary>
+    <div class="explore-content">
+        <div class="drum-gallery" data-gallery aria-label="Rénovation des quatre tambours Cappelle">
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/01-tambour-avant-renovation.webp"><img src="images/patrimoine/instruments/01-cappelle/01-tambour-avant-renovation.webp" width="1851" height="2048" loading="lazy" decoding="async" alt="Tambour bleu à cordage et tirants clairs avant démontage."></a>
+    <figcaption>Un tambour Cappelle avant rénovation, avec son fût bleu.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/02-demontage.webp"><img src="images/patrimoine/instruments/01-cappelle/02-demontage.webp" width="2048" height="1474" loading="lazy" decoding="async" alt="Fût bleu, cercles noirs, peaux et petites pièces disposés séparément."></a>
+    <figcaption>Le tambour démonté : fût, cercles, peaux et accessoires.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/03-fut-bois.webp"><img src="images/patrimoine/instruments/01-cappelle/03-fut-bois.webp" width="1770" height="1680" loading="lazy" decoding="async" alt="Fût cylindrique en bois clair mis à nu."></a>
+    <figcaption>Le fût en bois, débarrassé de son ancien revêtement.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/04-tirants-anciens.webp"><img src="images/patrimoine/instruments/01-cappelle/04-tirants-anciens.webp" width="2048" height="302" loading="lazy" decoding="async" alt="Rangée de tirants clairs retirés du tambour."></a>
+    <figcaption>Les anciens tirants clairs.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/05-tirants-noirs.webp"><img src="images/patrimoine/instruments/01-cappelle/05-tirants-noirs.webp" width="2048" height="339" loading="lazy" decoding="async" alt="Rangée de tirants noirs neufs."></a>
+    <figcaption>Les tirants noirs destinés au remontage.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/06-declencheur.webp"><img src="images/patrimoine/instruments/01-cappelle/06-declencheur.webp" width="2048" height="2005" loading="lazy" decoding="async" alt="Déclencheur métallique fixé sur le fût en bois verni."></a>
+    <figcaption>Le fût après finition, équipé de son déclencheur.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/07-cercles.webp"><img src="images/patrimoine/instruments/01-cappelle/07-cercles.webp" width="1740" height="2048" loading="lazy" decoding="async" alt="Fût et cercles noirs assemblés sans le cordage."></a>
+    <figcaption>Le fût équipé des cercles, avant la pose du cordage.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/08-tambour-remonte.webp"><img src="images/patrimoine/instruments/01-cappelle/08-tambour-remonte.webp" width="2048" height="2041" loading="lazy" decoding="async" alt="Vue de face du tambour remonté, avec son déclencheur et ses tirants."></a>
+    <figcaption>Le tambour remonté, avec son cordage et son timbre.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/01-cappelle/09-tambour-porte.webp"><img src="images/patrimoine/instruments/01-cappelle/09-tambour-porte.webp" width="1725" height="2048" loading="lazy" decoding="async" alt="Tambour rénové suspendu à un baudrier blanc."></a>
+    <figcaption>Le tambour rénové avec son baudrier.</figcaption>
+</figure>
+        </div>
+    </div>
+</details>
+<details class="explore drum-report">
+    <summary><span>Rénovation des deux bachas</span> <small>11 vues</small></summary>
+    <div class="explore-content">
+        <div class="drum-gallery" data-gallery aria-label="Rénovation des deux bachas">
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/01-fut-nu.webp"><img src="images/patrimoine/instruments/02-bachas/01-fut-nu.webp" width="1964" height="2048" loading="lazy" decoding="async" alt="Fût de bachas au bois encore grisé."></a>
+    <figcaption>Un fût de bachas avant la rénovation de sa finition.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/02-fut-bois.webp"><img src="images/patrimoine/instruments/02-bachas/02-fut-bois.webp" width="2048" height="2048" loading="lazy" decoding="async" alt="Surface du bois après rénovation du fût."></a>
+    <figcaption>Le bois du fût après rénovation.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/03-cercles.webp"><img src="images/patrimoine/instruments/02-bachas/03-cercles.webp" width="2047" height="1164" loading="lazy" decoding="async" alt="Deux cercles de bois croisés sur une table."></a>
+    <figcaption>Les cercles de bois.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/07-bachas-peinture-cercles-jerome-orlandini.webp"><img src="images/patrimoine/instruments/gestes/07-bachas-peinture-cercles-jerome-orlandini.webp" width="2048" height="1576" loading="lazy" decoding="async" alt="Jérôme Orlandini applique au pinceau la peinture noire sur le cercle posé à plat."></a>
+    <figcaption>Mise en peinture des cercles par Jérôme Orlandini.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/04-trempage-peau.webp"><img src="images/patrimoine/instruments/02-bachas/04-trempage-peau.webp" width="1417" height="2047" loading="lazy" decoding="async" alt="Peau immergée dans un récipient bleu."></a>
+    <figcaption>Le trempage d’une peau naturelle avant son montage.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/05-peau-cercle.webp"><img src="images/patrimoine/instruments/02-bachas/05-peau-cercle.webp" width="2048" height="1538" loading="lazy" decoding="async" alt="Peau tendue sur un cercle et retenue par des attaches."></a>
+    <figcaption>La peau naturelle maintenue sur son cercle pendant le travail de montage.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/06-montage-peau-paul-lyan.webp"><img src="images/patrimoine/instruments/02-bachas/06-montage-peau-paul-lyan.webp" width="2048" height="2038" loading="lazy" decoding="async" alt="Les mains de Paul Lyan ajustent la peau naturelle autour du cercle."></a>
+    <figcaption>Montage d’une peau naturelle sur un tambour basse de type bachas par Paul Lyan, un savoir-faire traditionnel aujourd’hui peu répandu.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/07-fut-avec-cercles.webp"><img src="images/patrimoine/instruments/02-bachas/07-fut-avec-cercles.webp" width="2019" height="2048" loading="lazy" decoding="async" alt="Fût de bachas entre ses deux cercles noirs."></a>
+    <figcaption>Le fût équipé de ses cercles noirs.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/06-bachas-montage-paul-lyan.webp"><img src="images/patrimoine/instruments/gestes/06-bachas-montage-paul-lyan.webp" width="1152" height="2048" loading="lazy" decoding="async" alt="Paul Lyan travaille sur le cordage au niveau du cercle supérieur du bachas."></a>
+    <figcaption>Montage d’un bachas par Paul Lyan.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/01-bachas-montage-paul-lyan-vue-video.webp"><img src="images/patrimoine/instruments/gestes/01-bachas-montage-paul-lyan-vue-video.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Paul Lyan ajuste le cordage au bas du fût posé sur l’établi."></a>
+    <figcaption>Montage d’un bachas par Paul Lyan (image extraite de la vidéo).</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/02-bachas/08-bachas-remonte.webp"><img src="images/patrimoine/instruments/02-bachas/08-bachas-remonte.webp" width="1152" height="2048" loading="lazy" decoding="async" alt="Bachas remonté, posé sur une table d’atelier."></a>
+    <figcaption>Un bachas remonté, à l’atelier.</figcaption>
+</figure>
+        </div>
+    </div>
+</details>
+</div><div><h3>La fabrication</h3><p>Trois nouveaux tambours et deux tambours basses ont ensuite été fabriqués.</p>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/principales/lerda-trois-tambours-termines.webp"><img src="images/patrimoine/instruments/principales/lerda-trois-tambours-termines.webp" width="2048" height="1216" loading="lazy" decoding="async" alt="Trois tambours neufs, vus en perspective, avec leurs cordages clairs."></a>
+    <figcaption>Les trois nouveaux tambours terminés</figcaption>
+</figure>
+<details class="explore drum-report">
+    <summary><span>Fabrication des trois tambours Lerda</span> <small>13 vues</small></summary>
+    <div class="explore-content">
+        <div class="drum-gallery" data-gallery aria-label="Fabrication des trois tambours Lerda">
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/01-fut-bois-brut.webp"><img src="images/patrimoine/instruments/03-lerda/01-fut-bois-brut.webp" width="1937" height="2048" loading="lazy" decoding="async" alt="Fût en bois brut assemblé, vu de trois quarts."></a>
+    <figcaption>Le fût en bois assemblé, avant finition.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/02-finition-bois.webp"><img src="images/patrimoine/instruments/03-lerda/02-finition-bois.webp" width="1570" height="2048" loading="lazy" decoding="async" alt="Détail du veinage du bois après finition."></a>
+    <figcaption>Le veinage du bois du fût après finition.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/03-lerda-percage-fixations-declencheur.webp"><img src="images/patrimoine/instruments/gestes/03-lerda-percage-fixations-declencheur.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda tient la perceuse face au fût du tambour."></a>
+    <figcaption>Perçage des trous de fixation du déclencheur par Grégory Lerda.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/03-percages-fut.webp"><img src="images/patrimoine/instruments/03-lerda/03-percages-fut.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Perçages alignés sur le flanc du fût."></a>
+    <figcaption>Les perçages du fût pour recevoir les accessoires.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/02-lerda-montage-contrepartie.webp"><img src="images/patrimoine/instruments/gestes/02-lerda-montage-contrepartie.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda visse la contrepartie noire sur le fût en bois."></a>
+    <figcaption>Mise en place de la contrepartie du déclencheur par Grégory Lerda.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/04-contrepartie.webp"><img src="images/patrimoine/instruments/03-lerda/04-contrepartie.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Contre-partie du déclencheur déjà fixée au fût placé dans la presse."></a>
+    <figcaption>Le fût équipé de la contre-partie du déclencheur, dans la presse.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/05-declencheur.webp"><img src="images/patrimoine/instruments/03-lerda/05-declencheur.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Montage du mécanisme noir sur le côté du fût."></a>
+    <figcaption>Le montage du déclencheur sur le fût.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/06-tambour-presse.webp"><img src="images/patrimoine/instruments/03-lerda/06-tambour-presse.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Tambour et cercles maintenus entre les plateaux de la presse."></a>
+    <figcaption>Le tambour et ses cercles placés dans la presse artisanale.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/04-lerda-oeil-cousu.webp"><img src="images/patrimoine/instruments/gestes/04-lerda-oeil-cousu.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda passe le fil autour du cordage replié en boucle."></a>
+    <figcaption>Confection d’un œil cousu par Grégory Lerda.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/07-mise-en-tension.webp"><img src="images/patrimoine/instruments/03-lerda/07-mise-en-tension.webp" width="1825" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda ajuste les cordages du tambour sous la presse."></a>
+    <figcaption>Grégory Lerda travaille à la mise en tension du cordage avec sa presse.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/gestes/05-lerda-boyaux-timbre.webp"><img src="images/patrimoine/instruments/gestes/05-lerda-boyaux-timbre.webp" width="720" height="960" loading="lazy" decoding="async" alt="Le tambour couché sur ses genoux, Grégory Lerda fixe les boyaux du timbre."></a>
+    <figcaption>Mise en place des boyaux du timbre par Grégory Lerda.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/08-tambour-termine.webp"><img src="images/patrimoine/instruments/03-lerda/08-tambour-termine.webp" width="1091" height="2048" loading="lazy" decoding="async" alt="Tambour assemblé avec ses cercles noirs, son cordage et ses tirants."></a>
+    <figcaption>Un des trois nouveaux tambours, après assemblage.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/03-lerda/09-tambours-en-prestation.webp"><img src="images/patrimoine/instruments/03-lerda/09-tambours-en-prestation.webp" width="2048" height="1683" loading="lazy" decoding="async" alt="Musiciens en tenue jouant des tambours en extérieur."></a>
+    <figcaption>Les tambours en prestation, au sein de la formation.</figcaption>
+</figure>
+        </div>
+    </div>
+</details>
+<details class="explore drum-report">
+    <summary><span>Fabrication des deux tambours basses Lerda</span> <small>8 vues</small></summary>
+    <div class="explore-content">
+        <div class="drum-gallery" data-gallery aria-label="Fabrication des deux tambours basses Lerda">
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/01-mise-en-forme.webp"><img src="images/patrimoine/instruments/04-basses-lerda/01-mise-en-forme.webp" width="826" height="1047" loading="lazy" decoding="async" alt="Bois cintré autour du gabarit et maintenu par une sangle."></a>
+    <figcaption>Mise en forme du bois à l’aide d’un gabarit circulaire et d’une sangle.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/02-fut-nu.webp"><img src="images/patrimoine/instruments/04-basses-lerda/02-fut-nu.webp" width="841" height="899" loading="lazy" decoding="async" alt="Fût nu du tambour basse, vu du dessus."></a>
+    <figcaption>Le fût du tambour basse en bois, avant finition.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/03-cercles-perces.webp"><img src="images/patrimoine/instruments/04-basses-lerda/03-cercles-perces.webp" width="980" height="341" loading="lazy" decoding="async" alt="Perçages régulièrement espacés sur les cercles en bois."></a>
+    <figcaption>Les cercles de bois percés pour le passage des cordages.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/04-essai-assemblage.webp"><img src="images/patrimoine/instruments/04-basses-lerda/04-essai-assemblage.webp" width="826" height="956" loading="lazy" decoding="async" alt="Premier assemblage du fût, de la peau et des cercles clairs."></a>
+    <figcaption>Présentation du fût, des cercles et des peaux avant finition.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/05-comparaison-gabarits.webp"><img src="images/patrimoine/instruments/04-basses-lerda/05-comparaison-gabarits.webp" width="1027" height="577" loading="lazy" decoding="async" alt="Deux tambours de tailles différentes placés côte à côte."></a>
+    <figcaption>Comparaison du gabarit d’un tambour basse en cours de montage avec celui d’un tambour terminé.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/06-cordage.webp"><img src="images/patrimoine/instruments/04-basses-lerda/06-cordage.webp" width="1061" height="1634" loading="lazy" decoding="async" alt="Cordage et tirants installés sur un fût en bois clair."></a>
+    <figcaption>Pose du cordage et des tirants, avant la finition du bois.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/07-basse-terminee.webp"><img src="images/patrimoine/instruments/04-basses-lerda/07-basse-terminee.webp" width="1890" height="2048" loading="lazy" decoding="async" alt="Tambour basse terminé, vu de trois quarts au-dessus de la peau."></a>
+    <figcaption>Un tambour basse terminé, vu de trois quarts.</figcaption>
+</figure>
+<figure>
+    <a href="images/patrimoine/instruments/04-basses-lerda/08-basse-detail.webp"><img src="images/patrimoine/instruments/04-basses-lerda/08-basse-detail.webp" width="1841" height="2048" loading="lazy" decoding="async" alt="Flanc du tambour basse terminé, avec cordage clair et tirants noirs."></a>
+    <figcaption>Vue latérale du tambour basse après finition.</figcaption>
+</figure>
+        </div>
+    </div>
+</details>
+</div></div><div class="pat-artisan"><div><h3>Un savoir-faire artisanal au service de la formation</h3><p>Charpentier-couvreur de métier, Grégory Lerda, d'abord tambour basse puis tambour au sein de la formation, a mis son savoir-faire professionnel au service de l'ensemble.</p><p>Il a notamment réalisé les fûts en bois des trois nouveaux tambours et des deux nouveaux tambours basses. Il a également conçu et fabriqué une presse artisanale permettant la mise en tension des cordages.</p><p>Son travail ne s'est pas limité aux instruments de musique, puisqu'il a aussi confectionné les pertuisanes qui équipent les gardes du drapeau.</p><p>Par son investissement, son ingéniosité et ses compétences artisanales, Grégory a largement contribué à la construction de l'identité visuelle et instrumentale de la formation.</p></div>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/principales/gregory-lerda-presse-artisanale.webp"><img src="images/patrimoine/instruments/principales/gregory-lerda-presse-artisanale.webp" width="1974" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda à côté du tambour maintenu dans sa presse."></a>
+    <figcaption>Grégory Lerda et sa presse artisanale</figcaption>
+</figure>
+</div><h3>Les gestes et les savoir-faire</h3><div class="pat-mosaic">
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/gestes/02-lerda-montage-contrepartie.webp"><img src="images/patrimoine/instruments/gestes/02-lerda-montage-contrepartie.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda visse la contrepartie noire sur le fût en bois."></a>
+    <figcaption>Mise en place de la contrepartie du déclencheur par Grégory Lerda.</figcaption>
+</figure>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/gestes/03-lerda-percage-fixations-declencheur.webp"><img src="images/patrimoine/instruments/gestes/03-lerda-percage-fixations-declencheur.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda tient la perceuse face au fût du tambour."></a>
+    <figcaption>Perçage des trous de fixation du déclencheur par Grégory Lerda.</figcaption>
+</figure>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/gestes/04-lerda-oeil-cousu.webp"><img src="images/patrimoine/instruments/gestes/04-lerda-oeil-cousu.webp" width="1536" height="2048" loading="lazy" decoding="async" alt="Grégory Lerda passe le fil autour du cordage replié en boucle."></a>
+    <figcaption>Confection d’un œil cousu par Grégory Lerda.</figcaption>
+</figure>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/gestes/05-lerda-boyaux-timbre.webp"><img src="images/patrimoine/instruments/gestes/05-lerda-boyaux-timbre.webp" width="720" height="960" loading="lazy" decoding="async" alt="Le tambour couché sur ses genoux, Grégory Lerda fixe les boyaux du timbre."></a>
+    <figcaption>Mise en place des boyaux du timbre par Grégory Lerda.</figcaption>
+</figure>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/02-bachas/06-montage-peau-paul-lyan.webp"><img src="images/patrimoine/instruments/02-bachas/06-montage-peau-paul-lyan.webp" width="2048" height="2038" loading="lazy" decoding="async" alt="Les mains de Paul Lyan ajustent la peau naturelle autour du cercle."></a>
+    <figcaption>Montage d'une peau naturelle sur un tambour basse de type bachas par Paul Lyan, un savoir-faire traditionnel aujourd'hui peu répandu.</figcaption>
+</figure>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/gestes/06-bachas-montage-paul-lyan.webp"><img src="images/patrimoine/instruments/gestes/06-bachas-montage-paul-lyan.webp" width="1152" height="2048" loading="lazy" decoding="async" alt="Paul Lyan travaille sur le cordage au niveau du cercle supérieur du bachas."></a>
+    <figcaption>Montage d’un bachas par Paul Lyan.</figcaption>
+</figure>
+<figure class="drum-photo">
+    <a href="images/patrimoine/instruments/gestes/07-bachas-peinture-cercles-jerome-orlandini.webp"><img src="images/patrimoine/instruments/gestes/07-bachas-peinture-cercles-jerome-orlandini.webp" width="2048" height="1576" loading="lazy" decoding="async" alt="Jérôme Orlandini applique au pinceau la peinture noire sur le cercle posé à plat."></a>
+    <figcaption>Mise en peinture des cercles par Jérôme Orlandini.</figcaption>
+</figure>
+</div></div></section>
 <section id="sources" class="pat-section"><p class="eyebrow">07 · Documentation</p><h2>Sources et références</h2><ul><li>Louis Susane, Histoire de l'infanterie française.</li><li>Thoinot Arbeau, Orchésographie, 1589.</li><li>Marin Mersenne, Harmonie universelle, 1636.</li><li>André Danican Philidor, recueil de marches et batteries, 1705.</li><li>Instruction des tambours, 1754.</li><li>Lucien Rousselot, L'Infanterie française 1720–1736.</li><li>Thierry Bouzard, travaux sur le tambour militaire français.</li></ul><p class="pat-note">Maquette de travail : références détaillées, textes et iconographie à compléter avant publication.</p></section></main><footer id="contact"><div><strong>Fifres et Tambours du 1<sup class="ordinal">er</sup> Régiment de Provence</strong><br/>Fréjus · Var · France</div><div><a class="facebook-link" href="https://www.facebook.com/profile.php?id=100063363240680" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="16" fill="#1877F2"/><path fill="#fff" d="M18.5 32V19h4.4l.7-5h-5.1v-3.2c0-1.5.5-2.5 2.6-2.5h2.7V3.8c-.5-.1-2.1-.3-4-.3-4 0-6.7 2.4-6.7 6.8V14H9v5h4.1v13Z"/></svg><span>Suivez-nous sur Facebook</span></a><br/><a href="https://www.lamiougranodefrejus.fr/" rel="noopener noreferrer" target="_blank">La Miougrano de Fréjus – Site officiel</a></div><div><a href="mentions-legales.html">Mentions légales</a></div></footer><script src="js/main.js" defer></script>
 <dialog class="pat-viewer" aria-label="Visionneuse du patrimoine">
     <div class="viewer-tools">
@@ -1032,7 +1368,10 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
                 event.preventDefault();
                 opener = link;
                 gallery = galleries.get(figure.closest('[data-gallery]'));
+                // Les figures du chapitre 06 se consultent séparément des autres chapitres.
+                const instruments = figure.closest('#instruments');
                 group = gallery ? gallery.slides : figures.filter(item =>
+                    item.closest('#instruments') === instruments &&
                     !item.closest('[data-gallery]') && item.querySelector('a[aria-haspopup="dialog"]')
                 );
                 displayPhoto(group.indexOf(figure));
@@ -1268,7 +1607,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 
     // Laisser les commandes et les légendes utilisables au bord de l'écran.
     const protectedElements = Array.from(root.querySelectorAll(
-        'summary, figcaption, .gallery-ready, #frejus .frejus-controls, #frejus table, ' +
+        'summary, figcaption, .gallery-ready, #instruments .drum-photo a, #frejus .frejus-controls, #frejus table, ' +
         '#frejus .record-date a, #frejus .frejus-source, #frejus .frejus-panorama'
     ));
     function avoidOverlap() {

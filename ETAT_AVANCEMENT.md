@@ -2,7 +2,7 @@
 
 ## Situation actuelle
 
-Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. La validation graphique et ergonomique définitive reste liée aux essais sur Netlify. Le complément consacré à Fréjus est en attente de validation locale. L’étape 4 n’est pas engagée.
+Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. La validation graphique et ergonomique définitive reste liée aux essais sur Netlify. L’iconographie du chapitre 06 est intégrée localement et attend l’accord du responsable avant tout commit ou envoi. L’étape 4 n’est pas engagée.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -111,3 +111,40 @@ Les six nouveaux témoignages ont été contrôlés dans les 232 pages du PDF fo
 - Neuf sélections directes par format, parcours avant et arrière, tabulation, flèches, Début et Fin, ouverture des trois volets d’origine, transitions et réduction des animations. Balayages dans les deux sens et défilement vertical vérifiés sur les deux formats mobiles.
 - Sans JavaScript, les neuf dates fonctionnent comme ancres vers les neuf notices lisibles à la suite. Tableau, liens et agrandissement du SVG accessibles aux quatre tailles. Aucun débordement horizontal de la page observé.
 - À vérifier en conditions réelles sur Netlify, notamment dans Safari mobile, le chargement des deux JPEG (6,81 Mo au total), les gestes tactiles, les polices distantes et l’ouverture des liens externes. Le positionnement dans l’inventaire par numéro de page dépend de la visionneuse PDF utilisée.
+
+## Chapitre 06 — Des instruments et des savoir-faire
+
+Travail local sur `patrimoine-design-v2` à partir de `dab6f37`, selon le fichier `LISEZ-MOI-CODEX.md` de l’archive `Patrimoine_06_photos_tambours.zip`. Aucun commit ni envoi de cette intégration.
+
+### Premier dossier photographique
+
+- Dans `patrimoine.html`, les trois illustrations principales montrent les quatre Cappelle rénovés, les trois nouveaux tambours terminés et Grégory Lerda à côté de sa presse. Les légendes existantes sont conservées. Les images gardent leurs proportions et leur cadrage intégral.
+- Sous « La rénovation », deux volets proposent les quatre tambours Cappelle (9 vues) et les deux bachas (8 vues). Sous « La fabrication », deux autres présentent les trois tambours Lerda (9 vues) et les deux tambours basses Lerda (8 vues).
+- Les volets sont initialement fermés. Les galeries reprennent les flèches, le compteur, le balayage, la transition et la visionneuse du site, sans lecture automatique. Chaque reportage se parcourt séparément. Les quatre illustrations hors reportage du chapitre forment un groupe distinct dans la visionneuse. Le raccourci de chapitre se masque au contact de ces nouveaux liens.
+- Le geste 04 reprend la sixième vue du reportage sur les bachas, où Paul Lyan monte une peau naturelle. Les 38 emplacements illustrés utilisent 37 fichiers WebP distincts (6,87 Mo) dans `images/patrimoine/instruments/`. Les fichiers sont identiques aux originaux fournis. Le ZIP, les index et les deux variantes de réserve restent hors du dépôt.
+
+### Vérifications locales
+
+- Comparaison avec `dab6f37` du contenu des chapitres 01 à 05 et 07, des textes, titres et libellés existants du chapitre 06. Aucun changement de ces contenus ni des fichiers de `textes-valides/`. Vérification des liens locaux, des empreintes et dimensions des images et de la correspondance des 34 vues et légendes avec `INDEX-PHOTOS.csv`.
+- Chromium 156 en 1 440 × 900 et 1 920 × 1 080, puis en émulation tactile en 390 × 844 et 320 × 568. Ouverture, fermeture et réouverture des quatre volets à la même vue, parcours des 34 photos au clavier, boutons, compteurs, balayages sur mobile, agrandissement, plein écran, fermeture et retour du focus vérifiés. Les commandes restent en place lors des changements de format d’image.
+- Vérification avec réduction des animations et sans JavaScript. Dans ce dernier cas, chaque volet ouvert présente toutes ses vues avec leurs légendes et des liens directs vers les fichiers. Aucun débordement horizontal constaté aux quatre formats.
+- Vérification des sept ancres et du chapitre actif, du raccourci vers les sources, des galeries du drapeau et des documents historiques, de l’agrandissement du panorama de Fréjus et de la sélection de 1687–1688 dans la frise.
+
+### Complément iconographique — Les gestes et les savoir-faire
+
+Le dossier `Patrimoine_06_complement_gestes.zip` complète les cinq emplacements restés vides et ajoute la mise en place des boyaux du timbre. Les six photographies et le photogramme fourni sont copiés à l’identique dans `images/patrimoine/instruments/gestes/`. Avec les 37 fichiers précédents, le chapitre utilise désormais 44 WebP distincts (8,04 Mo) pour 51 emplacements illustrés. Les galeries et la mosaïque partagent les mêmes fichiers.
+
+- Les reportages des quatre Cappelle (9 vues) et des deux tambours basses Lerda (8 vues) restent inchangés.
+- Rénovation des deux bachas (11 vues). La peinture des cercles par Jérôme Orlandini suit les cercles de bois en quatrième position. La photo du montage du bachas par Paul Lyan et le photogramme de la même opération précèdent la vue du bachas remonté. Le montage de la peau naturelle sur son cercle reste une étape distincte.
+- Fabrication des trois tambours Lerda (13 vues). Les clichés du perçage et de la pose de la contrepartie précèdent chacun la vue du résultat déjà présente. L’œil cousu est placé avant la mise en tension et la pose des boyaux du timbre après celle-ci. Le perçage concerne les trous de fixation du déclencheur. L’ancienne mention de l’évent a été corrigée dans la mosaïque.
+- Sur grand écran, la mosaïque réunit quatre gestes de Grégory Lerda, puis deux de Paul Lyan et la peinture des cercles par Jérôme Orlandini. Les sept gestes sont numérotés et accessibles en une colonne sur téléphone. La visionneuse réunit les trois illustrations principales et les sept gestes, indépendamment des quatre reportages. Le script existant est inchangé.
+
+### Vérifications du complément
+
+- Comparaison avec la maquette locale précédente. Les 37 premiers fichiers, les vues des reportages, les trois illustrations principales, les textes du chapitre et les autres chapitres sont conservés. Dimensions, empreintes et légendes des nouveaux fichiers contrôlées avec `INDEX-COMPLEMENT.csv`.
+- Chromium 156 en 1 440 × 900, 1 920 × 1 080, 390 × 844 et 320 × 568. Vérification des 41 vues en galerie, des dix autres illustrations en visionneuse, du clavier, du retour du focus, des volets, de la réduction des animations et des liens sans JavaScript. Balayage testé en émulation tactile. La photographie de Jérôme Orlandini montre les mains, le pinceau et le cercle dans le reportage comme dans la mosaïque.
+- Le chargement différé de deux images de la mosaïque décalait l’ancre Sources. Les dimensions HTML réservent désormais l’espace nécessaire. Position et chapitre actif inchangés avant et après chargement retardé aux quatre formats et en 768 × 1 024.
+
+### À valider
+
+L’ordre des vues dans les reportages, les nouvelles légendes, le classement de l’œil cousu et la disposition de la mosaïque attendent la validation visuelle du responsable. Le MP4 muet reste hors du dépôt. Seul le photogramme fourni à deux secondes est utilisé. Pour les 13,2 secondes de vidéo muette, la proposition à confirmer est un lecteur séparé avec commandes, chargé et lancé uniquement sur demande, sans lecture automatique ni ajout de son. Les essais sur appareil réel et sur Netlify restent à faire après autorisation d’envoi.
