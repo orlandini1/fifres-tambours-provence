@@ -1,4 +1,4 @@
-# 05 — Les fifres et tambours à Fréjus à travers les siècles
+# 05 — Les fifres et tambours à Fréjus sous l'Ancien Régime
 
 ## Complément à la frise chronologique
 

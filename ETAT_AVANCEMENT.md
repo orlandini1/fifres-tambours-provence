@@ -2,7 +2,11 @@
 
 ## Situation actuelle
 
-Le responsable a validé sur Netlify la page Patrimoine du commit `1e99a92`, à l’exception du regroupement des quatre illustrations introductives du chapitre 06. La correction de ce dernier point reste locale sur `patrimoine-design-v2`, en attente d’autorisation avant tout commit ou envoi sur GitHub.
+Le responsable a validé les sept chapitres de la page Patrimoine. Cette version sur `patrimoine-design-v2` constitue le point de sauvegarde avant la séparation des deux rubriques.
+
+Le titre du chapitre 05, « Les fifres et tambours à Fréjus sous l'Ancien Régime », figure dans la page, la navigation et les deux documents de référence des textes validés. Depuis le commit `a728dbe`, les quatre illustrations introductives du chapitre 06 s’agrandissent indépendamment.
+
+La prochaine étape prévue est la création d’une rubrique autonome « Les instruments ». La réorganisation n’a pas commencé. Le chapitre 06 « Des instruments et des savoir-faire » reste intégralement dans la page Patrimoine.
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
@@ -78,7 +82,13 @@ Le réseau de test bloque Google Fonts et le portrait de Grignan sur Wikimedia. 
 
 Les orientations générales figurent dans `CONTEXTE_PROJET.md`. Le trombinoscope, les fonctions audio et la démonstration multipiste restent à l’état de projet. Aucun carrousel de chapitres. L’étape 4 reste en attente.
 
-## Complément au chapitre 05 — Les fifres et tambours à Fréjus à travers les siècles
+## Complément au chapitre 05 — Les fifres et tambours à Fréjus sous l'Ancien Régime
+
+### Perspective d’enrichissement historique — de la Révolution française à 1952
+
+Rechercher et documenter toutes les traces de la présence et de la pratique des fifres et tambours à Fréjus entre la Révolution française et 1952, sans se limiter aux bravades. Ce chantier ultérieur sera mené indépendamment de la construction du site actuel et ne doit pas en retarder l’avancement.
+
+### Intégration initiale du chapitre
 
 Travail local sur `patrimoine-design-v2`, à partir de `01d1446`. Le balisage des autres chapitres et celui des trois volets historiques de Fréjus ont été comparés à cette version et conservés intégralement. Aucune autre page modifiée. Aucun commit ni envoi de ce complément avant validation.
 

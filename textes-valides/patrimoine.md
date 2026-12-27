@@ -117,7 +117,7 @@ plusieurs communautés, notamment à travers la tradition des bravades.
 C'est à la croisée de ces héritages militaires et populaires que s'inscrivent les Fifres et Tambours du 1ᵉʳ
 Régiment de Provence, associant patrimoine historique, tradition musicale et liberté artistique.
 
-Les fifres et tambours à Fréjus à travers les siècles
+Les fifres et tambours à Fréjus sous l'Ancien Régime
 Une tradition attestée dès le XVIᵉ siècle
 
 Les archives municipales de Fréjus témoignent de l'ancienneté de la pratique du fifre et du tambour dans la
