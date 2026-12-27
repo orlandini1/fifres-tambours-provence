@@ -2,11 +2,11 @@
 
 ## Situation actuelle
 
-Le responsable a validé les sept chapitres de la page Patrimoine. Cette version sur `patrimoine-design-v2` constitue le point de sauvegarde avant la séparation des deux rubriques.
+Le responsable a validé les sept chapitres de la page Patrimoine. Le commit `5705f73` sur `patrimoine-design-v2` constitue le point de sauvegarde avant la séparation des deux rubriques.
 
 Le titre du chapitre 05, « Les fifres et tambours à Fréjus sous l'Ancien Régime », figure dans la page, la navigation et les deux documents de référence des textes validés. Depuis le commit `a728dbe`, les quatre illustrations introductives du chapitre 06 s’agrandissent indépendamment.
 
-La prochaine étape prévue est la création d’une rubrique autonome « Les instruments ». La réorganisation n’a pas commencé. Le chapitre 06 « Des instruments et des savoir-faire » reste intégralement dans la page Patrimoine.
+La validation technique de la séparation des rubriques « Patrimoine » et « Les instruments » est acquise. Le responsable a accepté le compte rendu technique et autorisé l’enregistrement sur GitHub exclusivement sur `patrimoine-design-v2`. La validation visuelle et ergonomique sur Netlify reste à effectuer. Les numéros de chapitres des comptes rendus antérieurs désignent la version à sept chapitres.
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
@@ -252,3 +252,30 @@ Chromium 156 en 1 440 × 900 et 1 920 × 1 080 sur ordinateur, puis en émulatio
 - Essais des quatre volets avec animations normales et réduites. Vérification de l’agrandissement, de la légende, de l’absence de flèches et de compteur, des touches gauche et droite, du balayage dans les deux sens sur mobile, de la tabulation, de la fermeture et du retour du focus.
 - Parcours des sept séries conservées. Les quatre reportages de 9, 10, 12 et 8 vues, la mosaïque de sept photos, les trois vues des artisans du drapeau et les deux documents historiques conservent leurs commandes et leurs limites respectives.
 - Sans JavaScript, accès aux quatre illustrations par les volets natifs et vérification des liens directs vers les fichiers. Aucun débordement horizontal constaté.
+
+## Séparation des rubriques Patrimoine et Les instruments
+
+### Modifications réalisées à partir de `5705f73`
+
+- Les dix pages françaises, nouvelle page comprise, proposent « Les instruments » immédiatement après « Patrimoine » dans le menu principal. Les deux rubriques se renvoient également l’une à l’autre par un lien en fin de contenu. La version anglaise et les documents de `textes-valides/` restent inchangés.
+- `patrimoine.html` conserve le bandeau, les chapitres 01 à 05 et les sources. « Sources et références » devient le chapitre 06 dans la page, le sommaire et le raccourci flottant. Celui-ci passe directement de Fréjus aux sources, puis disparaît. Les références restent dans `textes-valides/patrimoine-07-validation.md` sous leur numéro d’origine.
+- L’ancienne adresse `patrimoine.html#instruments` ouvre `instruments.html` par remplacement de l’entrée de l’historique. Sans JavaScript, l’ancre positionne la page sur le lien « Les instruments » après les sources.
+- `instruments.html` reprend l’ancien chapitre 06. Le titre principal « Des instruments et des savoir-faire » est centré sous le nom de la rubrique, entre deux filets dorés. La numérotation de chapitre est retirée et les niveaux des titres sont adaptés. Le premier des quatre volets introductifs reste ouvert au chargement.
+- Les quatre illustrations des volets et les trois photos principales s’agrandissent individuellement. Les quatre reportages conservent leurs 9, 10, 12 et 8 vues. La mosaïque reste une série séparée de sept images. Les 53 emplacements utilisent les 44 fichiers existants, sans déplacement des originaux ni ajout de média.
+- `css/edition.css` et `js/edition.js` regroupent les styles et les comportements communs aux deux pages, notamment les galeries, la visionneuse et les animations. `css/instruments.css` reprend la mise en page propre aux instruments. Le panorama, la frise et la navigation entre chapitres restent propres à Patrimoine.
+
+### Vérifications techniques locales
+
+Chromium 156 en 1 920 × 1 080 et 1 440 × 900 sur ordinateur, puis en émulation tactile en 390 × 844 et 320 × 568.
+
+- Comparaison du contenu avec `5705f73`. Le bandeau, les cinq premiers chapitres, les références et le contenu extrait sont conservés après prise en compte de la numérotation, des niveaux de titres et des sauts de ligne. Aucune autre modification des huit pages françaises déjà présentes hors Patrimoine.
+- Comparaison des dimensions, positions relatives et styles de 288 éléments visibles par format, volets ouverts. Aucun écart relevé dans les zones comparées, notamment pour les proportions et les règles de recadrage des images.
+- Vérification des dix menus, des six ancres du sommaire, du chapitre actif, des cinq passages par le raccourci et de son masquage aux sources. Contrôle des liens réciproques et de l’ancienne ancre au chargement et lors d’un changement de fragment.
+- Parcours des sept séries des deux pages. Vérification des légendes, compteurs, flèches, bouclage, balayages, touches directionnelles, tabulation, fermeture, retour du focus et conservation de la vue après fermeture. Vérification des sept agrandissements individuels des instruments, des transitions, de la réduction des animations et du plein écran sur ordinateur.
+- Vérification des dix dates de la frise et de la visionneuse du panorama. Sans JavaScript, ouverture au clavier des volets natifs, accès aux images et aux liens directs, aux notices et aux sources. Aucun débordement horizontal constaté sur les deux rubriques aux quatre formats.
+
+### Validation visuelle et ergonomique sur Netlify à effectuer
+
+Contrôler sur Netlify le rendu des deux rubriques avec les polices distantes, les menus, les anciens favoris et les gestes sur appareil physique. Les tests locaux ont utilisé les polices de repli et les ressources locales. La vérification de la notice Paris Musées reste en attente.
+
+En émulation tactile à 320 × 568, après deux balayages injectés sans délai entre les mouvements, Chromium a parfois reçu l’appui suivant sans générer de clic. Ce comportement a aussi été reproduit sur `5705f73`. Les essais avec des gestes temporisés ont réussi aux deux formats mobiles. Vérifier notamment l’ouverture d’une autre galerie juste après un balayage rapide.
