@@ -6,7 +6,7 @@ Le responsable a validé les sept chapitres de la page Patrimoine. Le commit `57
 
 Le titre du chapitre 05, « Les fifres et tambours à Fréjus sous l'Ancien Régime », figure dans la page, la navigation et les deux documents de référence des textes validés. Depuis le commit `a728dbe`, les quatre illustrations introductives du chapitre 06 s’agrandissent indépendamment.
 
-La validation technique de la séparation des rubriques « Patrimoine » et « Les instruments » est acquise. Le responsable a accepté le compte rendu technique et autorisé l’enregistrement sur GitHub exclusivement sur `patrimoine-design-v2`. La validation visuelle et ergonomique sur Netlify reste à effectuer. Les numéros de chapitres des comptes rendus antérieurs désignent la version à sept chapitres.
+Les rubriques « Patrimoine » et « Les instruments » sont terminées, sous réserve d’éventuelles retouches lors de la relecture finale du site. Le responsable a définitivement validé leur séparation au commit `2a77a82` sur `patrimoine-design-v2`. Les numéros de chapitres des comptes rendus antérieurs désignent la version à sept chapitres.
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
@@ -274,8 +274,8 @@ Chromium 156 en 1 920 × 1 080 et 1 440 × 900 sur ordinateur, puis en émulatio
 - Parcours des sept séries des deux pages. Vérification des légendes, compteurs, flèches, bouclage, balayages, touches directionnelles, tabulation, fermeture, retour du focus et conservation de la vue après fermeture. Vérification des sept agrandissements individuels des instruments, des transitions, de la réduction des animations et du plein écran sur ordinateur.
 - Vérification des dix dates de la frise et de la visionneuse du panorama. Sans JavaScript, ouverture au clavier des volets natifs, accès aux images et aux liens directs, aux notices et aux sources. Aucun débordement horizontal constaté sur les deux rubriques aux quatre formats.
 
-### Validation visuelle et ergonomique sur Netlify à effectuer
+### Validation définitive après vérification sur Netlify
 
-Contrôler sur Netlify le rendu des deux rubriques avec les polices distantes, les menus, les anciens favoris et les gestes sur appareil physique. Les tests locaux ont utilisé les polices de repli et les ressources locales. La vérification de la notice Paris Musées reste en attente.
+Après vérification sur Netlify, sur ordinateur et smartphone, le responsable a validé la séparation des deux rubriques sur les plans technique, visuel, éditorial et ergonomique. La notice externe de Paris Musées reste à vérifier lors de la relecture finale.
 
-En émulation tactile à 320 × 568, après deux balayages injectés sans délai entre les mouvements, Chromium a parfois reçu l’appui suivant sans générer de clic. Ce comportement a aussi été reproduit sur `5705f73`. Les essais avec des gestes temporisés ont réussi aux deux formats mobiles. Vérifier notamment l’ouverture d’une autre galerie juste après un balayage rapide.
+En émulation tactile à 320 × 568, après deux balayages injectés sans délai entre les mouvements, Chromium a parfois reçu l’appui suivant sans générer de clic. Ce comportement a aussi été reproduit sur `5705f73`. Les essais avec des gestes temporisés ont réussi aux deux formats mobiles.
