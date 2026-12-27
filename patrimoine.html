@@ -326,18 +326,17 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
 }
 .design-v2 #musique .heritage-conclusion h3 { font-style: italic; }
 
-/* Chronologie fréjusienne et inventaire des sources. */
+/* Chronologie fréjusienne. */
 @media (min-width: 960px) {
-    .design-v2 :is(#frejus, #sources) {
+    .design-v2 #frejus {
         display: grid;
         grid-template-columns: 38% minmax(0, 1fr);
         grid-template-rows: auto 1fr;
         column-gap: 7%;
         align-items: start;
     }
-    .design-v2 :is(#frejus, #sources) h2 { font-size: clamp(42px, 4vw, 58px); margin: 0; }
-    .design-v2 :is(#frejus .editorial-body, #sources ul) { grid-area: 1 / 2 / 3; }
-    .design-v2 #sources .pat-note { grid-column: 2; }
+    .design-v2 #frejus h2 { font-size: clamp(42px, 4vw, 58px); margin: 0; }
+    .design-v2 #frejus .editorial-body { grid-area: 1 / 2 / 3; }
 }
 .design-v2 #frejus .editorial-body { border-left: 1px solid #ad9058; padding-left: clamp(18px, 3vw, 40px); }
 .design-v2 #frejus .explore-content { padding-left: 0; }
@@ -502,11 +501,47 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
     .design-v2 #instruments .pat-mosaic figure:nth-child(5) { grid-column: span 4; }
     .design-v2 #instruments .pat-mosaic figure:last-child { grid-column: span 5; }
 }
-.design-v2 #sources { border-top: 1px solid #ad9058; }
-.design-v2 #sources ul { margin: 0; padding: 0; list-style: none; }
-.design-v2 #sources li { padding: 14px 0; border-bottom: 1px solid #d6c6a9; }
-.design-v2 #sources li:first-child { padding-top: 0; }
-.design-v2 #sources .pat-note { margin-top: 24px; }
+/* Sources et références. La lecture se poursuit de haut en bas dans chaque colonne. */
+.design-v2 #sources {
+    border-top: 1px solid #ad9058;
+    --source-gap: clamp(32px, 4vw, 48px);
+}
+.design-v2 #sources h2 { max-width: none; }
+#sources .source-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--source-gap) 6%;
+}
+#sources .source-columns > div { display: grid; gap: var(--source-gap); align-content: start; }
+@supports (grid-template-rows: subgrid) {
+    @media (min-width: 851px) {
+        #sources .source-columns > div {
+            grid-row: span 2;
+            grid-template-rows: subgrid;
+        }
+    }
+}
+#sources section { border-top: 1px solid #ad9058; }
+.design-v2 #sources h3 {
+    margin: 18px 0;
+    font-size: clamp(26px, 2.4vw, 32px);
+}
+#sources ul { margin: 0; padding: 0; list-style: none; }
+#sources li { line-height: 1.55; overflow-wrap: anywhere; text-wrap: pretty; }
+#sources li + li { margin-top: 14px; }
+#sources cite { font-style: italic; }
+#sources a {
+    color: #741e27;
+    text-decoration: underline;
+    text-decoration-color: #ad9058;
+    text-underline-offset: .2em;
+    scroll-margin-top: 85px;
+}
+#sources a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
+#sources .source-date, #sources a[aria-label] { display: inline-block; max-width: 100%; }
+@media (max-width: 850px) {
+    #sources .source-columns { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 480px) {
     .design-v2 #frejus .editorial-body { margin-top: 48px; }
     .design-v2 #frejus .explore-content { padding-inline: 8px; }
@@ -901,6 +936,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
         <div class="frejus-dates" role="navigation" aria-label="Dates des témoignages">
             <a href="#frejus-1541">1541</a>
             <a href="#frejus-1543">8 avril 1543</a>
+            <a href="#frejus-1675">1675</a>
             <a href="#frejus-1676">1676–1677</a>
             <a href="#frejus-1687">1687–1688</a>
             <a href="#frejus-1715">1715–1716</a>
@@ -921,6 +957,12 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
             <p class="record-date">8 avril 1543 <span>Délibération municipale</span></p>
             <h3>« Taborin et fiffre »</h3>
             <p>Ces mots figurent dans une délibération qui mentionne le versement de gages. Au XVIᵉ siècle, le tambour sert notamment à recruter et à rassembler les hommes en armes.</p>
+        </article>
+        <article id="frejus-1675">
+            <p class="record-date">1675 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_982b4581e1e94fafb707f441f341be2f.pdf#page=170" aria-label="BB 22, page 168 de l’inventaire (PDF)">BB 22 · p. 168</a></span></p>
+            <h3>Un régiment de Provence à Fréjus</h3>
+            <p>Plusieurs délibérations municipales attestent la présence à Fréjus d'un régiment désigné sous le nom de « régiment de Provence ». Les fortes pluies et la crue de l'Endre conduisent notamment à prolonger son séjour dans la cité.</p>
+            <p>Si cette présence est attestée, son identification avec le régiment de Grignan, devenu officiellement régiment de Provence en 1684, demeure incertaine.</p>
         </article>
         <article id="frejus-1676">
             <p class="record-date">1676–1677 <span><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf#page=112" aria-label="CC 141, page 99 de l’inventaire (PDF)">CC 141 · p. 99</a></span></p>
@@ -1274,7 +1316,54 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     <figcaption>Mise en peinture des cercles par Jérôme Orlandini.</figcaption>
 </figure>
 </div></div></section>
-<section id="sources" class="pat-section"><p class="eyebrow">07 · Documentation</p><h2>Sources et références</h2><ul><li>Louis Susane, Histoire de l'infanterie française.</li><li>Thoinot Arbeau, Orchésographie, 1589.</li><li>Marin Mersenne, Harmonie universelle, 1636.</li><li>André Danican Philidor, recueil de marches et batteries, 1705.</li><li>Instruction des tambours, 1754.</li><li>Lucien Rousselot, L'Infanterie française 1720–1736.</li><li>Thierry Bouzard, travaux sur le tambour militaire français.</li></ul><p class="pat-note">Maquette de travail : références détaillées, textes et iconographie à compléter avant publication.</p></section></main><footer id="contact"><div><strong>Fifres et Tambours du 1<sup class="ordinal">er</sup> Régiment de Provence</strong><br/>Fréjus · Var · France</div><div><a class="facebook-link" href="https://www.facebook.com/profile.php?id=100063363240680" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="16" fill="#1877F2"/><path fill="#fff" d="M18.5 32V19h4.4l.7-5h-5.1v-3.2c0-1.5.5-2.5 2.6-2.5h2.7V3.8c-.5-.1-2.1-.3-4-.3-4 0-6.7 2.4-6.7 6.8V14H9v5h4.1v13Z"/></svg><span>Suivez-nous sur Facebook</span></a><br/><a href="https://www.lamiougranodefrejus.fr/" rel="noopener noreferrer" target="_blank">La Miougrano de Fréjus – Site officiel</a></div><div><a href="mentions-legales.html">Mentions légales</a></div></footer><script src="js/main.js" defer></script>
+<section id="sources" class="pat-section">
+    <p class="eyebrow">07 · Documentation</p>
+    <h2>Sources et références</h2>
+    <div class="source-columns">
+        <div>
+            <section>
+                <h3>Histoire militaire et uniformologie</h3>
+                <ul>
+                    <li>Louis Susane, <cite>Histoire de l’infanterie française</cite>, Paris, Dumaine, 1876.</li>
+                    <li>Lucien Rousselot, <cite>L’Infanterie française, <span class="source-date">1720–1736</span></cite>, planches uniformologiques.</li>
+                    <li>Alfred de Marbot, <cite>Uniformes Louis XV</cite>, <a href="images/patrimoine/marbot.webp" aria-label="Planche 177 des Uniformes Louis XV de Marbot">planche 177</a>.</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Patrimoine musical et militaire</h3>
+                <ul>
+                    <li>Thoinot Arbeau, <cite>Orchésographie</cite>, 1589. <a href="images/patrimoine/arbeau.jpg" aria-label="Extrait de l’ouvrage de Thoinot Arbeau">Extrait de l’ouvrage</a></li>
+                    <li>Marin Mersenne, <cite>Harmonie universelle</cite>, <span class="source-date">1636–1637.</span></li>
+                    <li>André Danican Philidor, <cite>recueil de marches et batteries de tambour françaises et étrangères</cite>, 1705, bibliothèque municipale de Versailles, manuscrit Mus. 168. <a href="images/patrimoine/philidor.jpg" aria-label="Extrait du recueil de Philidor">Extrait du recueil</a></li>
+                    <li><cite>Instruction pour les tambours</cite>, 1754. <a href="images/patrimoine/instruction.jpg" aria-label="Principes techniques de l’Instruction pour les tambours">Principes techniques</a></li>
+                    <li>Caro, <cite>Principes pour les tambours</cite>, manuscrit. <a href="images/patrimoine/caro.jpg" aria-label="Extrait du manuscrit de Caro">Extrait du manuscrit</a></li>
+                    <li>Chevalier de Lirou, <cite>Marche tactique</cite>, 1767.</li>
+                    <li>Thierry Bouzard, travaux consacrés aux signaux d’ordonnance et au tambour militaire français.</li>
+                </ul>
+            </section>
+        </div>
+        <div>
+            <section>
+                <h3>Histoire locale et traditions fréjusiennes</h3>
+                <ul>
+                    <li>Archives municipales de Fréjus, délibérations et comptes communaux.</li>
+                    <li><a href="https://www.shfr.fr/_files/ugd/f620b8_982b4581e1e94fafb707f441f341be2f.pdf#page=170" type="application/pdf"><cite>Inventaire d'Anthoine des archives communales de Fréjus</cite></a>, série BB, registre BB 22, folios 64, 76 et 77 verso, page 168.</li>
+                    <li><a href="https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf" type="application/pdf"><cite>Inventaire sommaire des archives communales de Fréjus antérieures à 1790</cite></a>, dit d’Anthoine, série CC.</li>
+                    <li>Société d’histoire de Fréjus — <a href="https://www.shfr.fr/instruments-d-erecherche" aria-label="Instruments de recherche de la Société d’histoire de Fréjus">Instruments de recherche</a>.</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Sources iconographiques et crédits photographiques</h3>
+                <ul>
+                    <li>Musée Carnavalet — Paris Musées. <a href="https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-francois-adhemar-de-monteil-comte-de-grignan-1629-1714">Portrait de François Adhémar de Monteil, comte de Grignan</a>, atelier de Nicolas de Largillierre, vers 1670, P2209 — CC0.</li>
+                    <li>Rijksmuseum d’Amsterdam — gravures de Fréjus par Israël Silvestre, vers 1650. <a href="https://id.rijksmuseum.nl/200255468" aria-label="Partie gauche du panorama de Fréjus au Rijksmuseum">Partie gauche</a> et <a href="https://id.rijksmuseum.nl/200255467" aria-label="Partie droite du panorama de Fréjus au Rijksmuseum">partie droite</a> du panorama.</li>
+                    <li>Le château de Grignan en 1671 — page Facebook officielle du château de Grignan.</li>
+                    <li>Portrait de Jean-François de Lirou — Wikipédia.</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</section></main><footer id="contact"><div><strong>Fifres et Tambours du 1<sup class="ordinal">er</sup> Régiment de Provence</strong><br/>Fréjus · Var · France</div><div><a class="facebook-link" href="https://www.facebook.com/profile.php?id=100063363240680" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="16" fill="#1877F2"/><path fill="#fff" d="M18.5 32V19h4.4l.7-5h-5.1v-3.2c0-1.5.5-2.5 2.6-2.5h2.7V3.8c-.5-.1-2.1-.3-4-.3-4 0-6.7 2.4-6.7 6.8V14H9v5h4.1v13Z"/></svg><span>Suivez-nous sur Facebook</span></a><br/><a href="https://www.lamiougranodefrejus.fr/" rel="noopener noreferrer" target="_blank">La Miougrano de Fréjus – Site officiel</a></div><div><a href="mentions-legales.html">Mentions légales</a></div></footer><script src="js/main.js" defer></script>
 <dialog class="pat-viewer" aria-label="Visionneuse du patrimoine">
     <div class="viewer-tools">
         <span class="viewer-count"></span>
@@ -1691,7 +1780,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     const protectedElements = Array.from(root.querySelectorAll(
         'summary, figcaption, .gallery-ready, #instruments .drum-photo a, #instruments .instrument-layout a, ' +
         '#frejus .frejus-controls, #frejus table, ' +
-        '#frejus .record-date a, #frejus .frejus-source, #frejus .frejus-panorama'
+        '#frejus .record-date a, #frejus .frejus-source, #frejus .frejus-panorama, #sources a'
     ));
     function avoidOverlap() {
         if (next.hidden) return;

@@ -2,6 +2,8 @@
 
 ## Situation actuelle
 
+Le chapitre 07 « Sources et références » et le complément de 1675 au chapitre 05 sont intégrés localement sur `patrimoine-design-v2` à partir de `db9346d`. Le responsable a accepté le compte rendu du chapitre 07. L’ensemble reste en attente de son accord avant tout commit ou envoi sur GitHub.
+
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
 ## Transmission initiale du 24 décembre 2026
@@ -93,7 +95,7 @@ Dans `patrimoine.html`, le panorama occupe la largeur du chapitre. La légende c
 
 ### Frise et références
 
-La frise dorée comporte neuf dates de 1541 à 1783. Les références du chapitre initial sont reprises et les deux événements de 1687–1688 partagent une date. La sélection initiale met en valeur CC 179. Le tableau distingue sept fifres et six tambours venant de Callas, Grasse, Roquebrune et Callian des tambours comptés séparément. Le paragraphe fourni sur les « petites bravades » suit le tableau.
+Dans la version `dab6f37`, la frise dorée comportait neuf dates de 1541 à 1783. Les références du chapitre initial sont reprises et les deux événements de 1687–1688 partagent une date. La sélection initiale met en valeur CC 179. Le tableau distingue sept fifres et six tambours venant de Callas, Grasse, Roquebrune et Callian des tambours comptés séparément. Le paragraphe fourni sur les « petites bravades » suit le tableau.
 
 Les six nouveaux témoignages ont été contrôlés dans les 232 pages du PDF fourni, `Inventaire_Anthoine_Frejus_serie_CC.pdf`. Chaque cote renvoie au début du passage dans le [PDF de la série CC](https://www.shfr.fr/_files/ugd/f620b8_18c3b985d61e4059855618c80b5810ab.pdf). La page imprimée est indiquée dans la frise. Le PDF sert de référence et n’a pas été ajouté au dépôt.
 
@@ -173,3 +175,32 @@ Les 39 vues conservent leur ordre relatif. Seize légendes ont été corrigées 
 - Contrôles avec réduction des animations et sans JavaScript. Les quatre figures et les 39 vues restent accessibles par les volets natifs, sans débordement horizontal constaté. Vérification des sept ancres et du chapitre actif, des dix autres illustrations du chapitre 06, des galeries Drapeau et Musique, du panorama et de la frise de Fréjus.
 
 La validation technique, visuelle et éditoriale porte sur l’ensemble du chapitre, y compris les quatre volets introductifs illustrés et les corrections définitives des légendes envoyés au commit `04a4a9b`. Des retouches mineures pourront intervenir lors de la relecture finale du site.
+
+## Chapitre 07 — Sources et références
+
+La liste provisoire et la mention de maquette ont été remplacées dans `patrimoine.html`. Le contenu éditorial est conservé dans `textes-valides/patrimoine-07-validation.md`. Les quatre rubriques sont directement lisibles, sans volet ni nouvelle image. Elles se lisent de haut en bas dans chaque colonne sur ordinateur et à la suite sur une colonne jusqu’à 850 px de large. Les titres des ouvrages sont en italique.
+
+### Références et crédits
+
+- Les trois premières rubriques reprennent les quatorze références communiquées par le responsable, dont le registre BB 22. Cinq liens locaux donnent accès à la planche de Marbot et aux extraits déjà reproduits au chapitre 04 pour Arbeau, Philidor, l’Instruction pour les tambours et Caro.
+- Les crédits reprennent les mentions établies pour le portrait du comte de Grignan (atelier de Nicolas de Largillierre, Paris Musées, musée Carnavalet, P2209, CC0), les deux gravures de Fréjus par Israël Silvestre (Rijksmuseum), le château de Grignan en 1671 (page Facebook officielle du château) et le portrait de Jean-François de Lirou (Wikipédia). Aucune attribution photographique supplémentaire.
+- Les six liens externes renvoient aux séries BB et CC de l’inventaire d’Anthoine, aux instruments de recherche de la Société d’histoire de Fréjus, à la notice du musée Carnavalet et aux deux notices du Rijksmuseum.
+
+### Contrôles et limites avant le complément de 1675
+
+- Concordance des rubriques, des 17 entrées, des italiques et des destinations entre le Markdown et la page. Contrôle du balisage des chapitres 01 à 06 et du pied de page, identiques à `db9346d`. Comparaison de la géométrie et des styles de 191 éléments des six chapitres aux quatre formats habituels, sans différence relevée.
+- Chromium 156 en 1 440 × 900 et 1 920 × 1 080, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des sept ancres, du raccourci vers Sources, de son masquage au dernier chapitre, du parcours des dix liens au clavier dans les deux sens et de la réduction des animations. Les quatre rubriques et les dix liens restent disponibles sans JavaScript. Aucun débordement horizontal constaté, y compris en 768, 850, 851 et 1 024 px de large.
+- Les cinq liens locaux répondent correctement. La politique réseau de l’environnement Cloud ne permet pas de vérifier en ligne les destinations institutionnelles. Les références sans notice certaine restent sans lien externe. À contrôler lors de la validation sur Netlify, notamment sur téléphone réel, les liens distants et le rendu avec les polices du site.
+
+## Complément aux chapitres 05 et 07 — Un régiment de Provence à Fréjus en 1675
+
+La frise compte désormais dix dates. La notice `#frejus-1675` vient en troisième position, entre le 8 avril 1543 et 1676–1677. Elle conserve la réserve sur l’identification du régiment de Provence avec celui de Grignan. La sélection initiale reste 1715–1716 (CC 179). L’ajout reprend la présentation et les commandes existantes, sans changement de CSS ni de JavaScript.
+
+La notice et la rubrique « Histoire locale et traditions fréjusiennes » renvoient au même [inventaire d’Anthoine](https://www.shfr.fr/_files/ugd/f620b8_982b4581e1e94fafb707f441f341be2f.pdf#page=170), série BB, registre BB 22, folios 64, 76 et 77 verso, page imprimée 168 (page 170 du PDF). Le complément est consigné dans `textes-valides/patrimoine-05-validation.md` et la référence dans `textes-valides/patrimoine-07-validation.md`.
+
+### Contrôles après ajout
+
+- Comparaison avec la version locale précédente. Seuls la date, la notice et la référence BB 22 ont été ajoutées à la page. Les 18 entrées et les 11 liens du chapitre 07 concordent avec le document de référence.
+- Chromium 156 en 1 440 × 900 et 1 920 × 1 080, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des dix dates, des commandes de la frise, du clavier, du balayage sur mobile, de l’accès direct à 1675, de la réduction des animations et des ancres sans JavaScript.
+- Vérification des sept chapitres dans le menu, du raccourci flottant, du panorama, des galeries Drapeau et Musique, des illustrations du chapitre 06 et du parcours au clavier des onze liens du chapitre 07. Aucune régression observée.
+- Les deux renvois vers BB 22 reprennent exactement l’adresse fournie. Le réseau de l’environnement a refusé l’accès au PDF (HTTP 403). La correspondance avec la page imprimée reste à vérifier en ligne.
