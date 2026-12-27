@@ -2,7 +2,7 @@
 
 ## Situation actuelle
 
-Le chapitre 07 « Sources et références » et le complément de 1675 au chapitre 05 ont été envoyés sur `patrimoine-design-v2` au commit `7ac8f1b`. Après les essais sur Netlify, la correction de la navigation dans la visionneuse reste locale, en attente d’autorisation avant tout commit ou envoi sur GitHub.
+Le responsable a validé sur Netlify la page Patrimoine du commit `1e99a92`, à l’exception du regroupement des quatre illustrations introductives du chapitre 06. La correction de ce dernier point reste locale sur `patrimoine-design-v2`, en attente d’autorisation avant tout commit ou envoi sur GitHub.
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
@@ -228,3 +228,17 @@ Chromium 156 sur ordinateur en 1 440 × 900 et 1 920 × 1 080, puis en émulatio
 - Contrôle des dix images isolées locales. Pour le portrait distant de Grignan, le chargement de l’image Wikimedia a été simulé dans le navigateur de test afin de vérifier les commandes. Le rendu du portrait distant et la notice Paris Musées n’ont pas été contrôlés localement.
 - Essais avec animations normales et réduites, avec et sans commande de plein écran, retour de la mosaïque à une image isolée, ouverture du panorama et sélection de 1675. Aucun échec JavaScript observé.
 - Sans JavaScript, ouverture au clavier des volets natifs, accès aux illustrations et aux liens, sans débordement horizontal constaté. Le contrôle sur téléphone physique reste à faire après autorisation d’envoi.
+
+## Chapitre 06 — Agrandissement indépendant des quatre illustrations introductives
+
+Les quatre volets partageaient l’attribut `data-viewer-group="instruments-intro"`. Sa suppression sur les quatre figures suffit à activer le mode individuel de la visionneuse. Chaque image s’agrandit seule, sans flèches ni compteur. Les touches directionnelles et les balayages ne changent plus la photo.
+
+La comparaison octet par octet avec `1e99a92` confirme que seules ces quatre suppressions distinguent les deux versions de `patrimoine.html`. Le script, les styles, les recadrages, les textes et les légendes sont conservés.
+
+### Vérifications locales
+
+Chromium 156 en 1 440 × 900 et 1 920 × 1 080 sur ordinateur, puis en émulation tactile en 390 × 844 et 320 × 568.
+
+- Essais des quatre volets avec animations normales et réduites. Vérification de l’agrandissement, de la légende, de l’absence de flèches et de compteur, des touches gauche et droite, du balayage dans les deux sens sur mobile, de la tabulation, de la fermeture et du retour du focus.
+- Parcours des sept séries conservées. Les quatre reportages de 9, 10, 12 et 8 vues, la mosaïque de sept photos, les trois vues des artisans du drapeau et les deux documents historiques conservent leurs commandes et leurs limites respectives.
+- Sans JavaScript, accès aux quatre illustrations par les volets natifs et vérification des liens directs vers les fichiers. Aucun débordement horizontal constaté.
