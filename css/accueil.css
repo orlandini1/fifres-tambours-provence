@@ -1,0 +1,60 @@
+/* Le bandeau photographique reste la présentation par défaut. */
+.hero { position: relative; isolation: isolate; }
+.hero-film {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 12%;
+    pointer-events: none;
+    opacity: 0;
+}
+
+/* Le texte reste en place quand la première image du film remplace la photo. */
+.hero.cinematic {
+    min-height: min(56.25vw, 88vh);
+    min-height: min(56.25vw, 88svh);
+}
+.cinematic .hero-photo {
+    position: absolute;
+    inset: 0;
+}
+.cinematic .hero-photo img { height: 100%; max-height: none; object-fit: cover; }
+.with-film .hero-photo { visibility: hidden; }
+.with-film .hero-film { opacity: 1; }
+.cinematic::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #370f17ed, #46131ac9 29%, #40121999 47%, transparent 70%);
+    pointer-events: none;
+}
+.cinematic .hero-copy {
+    position: relative;
+    z-index: 1;
+    width: 47vw;
+    padding: 40px 0 40px 5vw;
+    text-shadow: 0 2px 12px #23101399;
+}
+.cinematic h1 { font-size: clamp(36px, 4.1vw, 78px); text-wrap: balance; }
+.cinematic .tag { font-size: clamp(23px, 1.8vw, 32px); line-height: 1.35; }
+.cinematic .button { text-shadow: none; }
+.film-toggle {
+    position: absolute;
+    z-index: 1;
+    bottom: clamp(20px, 3vw, 40px);
+    right: clamp(20px, 3vw, 40px);
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid #e2c89a;
+    color: #fff8e9;
+    background: #46131ace;
+    cursor: pointer;
+}
+.film-toggle:not([hidden]) { display: grid; place-items: center; }
+.film-toggle:hover { background: #741e27; }
+.film-toggle:focus-visible { outline: 3px solid #fff8e9; box-shadow: 0 0 0 7px #46131a; }
+.film-toggle:not(.paused) .play-icon, .film-toggle.paused .pause-icon { display: none; }

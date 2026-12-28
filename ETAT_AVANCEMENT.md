@@ -10,7 +10,9 @@ La version des rubriques « Patrimoine » et « Les instruments » issue de la s
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
-Le responsable a définitivement validé la rubrique « Les instruments » dans sa version `ad1d836`, y compris les deux carrousels, les sept fiches détaillées et la présentation allégée des quatre onglets. Le responsable a validé l’esthétique de l’en-tête, la disposition des deux logos et la présentation du menu ouvert sur ordinateur et smartphone au commit `cb0a06e`. La navigation permanente et les enrichissements décrits en fin de document sont en attente de validation de leur intégration.
+Le responsable a définitivement validé la rubrique « Les instruments » dans sa version `ad1d836`, y compris les deux carrousels, les sept fiches détaillées et la présentation allégée des quatre onglets. Le responsable a validé l’esthétique de l’en-tête, la disposition des deux logos et la présentation du menu ouvert sur ordinateur et smartphone au commit `cb0a06e`. La validation de la navigation permanente reste distincte de celle des corrections mobiles.
+
+Le responsable a définitivement validé les corrections des carrousels et de la frise chronologique du commit `e0448ff`. La vidéo d’accueil reste expérimentale et soumise à validation visuelle sur Netlify.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -399,6 +401,24 @@ La branche locale et la branche distante pointaient sur `98073b9` au début de c
 - Chromium 156 à 320 × 568 et 390 × 844 en émulation tactile. Les sept paires présentent une empreinte centrée identique après inversion. Essais complémentaires de changement de police sur le drapeau et la frise, de couleurs forcées, de rotation et de retour au format initial.
 - À 1 440 × 900 et 1 920 × 1 080, les captures du drapeau, des gestes, du premier reportage et de la frise sont identiques avant et après intervention.
 - Aux quatre formats, vérification des 49 photographies des carrousels, des agrandissements et fiches, des dix dates et des bornes de la frise, du clavier, du retour du focus et de l’accès sans JavaScript.
-- Le réseau Cloud a refusé le téléchargement des moteurs supplémentaires de Playwright. Firefox, WebKit et les appareils réels restent à contrôler. Après autorisation, vérifier sur Netlify la version effectivement déployée sur le téléphone concerné.
+- Le réseau Cloud a refusé le téléchargement des moteurs supplémentaires de Playwright. Les contrôles locaux n’ont donc pas couvert Firefox, WebKit ni les appareils physiques.
 
-Travail local sur `patrimoine-design-v2`, en attente d’autorisation avant tout commit et envoi.
+### Validation définitive des corrections mobiles
+
+Le responsable a définitivement validé les deux séries de corrections mobiles enregistrées sur `patrimoine-design-v2` au commit `e0448ff`. Cette validation couvre la largeur des photographies et la disposition des commandes du carrousel du drapeau, ainsi que l’harmonisation des flèches des carrousels d’Instruments, du carrousel du drapeau et de la frise chronologique de Patrimoine.
+
+## Accueil — essai expérimental de vidéo immersive
+
+### Intégration à partir de `e0448ff`
+
+- Seule la page d’accueil française fait l’objet de cet essai. Les styles et le script sont propres à cette page (`css/accueil.css` et `js/accueil.js`). L’en-tête, les deux logos, le menu, les textes et le slogan sont conservés.
+- Sur ordinateur, la vidéo occupe toute la largeur du bandeau, sous un dégradé bordeaux qui maintient la lisibilité du titre et du slogan. La lecture démarre automatiquement, en boucle, sans son. Une commande de 48 × 48 px en bas à droite permet la pause et la reprise à la souris ou au clavier.
+- La photographie d’Entrevaux reste visible jusqu’au démarrage de la vidéo. Elle conserve sa présentation initiale sur smartphone, sans JavaScript, en cas de réduction des animations, d’économie de données signalée par le navigateur, d’erreur de chargement ou de refus de lecture automatique. Le MP4 n’est demandé qu’à partir de 761 px avec un pointeur principal précis et le survol disponible, hors réduction des animations et économie de données.
+- Seule source utilisée, `FT1RP_accueil_paysage_essai_02.mp4`, fournie par le responsable. La copie du site dans `videos/` est encodée en H.264, 1 600 × 900, sans piste audio, avec les métadonnées de lecture en tête du fichier. Durée de 20,2 secondes, 606 images à 30 images/s. Le poids passe de 13 134 354 à 7 914 081 octets, soit une réduction de 39,7 %.
+
+### Vérifications et validation restante
+
+- Chromium 156 en 1 920 × 1 080 et 1 440 × 900. Contrôle du démarrage, d’un passage complet en boucle, de la pause et de la reprise, du clavier, du menu et du retour à la photographie après changement de taille ou de préférence d’animation.
+- En émulation tactile à 390 × 844 et 320 × 568, les captures correspondent à celles de l’accueil initial et aucune requête vidéo n’est émise. Vérification complémentaire en paysage à 844 × 390 et 932 × 430, ainsi qu’à 1 024 × 768 avec pointeur tactile.
+- Aux quatre formats habituels, comparaison de l’accueil initial avec le rendu sans JavaScript et avec réduction des animations. Contrôle du repli photographique en simulant un refus de lecture, un fichier indisponible et l’économie de données.
+- Le responsable a autorisé le commit et l’envoi de l’essai sur `patrimoine-design-v2` uniquement. La vidéo d’accueil reste expérimentale. La validation visuelle sur Netlify portera sur le cadrage des plans, la lisibilité avec les polices réelles, la qualité de compression et le chargement sur connexion courante. Les essais locaux avec polices de secours et émulation tactile ne couvrent pas les appareils physiques, Firefox ou Safari.
