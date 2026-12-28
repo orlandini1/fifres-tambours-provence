@@ -10,7 +10,7 @@ La version des rubriques « Patrimoine » et « Les instruments » issue de la s
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
-Les deux carrousels de la rubrique « Les instruments » ont été intégrés au commit `d04e51b` sur `patrimoine-design-v2`. Le responsable a définitivement validé « Les gestes et les savoir-faire » et ses sept fiches détaillées, ainsi que le fonctionnement technique du carrousel des reportages. Seule la nouvelle présentation des quatre onglets reste à valider.
+Le responsable a définitivement validé la rubrique « Les instruments » dans sa version `ad1d836`, y compris les deux carrousels, les sept fiches détaillées et la présentation allégée des quatre onglets. Le nouveau menu général est en cours de validation sur `patrimoine-design-v2`.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -311,9 +311,29 @@ Le carrousel « Les gestes et les savoir-faire » et ses fiches détaillées son
 - Les fonds et les séparateurs sont supprimés. Un texte bordeaux et un trait bordeaux de 1 px signalent le reportage actif. Le focus au clavier est matérialisé par un contour distinct. Les quatre intitulés sont centrés sur une ligne sur ordinateur et répartis sur deux rangées sur smartphone.
 - Dans `instruments.html`, seuls quatre attributs ont été ajoutés aux volets des reportages. Les changements de `js/instruments.js` et de `css/instruments.css` concernent uniquement ces onglets. Les 53 figures de la page, les légendes, les textes et le second carrousel sont inchangés par rapport à `d04e51b`.
 
-### Vérifications techniques et validation restante
+### Vérifications techniques des onglets
 
 - Chromium 156 sur ordinateur en 1 920 × 1 080 et 1 440 × 900, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des quatre libellés, du soulignement, des zones tactiles d’au moins 44 × 44 px, du focus et de l’absence de débordement horizontal. À 320 px, « Tambours basses Lerda » tient sur deux lignes.
 - Parcours des 39 vues des reportages et des sept gestes dans la page et la visionneuse. Contrôle des compteurs, légendes, flèches, changements d’onglet, mémorisation de la vue, navigation au clavier, retour du focus, balayage, glissement à la souris et réduction des animations. Sans JavaScript, les 53 photographies de la page restent accessibles avec leurs légendes et liens directs après ouverture des volets.
 - L’accès à Google Fonts a été refusé dans l’environnement de test. Les captures locales utilisent la police de secours du site. Vérifier sur Netlify le rendu de Cormorant Garamond et les retours à la ligne sur smartphone.
-- Le responsable a autorisé le commit et l’envoi sur GitHub exclusivement sur `patrimoine-design-v2`. La validation graphique définitive des onglets reste à effectuer après vérification sur Netlify.
+- Le responsable a validé définitivement la rubrique « Les instruments » après l’allègement des onglets au commit `ad1d836`. Cette validation inclut les deux carrousels et les fiches détaillées. Le changement de navigation générale décrit ci-dessous est une étape distincte.
+
+## Menu hamburger général
+
+### Réalisation locale
+
+- Les dix pages françaises et la page d’attente anglaise utilisent le même en-tête. Le bouton à trois barres est placé en haut à gauche, sans libellé visible. L’en-tête conserve le nom de la formation, les deux logos et le sélecteur FR / EN. Sur smartphone, le nom apparaît sous les logos.
+- Les neuf liens conservent leurs intitulés et leur ordre. Le panneau ivoire glisse depuis la gauche. Le texte bordeaux et un trait doré indiquent la rubrique active. Ni les mentions légales ni la page anglaise ne correspondent à une entrée du menu. Sur cette dernière, EN indique la langue courante et les liens français utilisent les chemins relatifs adaptés. Aucun contenu traduit ajouté.
+- Le panneau utilise la fonction native Popover. La croix, Échap et un appui extérieur le ferment. Le focus passe à la croix à l’ouverture. Le complément dans `js/main.js` organise la tabulation dans le panneau et le retour au bouton à la fermeture. Le panneau défile indépendamment si la hauteur est insuffisante. Les transitions sont désactivées en cas de préférence pour la réduction des animations.
+- Sans JavaScript, Popover reste utilisable dans les navigateurs compatibles. La feuille `css/style.css` prévoit une liste de liens dans le flux pour les navigateurs dépourvus de cette fonction.
+
+### Contrôles techniques
+
+- Chromium 156 en 1 920 × 1 080 et 1 440 × 900 sur ordinateur, puis en émulation tactile en 390 × 844 et 320 × 568. Contrôle du menu sur les onze pages avec et sans JavaScript, des liens, de leur ordre, des états actifs, des trois modes de fermeture et de la navigation effective entre pages. Aucun débordement horizontal constaté.
+- Contrôle du clavier, du focus, des transitions normales et réduites et des changements FR / EN dans les deux sens. Essai complémentaire à 568 × 320 avec et sans JavaScript pour vérifier l’accès à « Contact » par défilement dans le panneau et le retour à la croix à la réouverture.
+- Contrôle des six ancres et du raccourci de Patrimoine, des dix dates de la frise, du panorama, des deux galeries de Patrimoine, des quatre reportages et des fiches des gestes, ainsi que des visionneuses de l’accueil et de Galerie et du filtre par lieu.
+- Comparaison avec `ad1d836` des liens d’en-tête français et du HTML hors en-tête. Le contenu éditorial des onze pages est intact. Aucune intervention sur les photographies, la vidéo d’accueil, le sommaire de Patrimoine, les scripts des carrousels ou les visionneuses.
+
+### Validation restante
+
+Le responsable a autorisé le commit et l’envoi sur GitHub exclusivement sur `patrimoine-design-v2`. La validation graphique définitive du menu interviendra après vérification sur Netlify sur ordinateur et smartphone réels. Les contrôles locaux ont utilisé la police de secours et n’ont pas couvert Safari, Firefox ou les lecteurs d’écran.

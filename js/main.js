@@ -1,1 +1,22 @@
 const d=document.querySelector('#lightbox');if(d){document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');document.querySelector('#large-photo').src=im.src;document.querySelector('#large-photo').alt=im.alt;document.querySelector('#photo-caption').textContent=im.alt;d.showModal()}));document.querySelector('#close-photo').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});}
+
+// Le panneau natif reste utilisable même sans ce complément de gestion du focus.
+(() => {
+    const menu = document.getElementById('site-menu');
+    if (!menu?.showPopover) return;
+    const opener = document.querySelector('.menu-open');
+    const close = menu.querySelector('.menu-close');
+    const last = menu.querySelector('a:last-of-type');
+
+    menu.addEventListener('keydown', event => {
+        if (event.key !== 'Tab') return;
+        if (event.shiftKey ? event.target === close : event.target === last) {
+            event.preventDefault();
+            (event.shiftKey ? last : close).focus();
+        }
+    });
+
+    menu.addEventListener('toggle', event => {
+        if (event.newState === 'closed') opener.focus({ preventScroll: true });
+    });
+})();
