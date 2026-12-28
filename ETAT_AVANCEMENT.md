@@ -10,7 +10,7 @@ La version des rubriques « Patrimoine » et « Les instruments » issue de la s
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
-Depuis la validation de la séparation consignée au commit `ee5f733`, deux carrousels ont été intégrés à la rubrique « Les instruments » sur `patrimoine-design-v2`. Leur validation visuelle et ergonomique sur Netlify reste à effectuer.
+Les deux carrousels de la rubrique « Les instruments » ont été intégrés au commit `d04e51b` sur `patrimoine-design-v2`. Le responsable a définitivement validé « Les gestes et les savoir-faire » et ses sept fiches détaillées, ainsi que le fonctionnement technique du carrousel des reportages. Seule la nouvelle présentation des quatre onglets reste à valider.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -301,6 +301,19 @@ En émulation tactile à 320 × 568, après deux balayages injectés sans délai
 - Les sept agrandissements isolés des instruments restent sans flèches ni compteur. Contrôle du plein écran sur ordinateur, de la tabulation dans les fiches et des deux galeries de Patrimoine avec leur visionneuse. Aucune erreur JavaScript ni ressource locale en échec relevée pendant ces parcours.
 - Sans JavaScript, les quatre reportages restent accessibles dans des volets natifs et les sept gestes dans une grille. Aux quatre formats, les 53 emplacements de la page affichent leur photographie et leur légende une fois les volets ouverts, avec lien direct pour agrandir. Aucun débordement horizontal constaté.
 
-### Validations restantes
+### Retour du responsable sur la version `d04e51b`
 
-Le responsable a autorisé le commit et l’envoi sur GitHub exclusivement sur `patrimoine-design-v2`. La validation visuelle et ergonomique sur Netlify reste à effectuer sur ordinateur et smartphone réels, notamment pour le cadrage des aperçus et le confort du balayage.
+Le carrousel « Les gestes et les savoir-faire » et ses fiches détaillées sont définitivement validés. Le fonctionnement technique du premier carrousel est également validé. La seule retouche demandée concerne le menu des quatre reportages.
+
+## Les instruments — Allègement des onglets des reportages
+
+- Les onglets affichent « Tambours Cappelle », « Bachas », « Tambours Lerda » et « Tambours basses Lerda ». Les titres complets restent disponibles au survol des onglets et dans les volets natifs sans JavaScript. Le nombre de vues disparaît des onglets. Le compteur sous la photographie reste en place.
+- Les fonds et les séparateurs sont supprimés. Un texte bordeaux et un trait bordeaux de 1 px signalent le reportage actif. Le focus au clavier est matérialisé par un contour distinct. Les quatre intitulés sont centrés sur une ligne sur ordinateur et répartis sur deux rangées sur smartphone.
+- Dans `instruments.html`, seuls quatre attributs ont été ajoutés aux volets des reportages. Les changements de `js/instruments.js` et de `css/instruments.css` concernent uniquement ces onglets. Les 53 figures de la page, les légendes, les textes et le second carrousel sont inchangés par rapport à `d04e51b`.
+
+### Vérifications techniques et validation restante
+
+- Chromium 156 sur ordinateur en 1 920 × 1 080 et 1 440 × 900, puis en émulation tactile en 390 × 844 et 320 × 568. Vérification des quatre libellés, du soulignement, des zones tactiles d’au moins 44 × 44 px, du focus et de l’absence de débordement horizontal. À 320 px, « Tambours basses Lerda » tient sur deux lignes.
+- Parcours des 39 vues des reportages et des sept gestes dans la page et la visionneuse. Contrôle des compteurs, légendes, flèches, changements d’onglet, mémorisation de la vue, navigation au clavier, retour du focus, balayage, glissement à la souris et réduction des animations. Sans JavaScript, les 53 photographies de la page restent accessibles avec leurs légendes et liens directs après ouverture des volets.
+- L’accès à Google Fonts a été refusé dans l’environnement de test. Les captures locales utilisent la police de secours du site. Vérifier sur Netlify le rendu de Cormorant Garamond et les retours à la ligne sur smartphone.
+- Le responsable a autorisé le commit et l’envoi sur GitHub exclusivement sur `patrimoine-design-v2`. La validation graphique définitive des onglets reste à effectuer après vérification sur Netlify.

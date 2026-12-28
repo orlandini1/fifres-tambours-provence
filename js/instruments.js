@@ -27,7 +27,8 @@
             tab.type = 'button';
             tab.id = 'onglet-' + i;
             tab.setAttribute('role', 'tab');
-            tab.append(...report.querySelector('summary').childNodes);
+            tab.title = report.querySelector('summary span').textContent;
+            tab.textContent = report.dataset.tabLabel;
             panel.id = 'reportage-' + i;
             panel.setAttribute('role', 'tabpanel');
             panel.setAttribute('aria-labelledby', tab.id);
