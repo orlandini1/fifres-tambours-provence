@@ -75,6 +75,11 @@
     }
 
     root.querySelectorAll('[data-gallery]').forEach(gallery => {
+        // Une série déjà interactive garde ses commandes et partage la visionneuse.
+        if (gallery.carousel) {
+            galleries.set(gallery, gallery.carousel);
+            return;
+        }
         const slides = Array.from(gallery.querySelectorAll(':scope > figure'));
         if (slides.length < 2) return;
 

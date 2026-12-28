@@ -6,9 +6,11 @@ Le responsable a validé les sept chapitres de la page Patrimoine. Le commit `57
 
 Le titre du chapitre 05, « Les fifres et tambours à Fréjus sous l'Ancien Régime », figure dans la page, la navigation et les deux documents de référence des textes validés. Depuis le commit `a728dbe`, les quatre illustrations introductives du chapitre 06 s’agrandissent indépendamment.
 
-Les rubriques « Patrimoine » et « Les instruments » sont terminées, sous réserve d’éventuelles retouches lors de la relecture finale du site. Le responsable a définitivement validé leur séparation au commit `2a77a82` sur `patrimoine-design-v2`. Les numéros de chapitres des comptes rendus antérieurs désignent la version à sept chapitres.
+La version des rubriques « Patrimoine » et « Les instruments » issue de la séparation est validée, sous réserve d’éventuelles retouches lors de la relecture finale du site. Le responsable a définitivement validé leur séparation au commit `2a77a82` sur `patrimoine-design-v2`. Les numéros de chapitres des comptes rendus antérieurs désignent la version à sept chapitres.
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
+
+Depuis la validation de la séparation consignée au commit `ee5f733`, deux carrousels ont été intégrés à la rubrique « Les instruments » sur `patrimoine-design-v2`. Leur validation visuelle et ergonomique sur Netlify reste à effectuer.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -279,3 +281,26 @@ Chromium 156 en 1 920 × 1 080 et 1 440 × 900 sur ordinateur, puis en émulatio
 Après vérification sur Netlify, sur ordinateur et smartphone, le responsable a validé la séparation des deux rubriques sur les plans technique, visuel, éditorial et ergonomique. La notice externe de Paris Musées reste à vérifier lors de la relecture finale.
 
 En émulation tactile à 320 × 568, après deux balayages injectés sans délai entre les mouvements, Chromium a parfois reçu l’appui suivant sans générer de clic. Ce comportement a aussi été reproduit sur `5705f73`. Les essais avec des gestes temporisés ont réussi aux deux formats mobiles.
+
+## Les instruments — Carrousels des reportages et des gestes
+
+### Modifications réalisées
+
+- Les deux présentations « La rénovation » et « La fabrication » précèdent désormais un espace commun. Quatre onglets reprennent les intitulés validés des reportages. Chaque série garde sa position pendant la consultation des autres onglets. Les onglets se répartissent sur deux rangées sur petit écran.
+- Les reportages présentent la photographie entière, un aperçu de la suivante à droite, la légende, le compteur et deux flèches. L’agrandissement reste limité au reportage choisi. Les quatre séries conservent leurs 9, 10, 12 et 8 vues.
+- Le carrousel « Les gestes et les savoir-faire » remplace la mosaïque. Les vues précédente et suivante encadrent la photographie centrale. Le bouton « + » ou la photographie ouvre une fiche avec la légende et les attributions existantes. Les sept fiches se parcourent dans la même fenêtre. Le texte accompagne la photographie à droite sur ordinateur et en dessous sur smartphone.
+- Seuls les aperçus latéraux montrent une partie des photographies. Les vues principales et les agrandissements conservent les proportions d’origine. Aucun média ni commentaire technique ajouté.
+- Le défilement horizontal est manuel, par les flèches, les aperçus, le clavier, le glissement à la souris ou le balayage tactile. Les images voisines sont préparées à l’approche du carrousel. Les transitions respectent la préférence de réduction des animations.
+- `instruments.html` conserve les figures et leurs liens directs. `css/instruments.css` et le nouveau `js/instruments.js` portent la présentation et les interactions. Dans `js/edition.js`, la visionneuse commune reconnaît les séries déjà initialisées afin de partager leur sélection sans ajouter de commandes en double. Aucun changement de menu, de page d’accueil ni de contenu des autres rubriques.
+
+### Contrôles locaux
+
+- Comparaison avec `ee5f733` des quatre blocs de reportage, des 53 figures de la page, des paragraphes et de l’en-tête. Les photographies, textes alternatifs, légendes, attributions et ordres internes sont conservés. Les chemins locaux référencés dans la page existent.
+- Chromium 156 sur ordinateur en 1 920 × 1 080 et 1 440 × 900 et en émulation tactile en 390 × 844 et 320 × 568. Parcours des 39 vues des reportages et des sept gestes dans la page et la visionneuse, contrôle des compteurs et légendes, du bouclage, de la sélection par onglet, des proportions et de la disposition des fiches. Navigation au clavier, fermeture par Échap, retour du focus et réduction des animations vérifiés.
+- Essais avec transitions actives dans les cinq séries. Clic ou appui sur les aperçus, glissement à la souris sur ordinateur, balayage en émulation tactile sur les carrousels et dans la visionneuse. Les deux vues très larges des tirants laissent de l’espace ivoire au-dessus et au-dessous pour conserver l’intégralité de l’image.
+- Les sept agrandissements isolés des instruments restent sans flèches ni compteur. Contrôle du plein écran sur ordinateur, de la tabulation dans les fiches et des deux galeries de Patrimoine avec leur visionneuse. Aucune erreur JavaScript ni ressource locale en échec relevée pendant ces parcours.
+- Sans JavaScript, les quatre reportages restent accessibles dans des volets natifs et les sept gestes dans une grille. Aux quatre formats, les 53 emplacements de la page affichent leur photographie et leur légende une fois les volets ouverts, avec lien direct pour agrandir. Aucun débordement horizontal constaté.
+
+### Validations restantes
+
+Le responsable a autorisé le commit et l’envoi sur GitHub exclusivement sur `patrimoine-design-v2`. La validation visuelle et ergonomique sur Netlify reste à effectuer sur ordinateur et smartphone réels, notamment pour le cadrage des aperçus et le confort du balayage.

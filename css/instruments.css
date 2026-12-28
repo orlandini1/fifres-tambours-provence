@@ -88,104 +88,240 @@
 }
 .design-v2 #instruments .drum-report summary small { white-space: nowrap; color: #795622; }
 .design-v2 #instruments .drum-report .explore-content { max-width: none; }
-.design-v2 #instruments .drum-gallery:not(.gallery-ready) {
+.design-v2 #instruments .drum-gallery:not(.carousel) {
     display: grid;
     gap: 24px 16px;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
     align-items: center;
-}
-.design-v2 #instruments .gallery-ready figure a {
-    display: grid;
-    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
-    aspect-ratio: 5 / 4;
-    width: 100%;
-    max-height: 48vh;
-    background: #eee7d9;
-}
-.design-v2 #instruments .gallery-ready figure img {
-    grid-area: 1 / 1;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    transform: none;
-}
-.design-v2 #instruments .gallery-controls {
-    align-items: center;
-    justify-content: space-between;
-    margin-top: 12px;
-    color: #591820;
-}
-.design-v2 #instruments .gallery-controls button { position: static; transform: none; }
-/* Garder les flèches sous le cadre, quelle que soit la longueur de la légende. */
-@supports (grid-template-rows: subgrid) {
-    .design-v2 #instruments .drum-gallery.gallery-ready {
-        display: grid;
-        grid-template-rows: auto auto auto;
-        grid-template-columns: minmax(0, 1fr);
-    }
-    .design-v2 #instruments .gallery-ready figure:not([hidden]) {
-        display: grid;
-        grid-area: 1 / 1 / 4;
-        grid-template-rows: subgrid;
-    }
-    .design-v2 #instruments .gallery-controls { grid-area: 2 / 1; position: relative; }
-    .design-v2 #instruments .gallery-ready figcaption { grid-row: 3; }
 }
 .design-v2 #instruments .drum-report :focus-visible,
 .design-v2 #instruments .instrument-layout a:focus-visible,
 .design-v2 #instruments .drum-photo a:focus-visible { outline: 2px solid #741e27; outline-offset: 3px; }
 .design-v2 #instruments .pat-artisan { align-items: center; border-left: 3px solid #ad9058; }
 .design-v2 #instruments .pat-artisan h2 { margin-top: 0; }
-.design-v2 #instruments .pat-mosaic {
+
+/* Présentation de secours, avec un lien direct pour chaque image. */
+.gesture-gallery:not(.carousel) {
     display: grid;
-    margin-top: 28px;
-    gap: 32px clamp(16px, 2vw, 28px);
-    grid-template-columns: minmax(0, 1fr);
-    counter-reset: geste;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    align-items: center;
+    gap: 30px 20px;
 }
-.design-v2 #instruments .pat-mosaic figure {
-    border-top: 1px solid #ad9058;
-    padding-top: 12px;
+.gesture-gallery:not(.carousel) img { max-height: 65vh; object-fit: contain; }
+
+/* Les quatre reportages partagent une barre d'onglets. */
+.reports { margin-bottom: clamp(52px, 7vw, 94px); }
+.report-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-block: 1px solid #ad9058;
+    margin-bottom: clamp(16px, 2.4vw, 32px);
 }
-.design-v2 #instruments .pat-mosaic figure::before {
-    display: block;
-    counter-increment: geste;
-    content: "0" counter(geste) " " / "";
-    font: bold 13px/1.5 Arial, sans-serif;
+.report-tabs button {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    align-items: center;
+    gap: 9px;
+    background: transparent;
+    border: 0;
+    color: #591820;
+    cursor: pointer;
+    padding: 18px 12px;
+    font: 600 clamp(18px, 1.55vw, 23px)/1.14 'Cormorant Garamond', Georgia, serif;
+    text-wrap: balance;
+}
+.report-tabs small {
     color: #795622;
-    margin-bottom: 12px;
+    font: 12px/1.3 Arial, sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
 }
-.design-v2 #instruments .pat-mosaic img {
-    max-height: 65vh;
-    object-fit: contain;
+.report-tabs button:hover { background: #eee7d9; }
+.report-tabs button[aria-selected="true"] { background: #591820; color: #fff8e9; }
+.report-tabs [aria-selected="true"] small { color: #e2c89a; }
+#instruments .report-tabs button:focus-visible { outline-offset: -5px; outline: 2px solid currentColor; }
+@media (max-width: 800px) {
+    .report-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .report-tabs button { font-size: clamp(16px, 4vw, 19px); padding: 12px 6px; gap: 6px; }
+    .report-tabs small { font-size: 11px; }
+    .report-tabs button:nth-child(-n+2) { border-bottom: 1px solid #cdbfa8; }
+}
+
+/* Le cadre reste stable pour les portraits, les paysages et les tirants panoramiques. */
+.carousel {
+    --gap: clamp(10px, 1.6vw, 24px);
+    --width: 75%;
+    --start: 0%;
+    --height: min(57svh, 52vw);
+}
+#instruments #gestes { margin: clamp(52px, 7vw, 94px) 0 32px; }
+.gesture-gallery {
+    --width: 44%;
+    --start: 28%;
+    --height: min(64svh, 53vw);
+}
+.photo-strip {
+    position: relative;
+    height: var(--height);
+    overflow: hidden;
+    cursor: pointer;
+    touch-action: pan-y pinch-zoom;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.photo-strip figure {
+    position: absolute;
+    top: 0;
+    left: var(--start);
+    width: var(--width);
+    height: 100%;
+    transform: translateX(calc(var(--position) * (100% + var(--gap)) + var(--drag, 0px)));
     background: #eee7d9;
 }
-.design-v2 #instruments .pat-mosaic figcaption {
-    text-align: left;
+.photo-strip figure:not(.current) { opacity: .63; pointer-events: none; }
+.photo-strip a { position: relative; height: 100%; overflow: hidden; }
+#instruments .photo-strip img { height: 100%; object-fit: cover; }
+#instruments .photo-strip .current img { object-fit: contain; }
+/* Passage progressif de l'aperçu à l'image entière, sans déformation. */
+@supports (width: 1cqw) {
+    .photo-strip a { container-type: size; }
+    #instruments .photo-strip img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: max(100cqw, 100cqh * var(--ratio));
+        height: auto;
+    }
+    #instruments .photo-strip .current img { width: min(100cqw, 100cqh * var(--ratio)); }
+}
+.photo-strip figcaption { display: none; }
+.design-v2 #instruments .photo-strip a:focus-visible {
+    outline: 3px solid #fff8e9;
+    outline-offset: -6px;
+    box-shadow: inset 0 0 0 7px #591820;
+}
+.strip-footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding-top: 20px;
+}
+.strip-status {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    padding-top: 8px;
+}
+.strip-count {
+    color: #795622;
+    white-space: nowrap;
+    font: 14px/1.5 Arial, sans-serif;
+    letter-spacing: .1em;
+    font-variant-numeric: tabular-nums;
+}
+.strip-caption {
+    border-left: 1px solid #ad9058;
+    padding-left: 20px;
+    font: 500 clamp(20px, 1.8vw, 25px)/1.28 'Cormorant Garamond', Georgia, serif;
     color: #591820;
     text-wrap: pretty;
-    font: 500 clamp(19px, 1.55vw, 23px)/1.3 'Cormorant Garamond', Georgia, serif;
 }
-@media (min-width: 600px) {
-    .design-v2 #instruments .pat-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .design-v2 #instruments .pat-mosaic img { max-height: none; }
-    .design-v2 #instruments .pat-mosaic figure:nth-child(6) img { aspect-ratio: 3 / 4; }
-    .design-v2 #instruments .pat-mosaic figure:last-child { grid-column: 1 / -1; }
+.strip-buttons { display: flex; gap: 10px; }
+.strip-buttons button, .gesture-open {
+    background: #fffaf0;
+    border: 1px solid #ad9058;
+    border-radius: 50%;
+    color: #591820;
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+    font: 24px/1 Arial, sans-serif;
+    display: grid;
+    place-items: center;
+    padding: 0;
 }
-@media (min-width: 600px) and (max-width: 899px) {
-    .design-v2 #instruments .pat-mosaic figure:nth-child(5) img { aspect-ratio: 3 / 4; }
-    .design-v2 #instruments .pat-mosaic figure:last-child {
+.gesture-open, .drum-gallery .current a::after {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 44px;
+    height: 44px;
+    box-shadow: 0 2px 8px #231b1a33;
+}
+.gesture-open { right: calc(var(--start) + 14px); }
+.drum-gallery .current a::after {
+    content: "";
+    border-radius: 50%;
+    background: #fffaf0ed url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23591820' stroke-width='1.5'%3E%3Cpath d='M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5'/%3E%3C/svg%3E") center/22px no-repeat;
+}
+@media (hover: hover) {
+    .strip-buttons button:hover, .gesture-open:hover { color: #fff8e9; background: #591820; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .photo-strip.sliding figure { transition: transform .42s cubic-bezier(.22,.68,.24,1), opacity .32s; }
+    .photo-strip.sliding img { transition: width .42s cubic-bezier(.22,.68,.24,1); }
+    .report-tabs button { transition: color .18s, background-color .18s; }
+}
+@media (max-width: 760px) {
+    .carousel { --height: min(56svh, 80vw); --width: 82%; }
+    .gesture-gallery { --height: min(60svh, 86vw); --width: 68%; --start: 16%; }
+    .photo-strip { margin-inline: -12px; }
+    .strip-footer {
         display: grid;
-        grid-template-columns: 3fr 2fr;
-        column-gap: 24px;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
         align-items: center;
+        padding-top: 12px;
     }
-    .design-v2 #instruments .pat-mosaic figure:last-child::before { grid-column: 1 / -1; }
+    .strip-status { display: contents; }
+    .strip-caption { grid-row: 2; grid-column: 1 / -1; padding: 0; border: 0; font-size: 19px; }
+    .strip-buttons { grid-row: 1; grid-column: 2; }
+    .strip-buttons button { width: 44px; height: 44px; }
+    .gesture-open { top: 8px; right: calc(var(--start) + 8px); }
+    .drum-gallery .current a::after { top: 8px; right: 8px; width: 36px; height: 36px; }
 }
-@media (min-width: 900px) {
-    /* Quatre portraits, puis trois vues de bachas de formats différents. */
-    .design-v2 #instruments .pat-mosaic { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-    .design-v2 #instruments .pat-mosaic figure { grid-column: span 3; }
-    .design-v2 #instruments .pat-mosaic figure:nth-child(5) { grid-column: span 4; }
-    .design-v2 #instruments .pat-mosaic figure:last-child { grid-column: span 5; }
+
+/* La fiche reprend exclusivement la légende de la photographie sélectionnée. */
+.pat-viewer.gesture-view[open] {
+    grid-template:
+        "tools tools tools tools" auto
+        "prev photo text next" minmax(0, 1fr) / auto minmax(0, 1.7fr) minmax(0, 1fr) auto;
+    background: #f8f5ed;
+    color: #591820;
+    padding: clamp(12px, 3vw, 44px);
+    gap: clamp(16px, 2.5vw, 42px);
+}
+.gesture-view .viewer-count { color: #795622; }
+.gesture-view .viewer-caption {
+    font: 500 clamp(24px, 2.45vw, 42px)/1.22 'Cormorant Garamond', Georgia, serif;
+    text-align: left;
+    text-wrap: pretty;
+    max-height: 100%;
+    overflow-y: auto;
+}
+.gesture-view .viewer-caption::before {
+    content: "";
+    display: block;
+    height: 1px;
+    width: 64px;
+    margin-bottom: 22px;
+    background: #ad9058;
+}
+.gesture-view .viewer-stage img { object-fit: contain; }
+.gesture-view button:hover { color: #fff8e9; }
+.gesture-view button:focus-visible { outline-color: #741e27; }
+@media (max-width: 760px), (orientation: portrait) {
+    .pat-viewer.gesture-view[open] {
+        grid-template:
+            "tools tools tools" auto
+            "photo photo photo" minmax(0, 1fr)
+            "text text text" auto
+            "prev . next" auto / auto 1fr auto;
+        gap: 14px;
+        padding: 14px 16px max(14px, env(safe-area-inset-bottom));
+    }
+    .gesture-view .viewer-caption { text-align: center; font-size: clamp(18px, 5vw, 25px); max-height: 30dvh; }
+    .gesture-view .viewer-caption::before { margin: 0 auto 12px; }
 }
