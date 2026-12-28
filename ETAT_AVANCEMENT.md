@@ -359,6 +359,46 @@ Le responsable confirme la validation des deux carrousels de la rubrique « Les 
 - Vérification des trois vues artisanales, des sept associations photographie–légende–texte, des 39 vues des reportages et des quatre illustrations introductives isolées. Essais au clavier, par glissement à la souris et balayage tactile, avec animations normales et réduites. Vérification des visionneuses d’accueil et de Galerie.
 - Le HTML éditorial a été comparé au commit de départ. Seuls les sept paragraphes validés sont ajoutés. Les contrôles locaux ont utilisé les polices de secours, sans chargement des ressources externes.
 
-### Validation de l’intégration à obtenir
+### Enregistrement et validation sur Netlify
 
-Les changements restent locaux sur `patrimoine-design-v2`. Aucun commit ni envoi sans autorisation du responsable. Après autorisation, contrôler sur Netlify le rendu avec les polices du site, le défilement et l’ergonomie sur appareils réels. Safari, Firefox et les lecteurs d’écran n’ont pas été testés.
+L’intégration a été enregistrée et envoyée sur `patrimoine-design-v2` au commit `98073b9`. Lors de la vérification sur smartphone, le responsable a signalé un carrousel du drapeau trop étroit avec ses commandes à droite, ainsi que des flèches d’aspect inégal.
+
+## Corrections mobiles des carrousels
+
+### Réalisation locale à partir de `98073b9`
+
+- Jusqu’à 760 px de largeur, le carrousel du drapeau dispose d’une seule colonne. La bande photographique s’étend jusqu’aux deux bords du chapitre. Le compteur et les deux boutons occupent la ligne suivante, au-dessus de la légende. La photographie centrale conserve ses proportions et les deux aperçus latéraux restent visibles.
+- Les commandes mobiles du drapeau, des quatre reportages et des gestes utilisent un même tracé vectoriel de 2 px, inversé horizontalement pour le sens précédent. Il est centré dans chaque bouton de 44 × 44 px. Les libellés accessibles, le fonctionnement des commandes et les visionneuses sont conservés.
+- Seuls les styles de `patrimoine.html` et de `css/edition.css` ont changé sur le site. Aucun changement de script, de contenu, de photographie ou de légende.
+
+### Vérifications
+
+- Dans Chromium, la version initiale gardait 10 px de marge de chaque côté aux deux formats mobiles. Le placement à droite a pu être reproduit en réactivant la grille à deux colonnes. La cause exacte sur le téléphone utilisé pour la validation reste à confirmer.
+- Après correction, la bande mesure 320 px en 320 × 568 et 390 px en 390 × 844. Les commandes se trouvent 12 px sous les vues. Les captures des deux formats de bureau, 1 440 × 900 et 1 920 × 1 080, sont identiques avant et après correction pour le drapeau, les gestes et le premier reportage.
+- Les deux flèches ont la même empreinte centrée de 20 × 16 px sur les six séries aux deux formats mobiles. La comparaison des formes après inversion horizontale n’a montré aucun écart. La pleine largeur du drapeau et la position des commandes ont aussi été contrôlées à 360, 412, 430, 568, 650 et 760 px de largeur.
+- Contrôles sous Chromium 156 des trois vues du drapeau, des sept gestes et des 39 vues des reportages. Vérification des aperçus, des compteurs, des légendes, du clavier, du retour du focus, des agrandissements, du glissement à la souris, du balayage tactile et de l’accès sans JavaScript.
+
+### Retour du responsable
+
+La largeur des photographies et la disposition des commandes du carrousel du drapeau sont validées. Le responsable a signalé que la flèche gauche restait plus petite et moins bien centrée sur smartphone réel. La disposition validée est conservée.
+
+## Harmonisation des flèches de navigation
+
+### Diagnostic
+
+La branche locale et la branche distante pointaient sur `98073b9` au début de cette intervention. La correction mobile précédente était encore locale. Le commit distant utilisait deux caractères typographiques distincts. La version locale masquait ces caractères dans les carrousels et superposait des pseudo-éléments avec un masque CSS et une inversion horizontale. La frise conservait les flèches typographiques. L’asymétrie signalée n’a pas été reproduite avec le masque local sous Chromium. La version exacte affichée sur l’appareil n’est pas connue.
+
+### Corrections locales
+
+- Dans les quatre reportages, les gestes, le drapeau et la frise, chaque bouton mobile contient un SVG intégré, sans caractère de flèche résiduel. Un seul tracé reprend la flèche droite, avec une réflexion autour de l’axe vertical central pour la gauche. Le dessin de 20 × 16 px a un trait de 2 px et utilise la couleur du bouton.
+- Le centrage utilise la grille du bouton, sans masque, pseudo-élément, marge interne native ou transformation CSS de la flèche. Les boutons conservent leurs libellés accessibles, leur focus et leur état actif ou indisponible. Le rendu typographique de bureau est conservé. Les références à la feuille de style et au script communs portent la même version dans les deux pages pour renouveler les fichiers en cache.
+- Aucun changement supplémentaire de largeur, de disposition des commandes, de photographie, de légende ou de texte éditorial.
+
+### Contrôles et suite
+
+- Chromium 156 à 320 × 568 et 390 × 844 en émulation tactile. Les sept paires présentent une empreinte centrée identique après inversion. Essais complémentaires de changement de police sur le drapeau et la frise, de couleurs forcées, de rotation et de retour au format initial.
+- À 1 440 × 900 et 1 920 × 1 080, les captures du drapeau, des gestes, du premier reportage et de la frise sont identiques avant et après intervention.
+- Aux quatre formats, vérification des 49 photographies des carrousels, des agrandissements et fiches, des dix dates et des bornes de la frise, du clavier, du retour du focus et de l’accès sans JavaScript.
+- Le réseau Cloud a refusé le téléchargement des moteurs supplémentaires de Playwright. Firefox, WebKit et les appareils réels restent à contrôler. Après autorisation, vérifier sur Netlify la version effectivement déployée sur le téléphone concerné.
+
+Travail local sur `patrimoine-design-v2`, en attente d’autorisation avant tout commit et envoi.

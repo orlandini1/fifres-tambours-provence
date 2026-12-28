@@ -92,8 +92,8 @@
                 <span class="strip-caption"></span>
             </div>
             <div class="strip-buttons">
-                <button type="button" aria-label="Photographie précédente" class="strip-prev">←</button>
-                <button type="button" aria-label="Photographie suivante" class="strip-next">→</button>
+                <button type="button" aria-label="Photographie précédente" class="strip-prev"></button>
+                <button type="button" aria-label="Photographie suivante" class="strip-next"></button>
             </div>`;
         gallery.append(viewport, footer);
         gallery.classList.add('carousel');
@@ -249,6 +249,29 @@
         galleries.set(gallery, { slides, show });
         show(0, false);
     });
+
+    // Un seul dessin pour les carrousels et la frise, y compris en paysage sur téléphone.
+    const mobileArrows = window.matchMedia('(max-width: 760px), (pointer: coarse) and (max-height: 500px)');
+    const directions = root.querySelectorAll('.strip-buttons button, .frejus-controls button');
+    function renderArrows() {
+        for (const button of directions) {
+            const previous = button.matches('.strip-prev, .earlier');
+            button.classList.toggle('vector-arrow', mobileArrows.matches);
+            if (!mobileArrows.matches) {
+                // Conserver le rendu typographique validé sur ordinateur.
+                button.textContent = previous ? '←' : '→';
+                continue;
+            }
+            // Réflexion dans le repère du SVG autour de x = 11, sans transformer le bouton.
+            const mirror = previous ? 'transform="matrix(-1 0 0 1 22 0)"' : '';
+            button.innerHTML = `<svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" focusable="false">
+                <path ${mirror} d="M2 9H20 M13 2L20 9L13 16" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>`;
+        }
+    }
+    renderArrows();
+    mobileArrows.addEventListener('change', renderArrows);
 
     if (typeof viewer.showModal === 'function') {
         const stage = viewer.querySelector('.viewer-stage');

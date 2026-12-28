@@ -327,6 +327,14 @@ html:has(.pat-viewer[open]) { overflow: hidden; }
     text-wrap: pretty;
 }
 .strip-buttons { display: flex; gap: 10px; }
+/* Le SVG est centré dans le cercle, sans boîte de texte ni marge native du bouton. */
+button.vector-arrow:not([hidden]) {
+    appearance: none;
+    display: grid;
+    place-items: center;
+    padding: 0;
+}
+.vector-arrow svg { display: block; pointer-events: none; }
 .strip-buttons button, .gesture-open {
     background: #fffaf0;
     border: 1px solid #ad9058;
