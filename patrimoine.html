@@ -21,7 +21,7 @@
 .design-v2 #drapeau .flag-feature>div{background:#f4eee2;color:#33251f;padding:clamp(24px,4vw,48px);margin-left:-32px;position:relative}
 .design-v2 #drapeau .flag-feature figure a{aspect-ratio:785/984}
 .design-v2 #drapeau .flag-artisans{grid-template-columns:1.2fr .85fr 1fr;gap:28px;align-items:center;margin-top:64px}
-.design-v2 #drapeau .flag-artisans figure:nth-child(2){transform:translateY(22px)}
+.design-v2 #drapeau .flag-artisans:not(.carousel) figure:nth-child(2){transform:translateY(22px)}
 .design-v2 #tenue .tenue-layout{grid-template-columns:minmax(0,1fr) 44%;gap:0;align-items:center}
 .design-v2 #tenue .tenue-layout>div{background:#eee7d9;padding:clamp(24px,4vw,48px);margin-right:-24px;position:relative;z-index:1}
 .design-v2 #tenue .tenue-layout figure{position:relative}
@@ -33,15 +33,15 @@
 .design-v2 #musique .heritage-conclusion{padding:clamp(28px,5vw,64px);border-left:3px solid #ad9058}
 .design-v2 #musique .heritage-conclusion h3{font-size:clamp(36px,5vw,58px)}
 .design-v2 #frejus{background:#eae2d2;margin-inline:calc(-1 * clamp(22px,5vw,76px));padding-inline:clamp(22px,5vw,76px)}
-@media(max-width:760px){.design-v2 .pat-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.design-v2 .pat-section h2{margin-bottom:28px}.design-v2 #histoire .grignan-portrait{float:none;width:75%;margin:0 auto 24px!important}.design-v2 #histoire .grignan-suite,.design-v2 #drapeau .flag-feature,.design-v2 #tenue .tenue-layout,.design-v2 #musique .hist-split{grid-template-columns:1fr}.design-v2 #drapeau .flag-feature>div,.design-v2 #tenue .tenue-layout>div{margin:16px 0}.design-v2 #drapeau .flag-artisans{grid-template-columns:1fr 1fr}.design-v2 #drapeau .flag-artisans figure:nth-child(2){transform:none}.design-v2 #musique .hist-split{margin-bottom:36px}.design-v2 #musique .hist-reverse{padding:20px}.design-v2 #musique .hist-docs{grid-template-columns:1fr}}
+@media(max-width:760px){.design-v2 .pat-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.design-v2 .pat-section h2{margin-bottom:28px}.design-v2 #histoire .grignan-portrait{float:none;width:75%;margin:0 auto 24px!important}.design-v2 #histoire .grignan-suite,.design-v2 #drapeau .flag-feature,.design-v2 #tenue .tenue-layout,.design-v2 #musique .hist-split{grid-template-columns:1fr}.design-v2 #drapeau .flag-feature>div,.design-v2 #tenue .tenue-layout>div{margin:16px 0}.design-v2 #drapeau .flag-artisans{grid-template-columns:1fr 1fr}.design-v2 #drapeau .flag-artisans:not(.carousel) figure:nth-child(2){transform:none}.design-v2 #musique .hist-split{margin-bottom:36px}.design-v2 #musique .hist-reverse{padding:20px}.design-v2 #musique .hist-docs{grid-template-columns:1fr}}
 
-.design-v2 .pat-nav{position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:space-between;gap:8px;background:#f8f3e9;box-shadow:0 3px 14px #30201812;padding-block:12px;border:0;border-bottom:1px solid #d6c6a9;scrollbar-width:thin}
+.design-v2 .pat-nav{position:sticky;top:var(--header-height);z-index:20;display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:space-between;gap:8px;background:#f8f3e9;box-shadow:0 3px 14px #30201812;padding-block:12px;border:0;border-bottom:1px solid #d6c6a9;scrollbar-width:thin}
 .design-v2 .pat-nav a{display:flex;gap:8px;align-items:baseline;white-space:nowrap;border:0;border-bottom:2px solid transparent;padding:8px 10px;text-decoration:none;color:#62584a}
 .design-v2 .pat-nav a[aria-current="location"]{border-bottom-color:#741e27;color:#741e27}
 .design-v2 .nav-num{font-size:11px;color:#795622;letter-spacing:.08em}
-.design-v2 .pat-section{scroll-margin-top:85px}
+.design-v2 .pat-section, .design-v2 .pat-section :is(a, button, summary){scroll-margin-top:85px}
 /* Les grilles des chapitres restent disponibles sans JavaScript. */
-.design-v2 :is(#drapeau, #musique) .explore-gallery.gallery-ready {
+.design-v2 #musique .explore-gallery.gallery-ready {
     display: block;
     position: relative;
     container-type: inline-size;
@@ -50,16 +50,16 @@
     padding: 0;
     background: transparent;
 }
-.design-v2 :is(#drapeau, #musique) .explore-gallery.gallery-ready > figure {
+.design-v2 #musique .explore-gallery.gallery-ready > figure {
     display: block;
     transform: none;
     margin: 0;
     max-width: none;
 }
-.design-v2 :is(#drapeau, #musique) .explore-gallery.gallery-ready > figure[hidden] {
+.design-v2 #musique .explore-gallery.gallery-ready > figure[hidden] {
     display: none;
 }
-.design-v2 :is(#drapeau, #musique) .gallery-ready figure a {
+.design-v2 #musique .gallery-ready figure a {
     display: grid;
     grid-template: minmax(0, 1fr) / minmax(0, 1fr);
     aspect-ratio: 16 / 10;
@@ -68,10 +68,16 @@
     padding: 12px;
     overflow: hidden;
 }
-.design-v2 #drapeau .gallery-ready figure a { background: #46131a; }
+/* Série artisanale sur le fond bordeaux du chapitre. */
+.design-v2 #drapeau .flag-artisans.carousel { display: block; margin: 48px auto; }
+#drapeau .flag-artisans.carousel .photo-strip figure { background: #46131a; }
+#drapeau .flag-artisans.carousel .photo-strip img { max-height: none; }
+#drapeau .strip-caption { color: #fff8e9; }
+#drapeau .strip-count { color: #e2c89a; }
+#drapeau .strip-buttons button:focus-visible { outline-color: #fff8e9; }
 /* Laisser les marges des manuscrits lisibles entre les deux flèches. */
 .design-v2 #musique .gallery-ready figure a { padding-inline: 66px; }
-.design-v2 :is(#drapeau, #musique) .gallery-ready figure img {
+.design-v2 #musique .gallery-ready figure img {
     grid-area: 1 / 1;
     width: 100%;
     height: 100%;
@@ -766,6 +772,8 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+    const nav = root.querySelector('.pat-nav');
+
     // Les anciens favoris pointent vers le lien de fin de page sans JavaScript.
     function followInstrumentsBookmark() {
         if (location.hash === '#instruments') location.replace('instruments.html');
@@ -880,7 +888,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
                 behavior: focus && !reducedMotion.matches ? 'smooth' : 'instant'
             });
             // Une date en bord d'écran doit laisser voir la notice qu'elle ouvre.
-            if (focus && (strip.top < 65 || strip.bottom > window.innerHeight * .48)) {
+            if (focus && (strip.top < nav.getBoundingClientRect().bottom || strip.bottom > window.innerHeight * .48)) {
                 dates.scrollIntoView({ block: 'start' });
             }
         }
@@ -931,7 +939,6 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     }
     initFrejusTimeline(root.querySelector('#frejus .frejus-timeline'));
 
-    const nav = root.querySelector('.pat-nav');
     const chapters = Array.from(nav.querySelectorAll('a[href^="#"]'), link => ({
         link, section: document.getElementById(link.hash.slice(1))
     })).filter(chapter => chapter.section);
@@ -957,7 +964,7 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
 
     // Laisser les commandes et les légendes utilisables au bord de l'écran.
     const protectedElements = Array.from(root.querySelectorAll(
-        'summary, figcaption, .gallery-ready, .edition-link, ' +
+        'summary, figcaption, .gallery-ready, .flag-artisans, .edition-link, ' +
         '#frejus .frejus-controls, #frejus table, ' +
         '#frejus .record-date a, #frejus .frejus-source, #frejus .frejus-panorama, #sources a'
     ));
@@ -1005,12 +1012,13 @@ body:has(.pat-viewer[open]) .pat-next { visibility: hidden; }
     function updateChapter() {
         pending = false;
         // Sur grand écran, le dernier chapitre peut rester sous le seuil de lecture.
+        const threshold = parseFloat(getComputedStyle(nav).top) + 150;
         const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
         let index = chapters.length - 1;
         if (!atEnd) {
             index = -1;
             while (index + 1 < chapters.length &&
-                   chapters[index + 1].section.getBoundingClientRect().top <= 150) index++;
+                   chapters[index + 1].section.getBoundingClientRect().top <= threshold) index++;
         }
         // À l’ouverture le menu indique Histoire, le bouton attend l’entrée dans le chapitre.
         const current = chapters[Math.max(0, index)];

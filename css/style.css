@@ -103,6 +103,60 @@ h1,h2,h3,.brand,.tag{font-variant-numeric:lining-nums}
     .site-header .lang { font-size: 12px; }
 }
 
+/* La hauteur retirée est rendue en marge : le contenu garde sa position. */
+@property --fold {
+    syntax: "<number>";
+    inherits: true;
+    initial-value: 0;
+}
+:root { --header-height: 0px; }
+@supports selector(:popover-open) {
+    :root {
+        --header-height: 93px;
+        --compact-height: 57px;
+        scroll-padding-top: var(--header-height);
+    }
+    .skip-link:focus { z-index: 40; }
+    .site-header {
+        --fold: 0;
+        --travel: 36px;
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        margin-bottom: calc(var(--travel) * var(--fold));
+        padding-block: calc(12px - 6px * var(--fold));
+    }
+    .site-header .brand { font-size: min(clamp(19px, 1.65vw, 24px), calc(24px - 6px * var(--fold))); }
+    .site-header .brand img, .site-header .miougrano img { height: calc(68px - 24px * var(--fold)); }
+    @media (max-width: 650px) {
+        :root { --header-height: 118px; --compact-height: 53px; }
+        .site-header {
+            /* 13 px de marges internes, 6 px de logo, 5 px d'écart et deux lignes de 18 × 1,12 px. */
+            --travel: 64.32px;
+            padding-block: calc(9px - 5px * var(--fold)) calc(12px - 8px * var(--fold));
+        }
+        .site-header .brand {
+            font-size: 18px;
+            height: calc(44px + (var(--travel) - 13px) * (1 - var(--fold)));
+            overflow: clip;
+        }
+        .site-header .brand span { opacity: calc(1 - 2 * var(--fold)); }
+        .site-header .brand img, .site-header .miougrano img {
+            height: calc(50px - 6px * var(--fold));
+            flex: none;
+        }
+    }
+    @supports (animation-timeline: scroll(root)) and (animation-range: 0px 1px) {
+        :root { --header-height: var(--compact-height); }
+        @keyframes compact-header { from { --fold: 0; } to { --fold: 1; } }
+        .site-header {
+            animation: compact-header linear both;
+            animation-timeline: scroll(root);
+            animation-range: 0px var(--travel);
+        }
+    }
+}
+
 /* Les navigateurs sans Popover affichent les liens dans le flux. */
 #site-menu {
     grid-column: 1 / -1;

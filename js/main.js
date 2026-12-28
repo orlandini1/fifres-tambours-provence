@@ -4,6 +4,26 @@ const d=document.querySelector('#lightbox');if(d){document.querySelectorAll('.zo
 (() => {
     const menu = document.getElementById('site-menu');
     if (!menu?.showPopover) return;
+    // Repli pour les navigateurs sans animation liée au défilement.
+    if (!CSS.supports('(animation-timeline: scroll(root)) and (animation-range: 0px 1px)')) {
+        const header = menu.closest('header');
+        document.documentElement.style.setProperty('--header-height', 'var(--compact-height)');
+        let travel;
+        let lastFold;
+        function followScroll() {
+            const fold = Math.min(1, Math.max(0, window.scrollY / travel));
+            if (fold === lastFold) return;
+            header.style.setProperty('--fold', fold);
+            lastFold = fold;
+        }
+        function measure() {
+            travel = parseFloat(getComputedStyle(header).getPropertyValue('--travel'));
+            followScroll();
+        }
+        measure();
+        window.addEventListener('resize', measure);
+        window.addEventListener('scroll', followScroll, { passive: true });
+    }
     const opener = document.querySelector('.menu-open');
     const close = menu.querySelector('.menu-close');
     const last = menu.querySelector('a:last-of-type');

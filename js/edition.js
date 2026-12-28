@@ -74,10 +74,152 @@
         }, { passive: false });
     }
 
+    function initCarousel(gallery) {
+        const gestures = gallery.classList.contains('gesture-gallery');
+        const slides = Array.from(gallery.querySelectorAll(':scope > figure'));
+        for (const slide of slides) {
+            const img = slide.querySelector('img');
+            img.style.setProperty('--ratio', img.getAttribute('width') / img.getAttribute('height'));
+        }
+        const viewport = document.createElement('div');
+        viewport.className = 'photo-strip';
+        viewport.append(...slides);
+        const footer = document.createElement('div');
+        footer.className = 'strip-footer';
+        footer.innerHTML = `
+            <div class="strip-status" aria-live="polite" aria-atomic="true">
+                <span class="strip-count"></span>
+                <span class="strip-caption"></span>
+            </div>
+            <div class="strip-buttons">
+                <button type="button" aria-label="Photographie précédente" class="strip-prev">←</button>
+                <button type="button" aria-label="Photographie suivante" class="strip-next">→</button>
+            </div>`;
+        gallery.append(viewport, footer);
+        gallery.classList.add('carousel');
+        const caption = footer.querySelector('.strip-caption');
+        const count = footer.querySelector('.strip-count');
+        let index = 0;
+
+        // Préparer le premier balayage sans charger les autres onglets.
+        function prepareNeighbours() {
+            const n = slides.length;
+            for (let offset = gestures ? -2 : -1; offset <= 2; offset++) {
+                slides[(index + offset + n) % n].querySelector('img').loading = 'eager';
+            }
+        }
+        if ('IntersectionObserver' in window) {
+            const approach = new IntersectionObserver(entries => {
+                if (!entries.some(entry => entry.isIntersecting)) return;
+                prepareNeighbours();
+                approach.disconnect();
+            }, { rootMargin: '400px 0px' });
+            approach.observe(viewport);
+        }
+
+        // Les figures restent dans l'ordre d'origine, y compris au bouclage.
+        function show(next, animate = true) {
+            const followLink = slides[index].contains(document.activeElement);
+            const n = slides.length;
+            index = (next + n) % n;
+            viewport.classList.toggle('sliding', animate);
+            slides.forEach((slide, i) => {
+                let position = (i - index + n) % n;
+                if (position > n / 2) position -= n;
+                // Dans le triptyque, l'aperçu qui change de côté rentre par le bord.
+                if (n === 3) {
+                    const previous = Number(slide.style.getPropertyValue('--position'));
+                    slide.classList.toggle('wrap-preview', animate && Math.abs(position - previous) > 1);
+                }
+                slide.hidden = Math.abs(position) > 2;
+                slide.style.setProperty('--position', position);
+                slide.classList.toggle('current', i === index);
+                slide.inert = i !== index;
+                slide.querySelector('a').tabIndex = i === index ? 0 : -1;
+                slide.setAttribute('aria-hidden', String(i !== index));
+            });
+            if (animate) prepareNeighbours();
+            const active = slides[index];
+            count.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
+            caption.textContent = active.querySelector('figcaption').textContent;
+            if (followLink) active.querySelector('a').focus({ preventScroll: true });
+        }
+        galleries.set(gallery, { slides, show });
+        show(0, false);
+
+        footer.querySelector('.strip-prev').addEventListener('click', () => show(index - 1));
+        footer.querySelector('.strip-next').addEventListener('click', () => show(index + 1));
+        gallery.addEventListener('keydown', event => {
+            if (event.altKey || event.metaKey || event.ctrlKey || event.shiftKey) return;
+            if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+            event.preventDefault();
+            show(index + (event.key === 'ArrowRight' ? 1 : -1));
+        });
+
+        if (!gallery.hasAttribute('role')) gallery.setAttribute('role', 'group');
+        if (gestures) {
+            const more = document.createElement('button');
+            more.type = 'button';
+            more.className = 'gesture-open';
+            more.setAttribute('aria-label', 'Ouvrir la fiche du geste');
+            more.setAttribute('aria-haspopup', 'dialog');
+            more.textContent = '+';
+            more.addEventListener('click', () => {
+                slides[index].querySelector('a').click();
+                if (viewer.open) viewer.addEventListener('close', () => more.focus({ preventScroll: true }), { once: true });
+            });
+            viewport.append(more);
+        }
+
+        // Laisser le défilement vertical et le zoom à deux doigts au navigateur.
+        let drag;
+        let suppressClick = false;
+        viewport.addEventListener('dragstart', event => event.preventDefault());
+        viewport.addEventListener('pointerdown', event => {
+            if (!event.isPrimary || event.button !== 0 || event.target.closest('button')) return;
+            suppressClick = false;
+            drag = { id: event.pointerId, x: event.clientX, y: event.clientY };
+        });
+        viewport.addEventListener('pointermove', event => {
+            if (event.pointerId !== drag?.id) return;
+            const dx = event.clientX - drag.x;
+            if (!suppressClick) {
+                if (Math.abs(dx) < 7 || Math.abs(dx) < Math.abs(event.clientY - drag.y)) return;
+                suppressClick = true;
+                viewport.setPointerCapture(event.pointerId);
+                viewport.classList.remove('sliding');
+            }
+            const limit = slides[index].offsetWidth;
+            viewport.style.setProperty('--drag', Math.max(-limit, Math.min(dx, limit)) + 'px');
+        });
+        function release(event) {
+            if (event.pointerId !== drag?.id) return;
+            const dx = event.clientX - drag.x;
+            drag = null;
+            if (!suppressClick) return;
+            viewport.classList.add('sliding');
+            viewport.style.removeProperty('--drag');
+            if (event.type === 'pointerup' && Math.abs(dx) >= 36) show(index - Math.sign(dx));
+        }
+        viewport.addEventListener('pointerup', release);
+        viewport.addEventListener('pointercancel', release);
+        viewport.addEventListener('pointerleave', release);
+        viewport.addEventListener('click', event => {
+            if (!event.detail || event.target.closest('button')) return;
+            if (suppressClick) {
+                event.preventDefault();
+                event.stopPropagation();
+                return;
+            }
+            const rect = slides[index].getBoundingClientRect();
+            if (event.clientX < rect.left) show(index - 1);
+            if (event.clientX > rect.right) show(index + 1);
+        }, true);
+    }
+
     root.querySelectorAll('[data-gallery]').forEach(gallery => {
-        // Une série déjà interactive garde ses commandes et partage la visionneuse.
-        if (gallery.carousel) {
-            galleries.set(gallery, gallery.carousel);
+        if (gallery.matches('.drum-gallery, .gesture-gallery, .flag-artisans')) {
+            initCarousel(gallery);
             return;
         }
         const slides = Array.from(gallery.querySelectorAll(':scope > figure'));
@@ -153,7 +295,9 @@
             stage.replaceChildren(photo);
             dissolve(previous, photo);
             count.textContent = group.length > 1 ? (index + 1) + ' / ' + group.length : '';
-            caption.textContent = figure.querySelector('figcaption').textContent;
+            const text = figure.querySelector('.gesture-text') || figure.querySelector('figcaption');
+            caption.textContent = text.textContent;
+            caption.scrollTop = 0;
         }
 
         function enableViewer(figure) {

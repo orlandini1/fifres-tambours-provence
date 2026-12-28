@@ -10,7 +10,7 @@ La version des rubriques « Patrimoine » et « Les instruments » issue de la s
 
 Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validées par le responsable après essais sur ordinateur et smartphone. L’étape 3 a été acceptée techniquement et enregistrée sur `patrimoine-design-v2` au commit `01d1446`. Le complément consacré à Fréjus a été envoyé sur cette branche au commit `dab6f37`. Les reportages et la mosaïque du chapitre 06 ont été envoyés au commit `0a46dd7`. Le responsable a validé le chapitre 06 « Des instruments et des savoir-faire » sur les plans technique, visuel et éditorial dans sa version `04a4a9b`. L’étape 4 n’est pas engagée.
 
-Le responsable a définitivement validé la rubrique « Les instruments » dans sa version `ad1d836`, y compris les deux carrousels, les sept fiches détaillées et la présentation allégée des quatre onglets. Le nouveau menu général est en cours de validation sur `patrimoine-design-v2`.
+Le responsable a définitivement validé la rubrique « Les instruments » dans sa version `ad1d836`, y compris les deux carrousels, les sept fiches détaillées et la présentation allégée des quatre onglets. Le responsable a validé l’esthétique de l’en-tête, la disposition des deux logos et la présentation du menu ouvert sur ordinateur et smartphone au commit `cb0a06e`. La navigation permanente et les enrichissements décrits en fin de document sont en attente de validation de leur intégration.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -334,6 +334,31 @@ Le carrousel « Les gestes et les savoir-faire » et ses fiches détaillées son
 - Contrôle des six ancres et du raccourci de Patrimoine, des dix dates de la frise, du panorama, des deux galeries de Patrimoine, des quatre reportages et des fiches des gestes, ainsi que des visionneuses de l’accueil et de Galerie et du filtre par lieu.
 - Comparaison avec `ad1d836` des liens d’en-tête français et du HTML hors en-tête. Le contenu éditorial des onze pages est intact. Aucune intervention sur les photographies, la vidéo d’accueil, le sommaire de Patrimoine, les scripts des carrousels ou les visionneuses.
 
-### Validation restante
+### Validation acquise
 
-Le responsable a autorisé le commit et l’envoi sur GitHub exclusivement sur `patrimoine-design-v2`. La validation graphique définitive du menu interviendra après vérification sur Netlify sur ordinateur et smartphone réels. Les contrôles locaux ont utilisé la police de secours et n’ont pas couvert Safari, Firefox ou les lecteurs d’écran.
+Le responsable a validé l’esthétique du nouvel en-tête, la disposition des deux logos et la présentation du menu hamburger ouvert sur ordinateur et smartphone dans la version `cb0a06e` de `patrimoine-design-v2`.
+
+## Navigation permanente et enrichissement des carrousels
+
+### Validations éditoriales et graphiques acquises
+
+Le responsable confirme la validation des deux carrousels de la rubrique « Les instruments » et valide les sept textes explicatifs de « Les gestes et les savoir-faire ». Leur document de référence est [instruments-gestes-savoir-faire.md](textes-valides/instruments-gestes-savoir-faire.md).
+
+### Réalisation locale à partir de `cb0a06e`
+
+- Les dix pages françaises et la page anglaise conservent l’en-tête initial et le panneau validé. Au défilement, l’en-tête reste en haut et se réduit à 57 px sur ordinateur et 53 px sur smartphone. Sur smartphone, le nom sous les logos s’efface pour laisser les deux logos, le bouton et le sélecteur de langue accessibles. Une marge compense la réduction de hauteur. Un repli JavaScript prend en charge les navigateurs avec Popover sans animation CSS liée au défilement.
+- Sur Patrimoine, les ancres et le suivi du chapitre actif tiennent compte de l’en-tête. Le sommaire se fixe sous celui-ci. Le raccourci de chapitre s’efface au contact du carrousel du drapeau.
+- Dans « Le drapeau et sa garde », seules les trois vues artisanales passent en carrousel centré avec aperçus latéraux. Les commandes et les styles sont partagés avec Instruments. L’agrandissement reste limité à cette série, sans fiche supplémentaire ni défilement automatique. La photographie principale de la garde reste indépendante.
+- Dans les sept fiches des gestes, chaque paragraphe validé remplace la légende répétée. Les légendes du carrousel restent en place. La disposition des fiches reste horizontale sur ordinateur et verticale sur smartphone. Sans JavaScript, les textes sont lisibles avec les photographies et les légendes.
+- Aucun changement des autres contenus éditoriaux, des fichiers photographiques, de la vidéo d’accueil ou de la rubrique Répertoire.
+
+### Contrôles locaux
+
+- Chromium 156 à 1 920 × 1 080 et 1 440 × 900, puis en émulation tactile à 390 × 844 et 320 × 568. Sur les onze pages avec et sans JavaScript, vérification de la position de l’en-tête, des ouvertures et fermetures du menu et de la stabilité de la page. Contrôle du clavier, du retour du focus et du changement de langue avec JavaScript.
+- Sur Patrimoine, vérification des six ancres, du sommaire, du chapitre actif, du raccourci, des dix dates de la frise, du panorama, de la galerie musicale et de l’ancienne ancre des instruments.
+- Vérification des trois vues artisanales, des sept associations photographie–légende–texte, des 39 vues des reportages et des quatre illustrations introductives isolées. Essais au clavier, par glissement à la souris et balayage tactile, avec animations normales et réduites. Vérification des visionneuses d’accueil et de Galerie.
+- Le HTML éditorial a été comparé au commit de départ. Seuls les sept paragraphes validés sont ajoutés. Les contrôles locaux ont utilisé les polices de secours, sans chargement des ressources externes.
+
+### Validation de l’intégration à obtenir
+
+Les changements restent locaux sur `patrimoine-design-v2`. Aucun commit ni envoi sans autorisation du responsable. Après autorisation, contrôler sur Netlify le rendu avec les polices du site, le défilement et l’ergonomie sur appareils réels. Safari, Firefox et les lecteurs d’écran n’ont pas été testés.
