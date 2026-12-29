@@ -14,6 +14,12 @@ Le responsable a définitivement validé la rubrique « Les instruments » dans 
 
 Le responsable a définitivement validé les corrections des carrousels et de la frise chronologique du commit `e0448ff`. La vidéo d’accueil sur ordinateur est validée au commit `2ffdd26`. Le responsable a confirmé le fonctionnement de la vidéo du commit `21283f6` sur smartphone réel.
 
+### Point de reprise — 29 décembre 2026
+
+Le responsable a confirmé la validation définitive des pages « Patrimoine » et « Les instruments ». Le carrousel des trois tenues du chapitre 03 de Patrimoine est définitivement validé dans sa version `eb43a06` (compte rendu : [COMPTE_RENDU_CARROUSEL_TENUES.md](COMPTE_RENDU_CARROUSEL_TENUES.md)). Les vidéos de l’accueil sur ordinateur et smartphone sont également validées. Ces acquis sont à préserver ; toute retouche éditoriale d’un contenu validé requiert l’accord explicite du responsable.
+
+Le chantier actif est désormais la page « Répertoire ». La collecte documentaire est engagée ; aucun texte de cette page n’est encore validé par le responsable et aucune modification de son code n’a été effectuée dans cette reprise. Voir le relevé de travail ci-dessous.
+
 ### Prévisualisation des modifications
 
 Cloudflare Pages remplace Netlify pour toutes les validations intermédiaires. Après envoi sur `patrimoine-design-v2`, vérifier le déploiement associé au commit dans GitHub et consulter [la prévisualisation Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/). Les mentions de Netlify ci-dessous concernent les essais antérieurs.
@@ -442,7 +448,7 @@ Le titre « La tenue de l'orchestre de chambre » et le texte validé sont inté
 
 La photographie de Colmars-les-Alpes du 7 juin 2025, fournie dans `DSC02113.zip`, est intégrée avec sa légende. La copie WebP conserve le cadre complet de `DSC02113.JPG` en 2 048 × 1 365 pixels, chaussures comprises. L’agrandissement individuel est indépendant de la photographie de la tenue complète. Sans JavaScript, le lien mène directement à l’image.
 
-La validation graphique du complément reste à obtenir après consultation du [chapitre 03 sur Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue).
+À ce stade, la validation graphique du complément restait à obtenir après consultation du [chapitre 03 sur Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue). Cette présentation a depuis été remplacée par le carrousel des trois tenues, validé définitivement le 29 décembre 2026 (voir ci-dessous).
 
 [Compte rendu technique du complément](COMPTE_RENDU_TENUE_ORCHESTRE_CHAMBRE.md)
 
@@ -452,6 +458,36 @@ La présentation du complément précédent est remplacée par un carrousel manu
 
 Les contrôles locaux sous Chromium ont réussi à 1 920 × 1 080, 1 440 × 900, 390 × 844 et 320 × 568, avec et sans JavaScript. Ils couvrent notamment les fiches, le clavier, le retour du focus, la réduction des animations, le balayage sur mobile émulé et les vérifications ciblées du sommaire, du menu et des séries du drapeau et des gestes.
 
-La validation visuelle du responsable reste attendue sur [Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue), notamment pour la lecture du texte défilant sur petit écran.
+Le responsable a définitivement validé le carrousel des trois tenues le 29 décembre 2026, après consultation de la version `eb43a06` sur [Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue). Cette validation clôt ce chantier ; les pages Patrimoine et Instruments sont considérées comme validées, sous réserve d’une éventuelle relecture finale du site.
 
 [Textes et légendes de référence](textes-valides/patrimoine-03-validation.md) · [Compte rendu technique du carrousel des tenues](COMPTE_RENDU_CARROUSEL_TENUES.md)
+
+## Répertoire — reprise du 29 décembre 2026
+
+### Base documentaire constituée
+
+La liste des airs transmise par le responsable, la chaîne YouTube « Fifres et Tambours de Fréjus » et les précisions apportées lors de la reprise ont permis de constituer un premier relevé documentaire de **45 entrées** : 19 airs de défilé, 11 entrées d’orchestre de chambre, 4 anciens morceaux et 11 projets futurs. La liste indique 34 entrées disposant d’un audio. Le relevé recense les titres, les origines et compositeurs identifiés, les crédits, les liens vers les vidéos et les sources ainsi que les points à vérifier ; il ne constitue pas un texte validé pour publication.
+
+Précisions confirmées par le responsable :
+
+- « La Jeunesse » est une contredanse d’Esprit-Philippe Chédeville, extraite du *Premier recueil de vaudevilles, menuets, contredanses et autres airs choisis pour la musette*.
+- « Le Plaisir des Dames » est de Michel Corrette et figure dans le *Concerto comique n° 6*.
+- « La Marche des Matelots », dans sa version pour orchestre de chambre, comporte cinq parties : quatre de fifre en si bémol et une de fifre basse en mi bémol.
+
+La nature exacte du travail musical du responsable (arrangement, adaptation, transcription) et les sources effectivement utilisées seront précisées par lui progressivement. Ne pas présumer les attributions, ni retarder la constitution de la base de travail en attendant l’ensemble de ces précisions.
+
+### Conservation des ressources et procédure
+
+La Bibliothèque ChatGPT du projet constitue la réserve documentaire ; GitHub conserve les ressources effectivement utilisées par le site et l’historique des versions. Le dossier « Fifres et Tambours du 1er Régiment de Provence » comprend Photographies, Vidéos originales, Montages vidéo, Audios du répertoire, Partitions, Documentation historique et Documents de travail du site. Les relevés `FT1RP_Repertoire_2027_releve_documentaire.md` et `FT1RP_Repertoire_2027_releve_documentaire.pdf` sont classés dans Documents de travail du site ; la liste et les deux archives MP3 sont dans Audios du répertoire. Les fichiers identifiés du projet restés à la racine de la Bibliothèque ont été reclassés le 29 décembre (506 déplacements vérifiés, sans suppression ni changement de nom). Les captures de vérification et les copies de transmission sont séparées des ressources de référence.
+
+Avant de demander un fichier au responsable, rechercher dans la Bibliothèque et dans le dépôt GitHub. Classer au fur et à mesure les fichiers transmis et les documents produits, conserver leur nom et leur numérotation d’origine. Les partitions des arrangements, les fichiers WAV originaux et les pistes individuelles restent privés.
+
+### Ordre de travail à la reprise
+
+1. Compléter l’inventaire et confirmer l’organisation éditoriale du répertoire.
+2. Préparer les textes et les faire valider par le responsable ; conserver chaque texte validé dans `textes-valides/`.
+3. Concevoir la présentation et les fonctionnalités audio, puis soumettre les choix graphiques au responsable. Les orientations audio figurent dans `CONTEXTE_PROJET.md` ; ne pas engager d’intégration non validée.
+4. ChatGPT prépare la mission technique ; le responsable la transmet à Codex. Codex développe et teste exclusivement sur `patrimoine-design-v2`, rédige un compte rendu et enregistre les modifications conformément à la mission.
+5. Vérifier le commit et son déploiement Cloudflare Pages, consulter le compte rendu sur GitHub, contrôler le rendu sur ordinateur et smartphone, puis consigner la validation du responsable. Ne jamais modifier, fusionner ou publier `main` sans accord explicite.
+
+La reprise du 29 décembre correspond à un travail documentaire et de suivi uniquement : aucun HTML, CSS, JavaScript, média du site ni texte validé n’a été modifié lors de cette actualisation.
