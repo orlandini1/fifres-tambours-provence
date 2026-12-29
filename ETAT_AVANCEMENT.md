@@ -445,3 +445,13 @@ La photographie de Colmars-les-Alpes du 7 juin 2025, fournie dans `DSC02113.zip`
 La validation graphique du complément reste à obtenir après consultation du [chapitre 03 sur Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue).
 
 [Compte rendu technique du complément](COMPTE_RENDU_TENUE_ORCHESTRE_CHAMBRE.md)
+
+## Patrimoine — chapitre 03, carrousel des trois tenues
+
+La présentation du complément précédent est remplacée par un carrousel manuel. Après le premier paragraphe historique inchangé, les trois vues présentent la tenue complète, la tenue d’été et la tenue de l’orchestre de chambre. Chaque fiche associe la photographie intégrale, sa légende et son texte validé. La première reprend les trois autres paragraphes historiques. La deuxième utilise le fichier fourni `photo_42.webp`. La troisième conserve la photographie et le texte de Colmars-les-Alpes du 7 juin 2025.
+
+Les contrôles locaux sous Chromium ont réussi à 1 920 × 1 080, 1 440 × 900, 390 × 844 et 320 × 568, avec et sans JavaScript. Ils couvrent notamment les fiches, le clavier, le retour du focus, la réduction des animations, le balayage sur mobile émulé et les vérifications ciblées du sommaire, du menu et des séries du drapeau et des gestes.
+
+La validation visuelle du responsable reste attendue sur [Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue), notamment pour la lecture du texte défilant sur petit écran.
+
+[Textes et légendes de référence](textes-valides/patrimoine-03-validation.md) · [Compte rendu technique du carrousel des tenues](COMPTE_RENDU_CARROUSEL_TENUES.md)

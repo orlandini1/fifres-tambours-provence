@@ -76,6 +76,8 @@
 
     function initCarousel(gallery) {
         const gestures = gallery.classList.contains('gesture-gallery');
+        const sheets = gallery.dataset.gallery === 'fiches';
+        if (sheets && typeof viewer.showModal !== 'function') return;
         const slides = Array.from(gallery.querySelectorAll(':scope > figure'));
         for (const slide of slides) {
             const img = slide.querySelector('img');
@@ -141,7 +143,7 @@
             if (animate) prepareNeighbours();
             const active = slides[index];
             count.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
-            caption.textContent = active.querySelector('figcaption').textContent;
+            caption.textContent = active.querySelector(sheets ? 'figcaption h3' : 'figcaption').textContent;
             if (followLink) active.querySelector('a').focus({ preventScroll: true });
         }
         galleries.set(gallery, { slides, show });
@@ -161,7 +163,7 @@
             const more = document.createElement('button');
             more.type = 'button';
             more.className = 'gesture-open';
-            more.setAttribute('aria-label', 'Ouvrir la fiche du geste');
+            more.setAttribute('aria-label', sheets ? 'Ouvrir la fiche de la tenue' : 'Ouvrir la fiche du geste');
             more.setAttribute('aria-haspopup', 'dialog');
             more.textContent = '+';
             more.addEventListener('click', () => {
@@ -256,8 +258,9 @@
     function renderArrows() {
         for (const button of directions) {
             const previous = button.matches('.strip-prev, .earlier');
-            button.classList.toggle('vector-arrow', mobileArrows.matches);
-            if (!mobileArrows.matches) {
+            const vector = mobileArrows.matches || !!button.closest('[data-gallery="fiches"]');
+            button.classList.toggle('vector-arrow', vector);
+            if (!vector) {
                 // Conserver le rendu typographique validé sur ordinateur.
                 button.textContent = previous ? '←' : '→';
                 continue;
@@ -318,8 +321,14 @@
             stage.replaceChildren(photo);
             dissolve(previous, photo);
             count.textContent = group.length > 1 ? (index + 1) + ' / ' + group.length : '';
-            const text = figure.querySelector('.gesture-text') || figure.querySelector('figcaption');
-            caption.textContent = text.textContent;
+            // Garder les paragraphes des fiches et leur légende dans le HTML sans script.
+            const sheet = figure.querySelector('.tenue-sheet');
+            if (sheet) {
+                caption.replaceChildren(sheet.cloneNode(true));
+            } else {
+                const text = figure.querySelector('.gesture-text') || figure.querySelector('figcaption');
+                caption.textContent = text.textContent;
+            }
             caption.scrollTop = 0;
         }
 
@@ -344,6 +353,10 @@
                 opener = link;
                 gallery = galleries.get(figure.closest('[data-gallery]'));
                 group = gallery ? gallery.slides : groupFor(figure);
+                if (figure.closest('[data-gallery="fiches"]')) {
+                    viewer.classList.add('sheet-view');
+                    caption.tabIndex = 0;
+                }
                 arrows.forEach(button => { button.hidden = group.length === 1; });
                 displayPhoto(group.indexOf(figure));
                 viewer.showModal();
@@ -356,9 +369,9 @@
         });
         viewer.addEventListener('keydown', event => {
             if (event.key !== 'Tab') return;
-            const buttons = viewer.querySelectorAll('button:not([hidden])');
-            const first = buttons[0];
-            const last = buttons[buttons.length - 1];
+            const controls = viewer.querySelectorAll('button:not([hidden]), .viewer-caption[tabindex="0"]');
+            const first = controls[0];
+            const last = controls[controls.length - 1];
             if (event.target === (event.shiftKey ? first : last)) {
                 event.preventDefault();
                 (event.shiftKey ? last : first).focus();
@@ -369,6 +382,10 @@
             if (event.target === viewer || event.target === stage) viewer.close();
         });
         viewer.addEventListener('close', () => {
+            if (viewer.classList.contains('sheet-view')) {
+                viewer.classList.remove('sheet-view');
+                caption.removeAttribute('tabindex');
+            }
             if (enteredFullscreen && document.fullscreenElement) document.exitFullscreen();
             if (gallery) {
                 gallery.show(index, false);
