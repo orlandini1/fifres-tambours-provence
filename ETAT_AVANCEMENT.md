@@ -531,3 +531,9 @@ Le responsable a définitivement validé le 29 décembre 2026 la présentation d
 ### Les projets à venir — texte introductif validé
 
 Le responsable a définitivement validé le 29 décembre 2026 le texte introductif de cette rubrique, conservé sans modification dans [textes-valides/repertoire-projets-a-venir-validation.md](textes-valides/repertoire-projets-a-venir-validation.md). Le texte invite à découvrir en avant-première les arrangements des airs destinés à rejoindre le répertoire de défilé, sans indication chiffrée ni calendrier afin de rester durable. Aucun HTML, CSS, JavaScript ni média du site n’a été modifié. Prochaine rubrique : les anciens morceaux.
+
+### Au fil de notre répertoire — texte introductif et titre validés
+
+Le responsable a définitivement validé le 29 décembre 2026 le titre « Au fil de notre répertoire » et le texte introductif, conservés sans modification dans [textes-valides/repertoire-au-fil-de-notre-repertoire-validation.md](textes-valides/repertoire-au-fil-de-notre-repertoire-validation.md). Cette rubrique présente les deux anciens morceaux retenus. Le responsable limite volontairement la taille du répertoire actif afin de consacrer à chaque morceau le temps de travail nécessaire ; de nouveaux airs peuvent prendre la place de pièces anciennes, parfois provisoirement. Ne pas inscrire de nombre fixe dans le texte public.
+
+La rédaction et la validation des textes introductifs des quatre rubriques sont terminées. Les notices et crédits des morceaux restent à compléter et à vérifier ; la conception graphique et les fonctionnalités audio restent à soumettre au responsable. Aucun HTML, CSS, JavaScript ni média du site n’a été modifié.
