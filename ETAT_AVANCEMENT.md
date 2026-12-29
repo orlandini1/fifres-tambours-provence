@@ -507,3 +507,9 @@ Les vérifications locales de la correction sont terminées. Le [compte rendu te
 - La présentation au public des titres sans enregistrement (notamment ceux de l’orchestre de chambre et des projets futurs) reste à décider. Le périmètre envisagé à ce stade comprend au maximum 43 entrées, dont 34 audios indiqués disponibles selon l’inventaire, sans vérification physique supplémentaire des fichiers. Aucun texte de présentation ni choix graphique n’est encore validé.
 
 Aucun changement du code ou des médias du site dans cette étape de suivi.
+
+### Validation du périmètre et du principe de présentation
+
+Le responsable a validé le 29 décembre 2026 la présentation publique des 43 entrées retenues : 19 morceaux du répertoire de défilé, 11 d’orchestre de chambre, 11 projets futurs et 2 anciens morceaux (« Le Défilé » et « La Marche de Saint-Henri »). Les 9 entrées sans enregistrement restent visibles avec leur notice et leurs crédits établis, sans bouton de lecture inactif ; leur audio pourra être ajouté ultérieurement. Prévoir un filtre permettant de n’afficher que les morceaux disponibles à l’écoute (34 selon l’inventaire actuel, sous réserve d’une vérification des fichiers). La distinction entre répertoire effectif, projets et anciens morceaux doit être explicite. L’intitulé « Au fil de notre répertoire » est une proposition de rubrique pour les deux anciens morceaux.
+
+La prochaine étape concerne la rédaction des textes, à soumettre au responsable avant toute intégration. La disposition graphique et les fonctionnalités audio détaillées restent à valider. Aucun code ni média du site n’a été modifié.
