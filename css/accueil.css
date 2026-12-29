@@ -11,7 +11,7 @@
     opacity: 0;
 }
 
-/* Le texte reste en place quand la première image du film remplace la photo. */
+/* Le texte reste en place pendant le démarrage du film. */
 .hero.cinematic {
     min-height: min(56.25vw, 88vh);
     min-height: min(56.25vw, 88svh);
@@ -21,6 +21,11 @@
     inset: 0;
 }
 .cinematic .hero-photo img { height: 100%; max-height: none; object-fit: cover; }
+/* Sur ordinateur, garder la première image sous la vidéo, au même cadrage. */
+.cinematic:not(.mobile-film) {
+    background: #741e27 url("../images/bandeaux/accueil-premiere-image.webp") center 12% / cover no-repeat;
+}
+.cinematic:not(.mobile-film) .hero-photo,
 .with-film .hero-photo { visibility: hidden; }
 .with-film .hero-film { opacity: 1; }
 .cinematic::after {

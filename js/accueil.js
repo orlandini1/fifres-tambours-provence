@@ -2,7 +2,7 @@
     const hero = document.querySelector('.hero');
     const film = hero.querySelector('.hero-film');
     const toggle = hero.querySelector('.film-toggle');
-    const desktop = matchMedia('(min-width: 761px) and (hover: hover) and (pointer: fine)');
+    const desktop = matchMedia(hero.dataset.desktop);
     const phone = matchMedia('(pointer: coarse) and (max-width: 760px), (pointer: coarse) and (max-height: 500px) and (max-width: 1024px)');
     const motion = matchMedia('(prefers-reduced-motion: no-preference)');
 

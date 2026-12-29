@@ -491,3 +491,11 @@ Avant de demander un fichier au responsable, rechercher dans la Bibliothèque et
 5. Vérifier le commit et son déploiement Cloudflare Pages, consulter le compte rendu sur GitHub, contrôler le rendu sur ordinateur et smartphone, puis consigner la validation du responsable. Ne jamais modifier, fusionner ou publier `main` sans accord explicite.
 
 La reprise du 29 décembre correspond à un travail documentaire et de suivi uniquement : aucun HTML, CSS, JavaScript, média du site ni texte validé n’a été modifié lors de cette actualisation.
+
+## Accueil — démarrage de la vidéo sur ordinateur
+
+La photographie d’Entrevaux restait visible jusqu’au démarrage effectif du film. Sur ordinateur compatible, le bandeau adopte désormais sa disposition vidéo dès le premier affichage et utilise la première image du film en fond pendant le chargement (`images/bandeaux/accueil-premiere-image.webp`, 1 600 × 900, 152 826 octets). Les fichiers vidéo et la présentation mobile sont inchangés.
+
+Sous Chromium, le chargement retardé du script puis du film ne fait plus apparaître la photographie à 1 440 × 900 et 1 920 × 1 080. Les captures mobiles avant et après correction sont identiques à 390 × 844 et 320 × 568 en émulation tactile, pendant le chargement et à la première image du film. Lecture, pause, reprise et repli sans JavaScript vérifiés aux quatre formats. À 1 440 et 390 px, le repli photographique est également confirmé en cas de refus de lecture, de vidéo ou de script indisponibles, de réduction des animations et d’économie de données.
+
+Les vérifications locales de la correction sont terminées. Le [compte rendu technique du démarrage vidéo](COMPTE_RENDU_DEMARRAGE_VIDEO_ACCUEIL.md) précise la cause, les fichiers concernés et les essais de repli. La validation visuelle de cette correction reste à effectuer sur [l’accueil de prévisualisation Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/).
