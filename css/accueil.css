@@ -58,3 +58,61 @@
 .film-toggle:hover { background: #741e27; }
 .film-toggle:focus-visible { outline: 3px solid #fff8e9; box-shadow: 0 0 0 7px #46131a; }
 .film-toggle:not(.paused) .play-icon, .film-toggle.paused .pause-icon { display: none; }
+
+/* Sur téléphone, le cadre suit le format vertical du film. */
+.hero.mobile-film {
+    --edge: clamp(18px, 5.5vw, 32px);
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    aspect-ratio: 9 / 16;
+    background: #46131a;
+}
+.mobile-film .hero-film { object-fit: contain; object-position: center; }
+.mobile-film::after {
+    background: linear-gradient(0deg, #350c15f5, #46131aeb 20%, #350c15bc 40%, transparent 64%);
+}
+.mobile-film .hero-copy {
+    align-self: end;
+    width: 100%;
+    padding: 20px var(--edge) max(var(--edge), env(safe-area-inset-bottom));
+}
+.mobile-film .eyebrow { font-size: 10px; letter-spacing: .17em; }
+.mobile-film h1 { margin: 10px 0; font-size: clamp(28px, 8.6vw, 44px); line-height: 1.04; }
+.mobile-film .rule { width: 52px; margin: 14px 0; }
+.mobile-film .tag { margin: 0; font-size: clamp(20px, 5.65vw, 27px); line-height: 1.2; }
+.mobile-film .button {
+    display: inline-flex;
+    align-items: center;
+    max-width: calc(100% - 60px);
+    min-height: 44px;
+    margin-top: 20px;
+    padding: 10px clamp(12px, 4vw, 20px);
+    font-size: 12px;
+}
+.mobile-film .film-toggle {
+    width: 44px;
+    height: 44px;
+    bottom: max(var(--edge), env(safe-area-inset-bottom));
+    right: var(--edge);
+}
+
+/* En paysage, garder tout le film vertical à droite du texte. */
+@media (orientation: landscape) {
+    .hero.mobile-film {
+        --edge: clamp(14px, 3vw, 26px);
+        --film-width: min(52svh, 38vw);
+        aspect-ratio: auto;
+        min-height: 92svh;
+        grid-template-columns: minmax(0, 1fr) var(--film-width);
+    }
+    .mobile-film .hero-film, .mobile-film .hero-photo { left: auto; width: var(--film-width); }
+    .mobile-film::after { background: linear-gradient(90deg, #591820, transparent 62%); }
+    .mobile-film .hero-copy { align-self: center; }
+    .mobile-film h1 { font-size: clamp(26px, 4.7vw, 36px); }
+    .mobile-film .tag { font-size: 20px; }
+}
+
+/* Rendre la pause accessible dès l’ouverture sur les écrans peu hauts. */
+@media (min-aspect-ratio: 1/2), (max-height: 700px) {
+    .mobile-film .film-toggle { top: var(--edge); bottom: auto; }
+}

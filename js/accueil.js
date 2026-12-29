@@ -2,10 +2,12 @@
     const hero = document.querySelector('.hero');
     const film = hero.querySelector('.hero-film');
     const toggle = hero.querySelector('.film-toggle');
-    const desktop = matchMedia('(min-width: 761px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+    const desktop = matchMedia('(min-width: 761px) and (hover: hover) and (pointer: fine)');
+    const phone = matchMedia('(pointer: coarse) and (max-width: 760px), (pointer: coarse) and (max-height: 500px) and (max-width: 1024px)');
+    const motion = matchMedia('(prefers-reduced-motion: no-preference)');
 
     function showPhoto() {
-        hero.classList.remove('cinematic', 'with-film');
+        hero.classList.remove('cinematic', 'mobile-film', 'with-film');
         toggle.hidden = true;
         if (film.hasAttribute('src')) {
             film.pause();
@@ -29,19 +31,22 @@
     }
 
     function matchScreen() {
-        if (!desktop.matches || navigator.connection?.saveData) {
+        if (!motion.matches || navigator.connection?.saveData || (!desktop.matches && !phone.matches)) {
             showPhoto();
             return;
         }
-        // Aucune requête vidéo avant d'avoir vérifié les préférences et le type d'écran.
+        // Une seule source par écran. Une rotation du téléphone conserve la lecture en cours.
+        const source = phone.matches ? film.dataset.mobileSrc : film.dataset.src;
+        if (film.getAttribute('src') === source) return;
         hero.classList.add('cinematic');
+        hero.classList.toggle('mobile-film', phone.matches);
         film.muted = true;
-        film.src = film.dataset.src;
+        film.src = source;
         play();
     }
 
     film.addEventListener('playing', () => {
-        if (!desktop.matches || film.paused) return;
+        if (!film.hasAttribute('src') || film.paused) return;
         hero.classList.add('with-film');
         updateControl();
         toggle.hidden = false;
@@ -52,6 +57,8 @@
         if (film.paused) play();
         else film.pause();
     });
-    desktop.addEventListener('change', matchScreen);
+    for (const query of [desktop, phone, motion]) {
+        query.addEventListener('change', matchScreen);
+    }
     matchScreen();
 })();
