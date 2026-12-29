@@ -12,7 +12,11 @@ Les étapes 1 et 2 de la feuille de route du 24 décembre 2026 ont été validé
 
 Le responsable a définitivement validé la rubrique « Les instruments » dans sa version `ad1d836`, y compris les deux carrousels, les sept fiches détaillées et la présentation allégée des quatre onglets. Le responsable a validé l’esthétique de l’en-tête, la disposition des deux logos et la présentation du menu ouvert sur ordinateur et smartphone au commit `cb0a06e`. La validation de la navigation permanente reste distincte de celle des corrections mobiles.
 
-Le responsable a définitivement validé les corrections des carrousels et de la frise chronologique du commit `e0448ff`. La vidéo d’accueil sur ordinateur est validée au commit `2ffdd26`. L’essai vidéo sur smartphone reste soumis à validation esthétique sur appareil réel via Netlify.
+Le responsable a définitivement validé les corrections des carrousels et de la frise chronologique du commit `e0448ff`. La vidéo d’accueil sur ordinateur est validée au commit `2ffdd26`. Le responsable a confirmé le fonctionnement de la vidéo du commit `21283f6` sur smartphone réel.
+
+### Prévisualisation des modifications
+
+Cloudflare Pages remplace Netlify pour toutes les validations intermédiaires. Après envoi sur `patrimoine-design-v2`, vérifier le déploiement associé au commit dans GitHub et consulter [la prévisualisation Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/). Les mentions de Netlify ci-dessous concernent les essais antérieurs.
 
 ## Transmission initiale du 24 décembre 2026
 ## Dépôt et branches
@@ -428,6 +432,16 @@ Le responsable a définitivement validé les deux séries de corrections mobiles
 - L’accueil français sélectionne la copie Web de `accueil_mobile_essai_01.mp4` sur petit écran tactile. Le film conserve ses 603 images en 720 × 1 280 et passe de 7,82 à 4,72 Mo. Il se lit automatiquement, sans son, en boucle et dans la page. La photographie d’Entrevaux reste la solution de secours.
 - En portrait, le texte se lit sur un dégradé bordeaux au bas du film. En paysage, le film vertical prend place à droite du texte. La commande de pause et de reprise est accessible dès l’ouverture sur les deux petits formats testés.
 - Sous Chromium, les contrôles couvrent 1 920 × 1 080, 1 440 × 900, 390 × 844 et 320 × 568, les rotations mobiles, la sélection du fichier, la lecture, les commandes, le menu, la galerie et les solutions de secours. Le film ordinateur est inchangé. Les comparaisons de captures à image fixe sur ordinateur et du repli photographique aux quatre formats ne révèlent aucune différence.
-- Le responsable doit encore valider le rendu esthétique et le chargement sur smartphone réel, sur la [prévisualisation Netlify](https://fifres-tambours-provence-preview.netlify.app/). La branche de travail reste `patrimoine-design-v2`.
+- Le responsable a confirmé le bon fonctionnement de la vidéo d’accueil sur smartphone réel après l’enregistrement du commit `21283f6` sur `patrimoine-design-v2`.
 
 [Compte rendu technique de l’essai mobile](COMPTE_RENDU_VIDEO_ACCUEIL_MOBILE.md)
+
+## Patrimoine — complément du chapitre 03
+
+Le titre « La tenue de l'orchestre de chambre » et le texte validé sont intégrés à la suite de la présentation de l’uniforme. Le [document éditorial](textes-valides/patrimoine-03-validation.md) conserve également la légende validée. Les essais du texte et du raccourci flottant couvrent les quatre résolutions habituelles sous Chromium, y compris sans JavaScript et avec réduction des animations.
+
+La photographie de Colmars-les-Alpes du 7 juin 2025, fournie dans `DSC02113.zip`, est intégrée avec sa légende. La copie WebP conserve le cadre complet de `DSC02113.JPG` en 2 048 × 1 365 pixels, chaussures comprises. L’agrandissement individuel est indépendant de la photographie de la tenue complète. Sans JavaScript, le lien mène directement à l’image.
+
+La validation graphique du complément reste à obtenir après consultation du [chapitre 03 sur Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/patrimoine.html#tenue).
+
+[Compte rendu technique du complément](COMPTE_RENDU_TENUE_ORCHESTRE_CHAMBRE.md)
