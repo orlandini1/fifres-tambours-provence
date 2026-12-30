@@ -739,3 +739,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [Le Bransle
 ### Notices musicales — orchestre de chambre, 05
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [L’Entrée des Habitants de la Forêt](textes-valides/repertoire-notice-chambre-05-l-entree-des-habitants-de-la-foret.md). Origine : prologue d’Hippolyte et Aricie de Rameau (1733), hommage à Diane. Le responsable confirme la réduction fidèle de cinq à quatre voix ; crédit Adaptation pour quatre voix de fifre validé. Prochaine entrée : Le Tambourin d’Osman (chambre-06). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 06
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Le Tambourin d’Osman](textes-valides/repertoire-notice-chambre-06-le-tambourin-d-osman.md). Origine : Les Indes galantes de Rameau (1735), première entrée Le Turc généreux ; titre choisi par le responsable et lien avec la Provence. L’identification précise du premier ou deuxième tambourin n’est pas établie. Crédit Adaptation pour quatre parties de fifre et une partie de fifre basse validé. Prochaine entrée : Le Deuxième Air des Matelots (chambre-07). Intégration différée ; aucun changement du site ni de main.
