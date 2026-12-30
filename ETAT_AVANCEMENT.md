@@ -588,3 +588,9 @@ Le responsable souhaite travailler ensuite avec ChatGPT sur chaque notice, une �
 ### Notices musicales — répertoire de défilé, 01
 
 Le responsable a validé le 30 décembre 2026 la notice [Auprès de ma Blonde](textes-valides/repertoire-notice-defile-01-aupres-de-ma-blonde.md). Le terme « arrangement » est retenu sur sa confirmation qu’il a entièrement créé la deuxième voix de fifre et la partie de tambour basse. Texte conservé sans modification ; intégration différée jusqu’à validation de l’ensemble des notices. Prochaine entrée : Bon Voyage M. Dumollet.
+
+## Répertoire — deux corrections après la première revue
+
+Le portrait de Rousseau s’agrandit désormais dans une fenêtre superposée, avec retour du focus au portrait et maintien de l’écoute et du défilement. Le lien direct reste disponible sans JavaScript. Le volet et la description de La Marche des Matelots ont été supprimés uniquement dans la ligne de chambre `chambre-03`. La version des Projets et les 34 enregistrements sont inchangés.
+
+Les contrôles locaux sous Chromium ont réussi aux quatre formats habituels et en paysage à 844 × 390 et 568 × 320, avec et sans JavaScript. [Compte rendu technique et limites](COMPTE_RENDU_CORRECTIONS_REPERTOIRE.md). La validation visuelle de Jérôme reste attendue sur [Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/repertoire.html). Le conducteur des Mousquetaires Noirs reste privé. Les futures notices, la provenance des enregistrements et la continuité audio entre les pages restent hors de cette intervention.

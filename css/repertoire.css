@@ -67,6 +67,57 @@
 .ouverture blockquote p + p { margin-top: .75em; }
 .ouverture figcaption { margin-top: 1.5em; color: var(--or); font: 17px/1.5 Georgia, serif; }
 
+/* Portrait intégral dans la page, au-dessus du lecteur. */
+html:has(.portrait-viewer[open]) { overflow: hidden; }
+.portrait-viewer:not([open]) { display: none; }
+.portrait-viewer[open] {
+    display: grid;
+    grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
+    gap: 12px;
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    padding: max(12px, env(safe-area-inset-top)) 3vw max(12px, env(safe-area-inset-bottom));
+    background: transparent;
+    color: #fff8e9;
+    overscroll-behavior: contain;
+}
+.portrait-viewer::backdrop { background: #231b1af5; }
+.portrait-viewer img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.portrait-viewer form { justify-self: end; }
+.portrait-viewer button {
+    float: none;
+    margin: 0;
+    padding: 0 16px;
+    min-height: 46px;
+    border: 1px solid #ad9058;
+    border-radius: 24px;
+    background: #231b1a;
+    color: inherit;
+    font: 15px Arial, sans-serif;
+}
+.portrait-viewer button:hover { background: #591820; }
+.portrait-viewer button:focus-visible { outline: 2px solid #fff8e9; outline-offset: 3px; }
+@media (min-aspect-ratio: 3/2) {
+    .portrait-viewer[open] { grid-template-rows: minmax(0, 1fr); }
+    .portrait-viewer form {
+        position: absolute;
+        top: max(12px, env(safe-area-inset-top));
+        right: max(3vw, env(safe-area-inset-right));
+    }
+}
+
 /* Les quatre ancres restent accessibles même sans script. */
 .sommaire {
     position: sticky;

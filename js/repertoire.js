@@ -6,6 +6,23 @@
     const filter = bar.querySelector('input');
     const rows = [...page.querySelectorAll('.programme li')];
 
+    // Garder le lien direct si les dialogues natifs ne sont pas disponibles.
+    const portrait = page.querySelector('.portrait > a');
+    const viewer = document.querySelector('.portrait-viewer');
+    if (typeof viewer?.showModal === 'function') {
+        portrait.setAttribute('aria-haspopup', 'dialog');
+        viewer.append(portrait.querySelector('img').cloneNode());
+        portrait.addEventListener('click', event => {
+            if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            viewer.showModal();
+        });
+        viewer.addEventListener('click', event => {
+            if (event.target === viewer) viewer.close();
+        });
+        viewer.addEventListener('close', () => portrait.focus({ preventScroll: true }));
+    }
+
     function markSection() {
         const line = bar.getBoundingClientRect().bottom + 24;
         const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
