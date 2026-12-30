@@ -1,14 +1,24 @@
 # Les Drapeaux
 
 Rubrique : le répertoire de défilé. Entrée defile-06.
-Texte validé par le responsable le 30 décembre 2026.
+Texte et frise validés par le responsable le 30 décembre 2026.
 
-Cet air français de l’Ancien Régime, dont le compositeur demeure inconnu, figure notamment dans un recueil de contredanses publié à Paris par Pierre-André Landrin et dans un recueil d’airs et de marches publié à Édimbourg vers 1784.
+Cet air, attesté dans le répertoire français de l’Ancien Régime, dont le compositeur demeure inconnu, figure notamment dans un recueil de contredanses publié à Paris par Pierre-André Landrin et dans un recueil d’airs et de marches publié à Édimbourg vers 1784.
 
 Conservé dans le répertoire des formations américaines de fifres et tambours, il aurait, selon les Middlesex County Volunteers Fifes & Drums, accompagné les troupes françaises de Rochambeau lors de leur marche vers Yorktown en 1781.
 
-Parties de fifre : J. Benoît.  
-Parties de tambour : S. Southard.
+Le premier motif de cet air présente également une forte similitude mélodique avec *El Gegant del Pi*, célèbre chanson populaire catalane dont l’origine remonterait à 1798. Ce rapprochement témoigne de la circulation des mélodies entre répertoires militaires et traditions populaires.
+
+*Parties de fifre : J. Benoît.*  
+*Parties de tambour : S. Southard.*
+
+## Les Drapeaux à travers le temps
+
+- **Après 1774 — Paris** : Publication dans le recueil de contredanses de Landrin.
+- **Vers 1784 — Édimbourg** : Publication dans le recueil d'airs et de marches de Neil Stewart.
+- **1798 — Barcelone** : Naissance présumée de la chanson *El Gegant del Pi*.
+- **1874 — Catalogne** : Mention écrite de la comptine par Francesc de Sales Maspons.
+- **1923 — Barcelone** : Publication de la partition de la chanson par Capmany et Baldelló.
 
 ## Références de travail (hors notice publique)
 
@@ -31,3 +41,9 @@ Le responsable rapporte plusieurs commentaires indépendants sous des vidéos Fa
 - Les recueils anciens de Landrin et Stewart sont antérieurs à la date traditionnellement attribuée aux paroles catalanes. Cette chronologie n'établit ni l'origine géographique de la mélodie ni son sens de transmission. Une comparaison des motifs et la confirmation du responsable sont nécessaires avant de modifier la notice publique déjà validée.
 
 - Confirmation du responsable, 30 décembre 2026 : il reconnaît une très forte ressemblance entre la mélodie de la comptine catalane et le **premier motif** des Drapeaux, avec une conformité évaluée à environ 80 % à son oreille. Il ne s'agit pas d'une mesure statistique ni d'une preuve de filiation historique. Un complément éditorial peut être proposé, sous réserve de validation de sa formulation ; le texte public validé est inchangé.
+
+### Validation finale du complément et de la frise (30 décembre 2026)
+
+Le responsable valide définitivement le texte complet ci-dessus, incluant la formulation prudente de son premier paragraphe et la forte similitude du premier motif avec la chanson catalane, ainsi que les cinq repères de la frise. Les éléments antérieurs relatifs à la validation à obtenir sont désormais historiques. Le rapprochement ne démontre ni l'origine géographique de l'air ni le sens de sa transmission. Le récit de 1781 reste uniquement dans le texte, avec attribution à la formation américaine, et ne figure pas dans la frise.
+
+Principe validé : insérer cette frise dans la vignette, après la notice. Proposition graphique à tester : horizontale sur ordinateur, verticale sur smartphone, dans les couleurs et la typographie du site, adaptée à la largeur réelle de la vignette. Réutiliser ce principe seulement pour les morceaux dont le parcours historique le justifie. Le rendu sera soumis au responsable lors de la prévisualisation. Ne pas intégrer au site avant la mission globale de Codex.
