@@ -614,3 +614,8 @@ Pour La Marche de Colinette à la Cour (défilé, 03), le responsable reconnaît
 ### Notices musicales — répertoire de défilé, 03
 
 Le responsable a définitivement validé le 30 décembre 2026 la notice [La Marche de Colinette à la Cour](textes-valides/repertoire-notice-defile-03-la-marche-de-colinette-a-la-cour.md). Le texte présente l'origine de l'air chez Grétry, sa présence dans le répertoire des tambourinaires provençaux et le crédit de l'arrangement. Le texte validé est conservé sans modification, avec les références de la pochette retenue hors notice publique. L'intégration et la vérification des droits de la pochette restent différées. Prochaine entrée : Le Cotillon du Roy.
+
+
+### Notices musicales — répertoire de défilé, 04
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Le Cotillon du Roy](textes-valides/repertoire-notice-defile-04-le-cotillon-du-roy.md). Elle présente Chédeville, la transmission par les tambourinaires provençaux, la fidélité des parties de fifre à l'écriture originale et l'inspiration américaine des percussions. Le crédit « Adaptation » est retenu à la demande du responsable. Le document original de Chédeville transmis en PDF et les précisions musicales sont référencés hors notice publique ; aucune mention du Rigodon du Roy comme projet ni du double répertoire n'a été ajoutée au texte final. Prochaine entrée : La Marche des Dragons du Roy. Aucune modification du site.
