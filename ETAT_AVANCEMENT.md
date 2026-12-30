@@ -813,3 +813,5 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [Le Rigaudo
 ### Notices musicales — projets à venir, 10
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [Le Rigaudon Galant — version défilé](textes-valides/repertoire-notice-projets-10-le-rigaudon-galant.md). Les deux paragraphes historiques de la notice de chambre sont repris mot pour mot. La batterie de tambour reprend en le simplifiant le thème introductif du solo Drachten-Elisabeth de Mark Reilly (2014), ancien chef du pupitre des tambours de l’Old Guard Fife and Drum Corps. Crédit Adaptation pour deux parties de fifre, tambour et tambour basse validé. Notice textuelle proposée, sans décision iconographique explicite. Quarante notices validées. Prochaine entrée : Le Tambourin d’Osman en version défilé (projets-11). Intégration différée ; aucun changement du site ni de main.
+
+**Le Rigaudon Galant — retouche éditoriale :** à la demande explicite du responsable, remplacer « du tambour rudimental » par « du tambour » dans la notice de défilé. Tout le reste demeure inchangé.
