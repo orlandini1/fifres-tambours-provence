@@ -743,3 +743,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [L’Entré
 ### Notices musicales — orchestre de chambre, 06
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [Le Tambourin d’Osman](textes-valides/repertoire-notice-chambre-06-le-tambourin-d-osman.md). Origine : Les Indes galantes de Rameau (1735), première entrée Le Turc généreux ; titre choisi par le responsable et lien avec la Provence. L’identification précise du premier ou deuxième tambourin n’est pas établie. Crédit Adaptation pour quatre parties de fifre et une partie de fifre basse validé. Prochaine entrée : Le Deuxième Air des Matelots (chambre-07). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 07
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Le Deuxième Air des Matelots](textes-valides/repertoire-notice-chambre-07-le-deuxieme-air-des-matelots.md). Origine : troisième acte d’Alcyone de Marin Marais (1706) ; crédit Adaptation pour quatre voix de fifre et une voix de fifre basse. Il confirme l'absence d'illustrations pour les sept notices de chambre validées jusqu'ici (chambre-01 à chambre-07). Les précédentes notices et leurs textes publics restent inchangés. Prochaine entrée : Le Rigaudon Galant (chambre-08). Intégration différée ; aucun changement du site ni de main.
