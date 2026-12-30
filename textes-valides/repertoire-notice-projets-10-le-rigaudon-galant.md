@@ -7,7 +7,7 @@ Tout comme *Le Tambourin d’Osman*, cette pièce est extraite des *Indes galant
 
 Le titre de notre version associe le nom de cette danse à celui de l’œuvre dont elle est issue.
 
-Pour cette version de défilé, la batterie de tambour reprend, en le simplifiant, le thème introductif de *Drachten-Elisabeth*, solo d’une grande virtuosité composé par Mark Reilly en 2014. Ancien chef du pupitre des tambours de l’Old Guard Fife and Drum Corps, il est aujourd’hui l’une des figures internationales du tambour rudimental.
+Pour cette version de défilé, la batterie de tambour reprend, en le simplifiant, le thème introductif de *Drachten-Elisabeth*, solo d’une grande virtuosité composé par Mark Reilly en 2014. Ancien chef du pupitre des tambours de l’Old Guard Fife and Drum Corps, il est aujourd’hui l’une des figures internationales du tambour.
 
 *Adaptation pour deux parties de fifre, tambour et tambour basse : Jérôme Orlandini.*
 
