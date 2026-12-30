@@ -759,3 +759,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [Le Rigaudo
 ### Notices musicales — orchestre de chambre, 09
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [La Morisque — Orchestre de chambre](textes-valides/repertoire-notice-chambre-09-la-morisque.md). Le paragraphe historique de la notice de défilé est conservé à l’identique ; la version pour chambre repose sur un arrangement associant à la mélodie de Susato un motif mélodique supplémentaire, d’origine non identifiée. Crédit Adaptation pour quatre parties de fifre et une partie de fifre basse validé. Notice uniquement textuelle, sans illustration. Prochaine entrée : le Te Deum de Charpentier (chambre-10). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 10
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Le Prélude du Te Deum](textes-valides/repertoire-notice-chambre-10-le-prelude-du-te-deum.md). Origine : Te Deum H.146 de Marc-Antoine Charpentier, fin du XVIIe siècle ; indicatif de l’Eurovision. Adaptation de l’écriture originale pour quatre voix de fifre. Titre public Le Prélude du Te Deum retenu, en remplacement de Le Te Deum de Carpentier dans la liste actuelle. Notice uniquement textuelle, sans illustration, suivant l’avis du responsable. Prochaine entrée : Le Rondeau de Mouret (chambre-11). Intégration différée ; aucun changement du site ni de main.
