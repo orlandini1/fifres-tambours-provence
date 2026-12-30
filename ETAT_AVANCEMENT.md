@@ -598,3 +598,7 @@ Les contrôles locaux sous Chromium ont réussi aux quatre formats habituels et 
 ### Notices musicales — répertoire de défilé, 02
 
 Le responsable a validé le 30 décembre 2026 la notice [Bon Voyage M. Dumollet](textes-valides/repertoire-notice-defile-02-bon-voyage-m-dumollet.md), avec mise en valeur du lien fréjusien, de la création en 1809, de la tradition dunkerquoise et du réemploi dans Casse-Noisette. Il a souhaité raccourcir la présentation de l'arrangement, en indiquant seulement la mélodie de la Bravade de Fréjus et le crédit de l'arrangeur. Les précisions musicales sont conservées hors notice publique. Texte enregistré sans modification ; prochaine entrée : La Marche de Colinette à la Cour.
+
+### Répertoire — validation des deux corrections ciblées
+
+Le 30 décembre 2026, le responsable confirme avoir vérifié la prévisualisation Cloudflare Pages sur ordinateur et smartphone réels. Il valide définitivement l’agrandissement du portrait de Rousseau avec fermeture et la suppression du volet de La Marche des Matelots dans la rubrique orchestre de chambre. Voir [le compte rendu technique](COMPTE_RENDU_CORRECTIONS_REPERTOIRE.md). Ce chantier ciblé est clos. La partition, les nouvelles notices et la continuité d’écoute inter-pages restent différées. Reprise de la rédaction individuelle des notices : La Marche de Colinette à la Cour (défilé, 03). Aucun code modifié lors de cette validation.
