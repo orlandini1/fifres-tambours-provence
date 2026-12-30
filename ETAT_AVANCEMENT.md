@@ -731,3 +731,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [Érymanthe
 ### Notices musicales — orchestre de chambre, 03
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [La Marche des Matelots](textes-valides/repertoire-notice-chambre-03-la-marche-des-matelots.md). Origine : Alcyone de Marin Marais (1706) ; reprise mélodique dans Masters in This Hall (William Morris, 1860). Le responsable confirme la fidélité à l’écriture originale à cinq voix, avec quelques octaviations, et valide le crédit Transcription pour quatre parties de fifre et une partie de fifre basse. Le paragraphe sur le troisième acte est supprimé à sa demande. Prochaine entrée : Le Bransle de Montirande (chambre-04). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 04
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Le Bransle de Montirande](textes-valides/repertoire-notice-chambre-04-le-bransle-de-montirande.md). Origine : Caroubel, Terpsichore de Praetorius (1612) ; diffusion sous le titre Village Dance par les Middlesex County Volunteers Fifes & Drums. Le responsable a réalisé sa propre réduction à quatre voix à partir de l’écriture originale à cinq voix, et valide la formulation sobre Adaptation pour quatre voix de fifre. Notice uniquement textuelle, sans illustration. Prochaine entrée : L’Entrée des Habitants de la Forêt (chambre-05). Intégration différée ; aucun changement du site ni de main.
