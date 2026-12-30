@@ -719,3 +719,7 @@ Le responsable approuve le 30 décembre 2026 la notice [Vive Henri IV](textes-va
 ### Notices musicales — répertoire de défilé, 19
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [La Jeunesse](textes-valides/repertoire-notice-defile-19-la-jeunesse.md). Le texte présente la contredanse d’Esprit Philippe Chédeville et son lien documentaire avec Le Cotillon du Roy et Le Rigodon du Roy. Le responsable confirme avoir conservé l’écriture originale des deux parties de fifre et créé intégralement les parties de tambour et tambour basse. Crédit Arrangement validé. Notice uniquement textuelle, sans illustration. Les 19 notices du répertoire de défilé sont désormais validées. Prochaine rubrique dans l'ordre de la page : l’orchestre de chambre, première entrée Le Cotillon du Roy (chambre-01). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 01
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Le Cotillon du Roy — Orchestre de chambre](textes-valides/repertoire-notice-chambre-01-le-cotillon-du-roy.md). Les deux paragraphes historiques de la notice de défilé sont conservés ; la version pour chambre repose sur un arrangement à trois voix. Crédit Adaptation pour trois parties de fifre validé. L’auteur de l’arrangement source, non identifié, n’est pas mentionné dans la notice publique à la demande du responsable. Prochaine entrée : Erymanthe (chambre-02). Intégration différée ; aucun changement du site ni de main.
