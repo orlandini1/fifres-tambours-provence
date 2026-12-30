@@ -723,3 +723,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [La Jeuness
 ### Notices musicales — orchestre de chambre, 01
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [Le Cotillon du Roy — Orchestre de chambre](textes-valides/repertoire-notice-chambre-01-le-cotillon-du-roy.md). Les deux paragraphes historiques de la notice de défilé sont conservés ; la version pour chambre repose sur un arrangement à trois voix. Crédit Adaptation pour trois parties de fifre validé. L’auteur de l’arrangement source, non identifié, n’est pas mentionné dans la notice publique à la demande du responsable. Prochaine entrée : Erymanthe (chambre-02). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 02
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Érymanthe](textes-valides/repertoire-notice-chambre-02-erymanthe.md). Marche de la fin du prologue d’Hippolyte et Aricie de Rameau (1733), titrée Érymanthe par le responsable d’après le lieu de l’action. Remaniement de l’écriture orchestrale originale pour quatre voix de fifre ; crédit Arrangement pour trois parties de fifre et une partie de fifre basse validé. Formulation publique sans mention du nom du responsable dans le corps du paragraphe sur le titre, selon sa demande. Notice uniquement textuelle, sans illustration. Prochaine entrée : La Marche des Matelots (chambre-03). Intégration différée ; aucun changement du site ni de main.
