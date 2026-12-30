@@ -20,4 +20,10 @@ Curieuse coïncidence historique : c'est à Valence, où Mandrin fut supplicié 
 
 ## Présentation
 
-Texte validé. Portrait historique à sélectionner et valider avant intégration.
+Texte et illustration validés le 30 décembre 2026.
+
+- Illustration retenue : deuxième proposition, portrait de Louis Mandrin à mi-corps, fusil à la main. Gravure anonyme du XVIIIe siècle dont l'inscription indique qu'il fut peint et gravé à Bourg tel qu'il y parut le 6 octobre 1754.
+- Légende proposée (à confirmer) : *Louis Mandrin, représenté à Bourg le 6 octobre 1754. Gravure anonyme du XVIIIᵉ siècle, BnF/Gallica.*
+- [Notice Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Mandrin_(1725-1755)_05.jpg), domaine public ; [fichier JPEG original de la reproduction](https://upload.wikimedia.org/wikipedia/commons/f/fe/Louis_Mandrin_%281725-1755%29_05.jpg), 1260 × 1727 pixels, 1 459 555 octets, SHA-256 a39796dd9d137c2b4acd604486a9ccd4e900f825fa7c61a13df3ecffc1f725ab.
+- Fichier original téléchargé et archivé dans la Bibliothèque documentaire du projet : `Documentation historique/Louis_Mandrin_gravure_Bourg_1754.jpg`.
+- Préserver l'image entière, y compris l'inscription et le chapeau ; intégration ultérieure, sans modification du site à ce stade.
