@@ -711,3 +711,7 @@ Le 30 décembre 2026, le responsable désire reprendre l'estampe allégorique de
 ### Notices musicales — répertoire de défilé, 17
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [Le Second Air pour la Musique](textes-valides/repertoire-notice-defile-17-le-second-air-pour-la-musique.md), avec la présentation du projet de musique militaire de Rousseau, l'alternance des deux airs, l'instrumentation du second et la source d'inspiration de la batterie de tambour (Swallow's Tail). Crédit Adaptation validé. Estampe Basset retenue ; reproduction utilisable sur le site à confirmer. Prochaine entrée : Vive Henri IV (defile-18). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — répertoire de défilé, 18
+
+Le responsable approuve le 30 décembre 2026 la notice [Vive Henri IV](textes-valides/repertoire-notice-defile-18-vive-henri-iv.md) et demande de remplacer Adaptation par Arrangement, les parties de tambour et tambour basse étant entièrement ses créations. Texte conservé avec cette seule modification. Le portrait n° 1, Henri IV en tenue royale par Frans Pourbus le Jeune (1613, Galerie des Offices), est définitivement choisi ; le dessin de Gravelot n° 2 est écarté pour sa faible lisibilité. Original JPEG archivé dans Documentation historique : `Henri_IV_Frans_Pourbus_1613_Offices.jpg`. Prochaine entrée : La Jeunesse (defile-19). Intégration différée ; aucun changement du site ni de main.
