@@ -727,3 +727,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [Le Cotillo
 ### Notices musicales — orchestre de chambre, 02
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [Érymanthe](textes-valides/repertoire-notice-chambre-02-erymanthe.md). Marche de la fin du prologue d’Hippolyte et Aricie de Rameau (1733), titrée Érymanthe par le responsable d’après le lieu de l’action. Remaniement de l’écriture orchestrale originale pour quatre voix de fifre ; crédit Arrangement pour trois parties de fifre et une partie de fifre basse validé. Formulation publique sans mention du nom du responsable dans le corps du paragraphe sur le titre, selon sa demande. Notice uniquement textuelle, sans illustration. Prochaine entrée : La Marche des Matelots (chambre-03). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 03
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [La Marche des Matelots](textes-valides/repertoire-notice-chambre-03-la-marche-des-matelots.md). Origine : Alcyone de Marin Marais (1706) ; reprise mélodique dans Masters in This Hall (William Morris, 1860). Le responsable confirme la fidélité à l’écriture originale à cinq voix, avec quelques octaviations, et valide le crédit Transcription pour quatre parties de fifre et une partie de fifre basse. Le paragraphe sur le troisième acte est supprimé à sa demande. Prochaine entrée : Le Bransle de Montirande (chambre-04). Intégration différée ; aucun changement du site ni de main.
