@@ -735,3 +735,7 @@ Le responsable valide définitivement le 30 décembre 2026 la notice [La Marche 
 ### Notices musicales — orchestre de chambre, 04
 
 Le responsable valide définitivement le 30 décembre 2026 la notice [Le Bransle de Montirande](textes-valides/repertoire-notice-chambre-04-le-bransle-de-montirande.md). Origine : Caroubel, Terpsichore de Praetorius (1612) ; diffusion sous le titre Village Dance par les Middlesex County Volunteers Fifes & Drums. Le responsable a réalisé sa propre réduction à quatre voix à partir de l’écriture originale à cinq voix, et valide la formulation sobre Adaptation pour quatre voix de fifre. Notice uniquement textuelle, sans illustration. Prochaine entrée : L’Entrée des Habitants de la Forêt (chambre-05). Intégration différée ; aucun changement du site ni de main.
+
+### Notices musicales — orchestre de chambre, 05
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [L’Entrée des Habitants de la Forêt](textes-valides/repertoire-notice-chambre-05-l-entree-des-habitants-de-la-foret.md). Origine : prologue d’Hippolyte et Aricie de Rameau (1733), hommage à Diane. Le responsable confirme la réduction fidèle de cinq à quatre voix ; crédit Adaptation pour quatre voix de fifre validé. Prochaine entrée : Le Tambourin d’Osman (chambre-06). Intégration différée ; aucun changement du site ni de main.
