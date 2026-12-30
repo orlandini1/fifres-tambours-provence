@@ -20,3 +20,21 @@ Arrangement : Jérôme Orlandini.
 - Transmission mélodique : J.-B. Weckerlin, *Nouvelles chansons et rondes enfantines*, 1886, notice du morceau.
 - Réemploi dans *Casse-Noisette* : https://www.pedagogie.ac-nice.fr/dsden06/eac/wp-content/uploads/sites/5/2019/01/Dossier-p%C3%A9da-Casse-Noisette-20-d%C3%A9c.pdf
 - Précisions du responsable, 30 décembre 2026 : mélodie et batterie du premier motif issues de la Bravade de Fréjus ; roulements d'inspiration américaine au second motif ; seconde voix de fifre et tambour basse entièrement créés par Jérôme Orlandini. Détail volontairement non inclus dans la notice publique à sa demande.
+
+## Illustration retenue le 30 décembre 2026
+
+Carte postale ancienne n° 2686, édition E. Lacour, Marseille, montrant le monument-fontaine à Désaugiers dans son emplacement d’origine, avec les passants et le chien au premier plan. Choix explicitement validé par le responsable ; conserver la carte entière. Ne pas substituer une autre carte postale.
+
+Légende publique (formulation à confirmer à la revue de la notice illustrée) :
+
+> Le monument à Désaugiers dans son emplacement d’origine, place du Marché (aujourd’hui place de la Liberté). Le programme des festivités de son inauguration, le 20 juillet 1902, prévoyait notamment un concert des Tambourinaires du Var.
+
+Crédit de l’image : carte postale ancienne, éd. E. Lacour ; collection numérisée Geneanet.
+
+Références hors notice publique :
+
+- Carte exacte : https://www.geneanet.org/cartes-postales/view/7808304
+- Image référencée : https://en.geneanet.org/public/img/gallery/pictures/cartes_postales/9e/7808304/large.jpg
+- Historique du monument (inauguration, emplacement d'origine et actuel) : https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/2122
+- Programme des festivités du 20 juillet 1902 reproduit dans le dossier CPArama : https://www.cparama.com/forum/viewtopic.php?p=126492 ; annonce notamment un concert des Tambourinaires du Var sous la direction de M. Clinchard. La légende s'en tient au programme annoncé.
+- Récupération du fichier image exact et vérification des conditions de réutilisation à effectuer avant intégration publique. Pas d'intégration au site à ce stade.
