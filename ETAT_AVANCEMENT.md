@@ -649,3 +649,10 @@ Complément du responsable : il confirme la très forte similitude mélodique de
 ### Les Drapeaux — texte enrichi et frise validés
 
 Le 30 décembre 2026, le responsable valide définitivement la [notice complète révisée des Drapeaux](textes-valides/repertoire-notice-defile-06-les-drapeaux.md) intégrant le rapprochement avec *El Gegant del Pi* et la formulation prudente de son premier paragraphe. Il valide également le principe et les cinq repères de la frise « Les Drapeaux à travers le temps » : après 1774 (Paris), vers 1784 (Édimbourg), 1798 (Barcelone, naissance présumée de la chanson), 1874 (Catalogne), 1923 (Barcelone). Le récit rapporté de Rochambeau en 1781 reste dans la notice seule. Présenter la frise après le texte, avec une proposition horizontale sur ordinateur et verticale sur smartphone selon l'espace disponible. Le rendu graphique reste à valider sur prévisualisation. Possibilité de frises ponctuelles pour les autres notices pertinentes, sans systématisation. Intégration différée jusqu'à la validation de toutes les notices ; aucune modification du site ni de main. Prochaine entrée : Fanfan la Tulipe.
+
+
+### Notices musicales — répertoire de défilé, 07
+
+Le responsable valide définitivement le 30 décembre 2026 la notice [Fanfan la Tulipe](textes-valides/repertoire-notice-defile-07-fanfan-la-tulipe.md), avec le crédit « Arrangement ». Il retient la présentation traditionnelle de la mélodie comme un air populaire anonyme du XVIIIe siècle pour justifier son maintien dans le répertoire instrumental, les paroles d'Émile Debraux (1819) n'étant pas chantées. Les indications de Weckerlin sur 1813 et 1816 et l'absence de source du XVIIIe siècle établissant formellement l'identité de la mélodie sont consignées hors notice publique. Le texte définitif reste inchangé et la piste historique ouverte.
+
+**Point d'arrêt de la séance du matin :** sept notices de défilé définitivement validées. Reprendre avec Il Court Il Court le Furet (defile-08). Intégration dans les fenêtres de notice différée jusqu'à la validation de toutes les notices ; aucune modification du site ni de main.
