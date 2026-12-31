@@ -1055,3 +1055,7 @@ Jérôme précise le nom **Laurène Sarraco**, ancienne fifre, qui n'est plus me
 ### La formation — validation du portrait de Laurène Sarraco
 
 Jérôme valide explicitement le résultat recadré de **Laurène Sarraco**, ancienne fifre, qui n'est plus membre actuellement. Copie définitive de référence : [Laurene_Sarraco.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-bab7ce91b5588191b966d873b027d393_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
+
+### La formation — quatorzième portrait du trombinoscope, 31 décembre 2026
+
+Jérôme précise le nom **Jérôme Orlandini**, directeur musical, fifre et tambour. Après comparaison des deux recadrages des photos nº 3 et nº 5, il choisit la photo nº 3 : [DSC01674.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-7da5b3edca448191abba6d8823bcba50_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie retenue : [Jerome_Orlandini.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-1bf859b840588191b7ec699f3b01a03b_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 1120 × 1400 px, origine du recadrage (120, 460), tricorne entier, habit complet et baudrier. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Le portrait est retenu par Jérôme ; la formulation complémentaire « Fondateur et directeur musical » et la mention de l'orchestre de chambre ont été proposées pour la légende mais restent à valider. Aucune intégration au site ni publication.
