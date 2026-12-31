@@ -1011,3 +1011,7 @@ Jérôme valide explicitement le résultat recadré de **Quentin Billeton**, tam
 ### La formation — neuvième portrait du trombinoscope, 31 décembre 2026
 
 Jérôme précise le nom **Louis Hénon**, ancien tambour basse, ne faisant plus partie de la formation. Parmi quatre photos, choix validé de la nº 3 : [DSC01082.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-f51dffa5efdc8191ac85995d2db8c2c7_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie : [Louis_Henon.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-a3a3bf34d710819186a76c7f50494271_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 720 × 900 px, origine du recadrage (200, 510), éclaircissement léger (gamma 1,13), WebP sans perte. Tricorne complet, baudrier et tenue visibles. Aucun contenu reconstruit, original intact. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Louis Hénon
+
+Jérôme valide explicitement le résultat recadré et légèrement éclairci de **Louis Hénon**, ancien tambour basse, ne faisant plus partie de la formation. Copie définitive de référence : [Louis_Henon.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-a3a3bf34d710819186a76c7f50494271_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
