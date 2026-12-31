@@ -1073,3 +1073,7 @@ Aucune intégration au site ni publication à ce stade.
 ### La formation — quinzième portrait du trombinoscope, 31 décembre 2026
 
 Jérôme précise le nom **Patrick Roziak**, fifre, et valide le choix de la photo nº 6 : [DSC03089.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-f3503d0aa6a88191ab2f2cae55735c17_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 px. Copie : [Patrick_Roziak.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-18416e0cb01c81919e5cc39544cebd6b_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 1000 × 1250 px, origine du recadrage (510, 75), tricorne entier, visage de trois quarts et haut de l'uniforme. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Patrick Roziak
+
+Jérôme valide explicitement le résultat recadré de **Patrick Roziak**, fifre. Copie définitive de référence : [Patrick_Roziak.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-18416e0cb01c81919e5cc39544cebd6b_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
