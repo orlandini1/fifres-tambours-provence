@@ -1081,3 +1081,7 @@ Jérôme valide explicitement le résultat recadré de **Patrick Roziak**, fifre
 ### La formation — seizième portrait du trombinoscope, 31 décembre 2026
 
 Jérôme précise le nom **Myriam Ceppi**, fifre, et valide le choix de la photo nº 1 : [DSC00321.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-36c19b8f2f84819196c0c426436746b1_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie : [Myriam_Ceppi.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ed783a530860819180cca1ac9fb524af_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 840 × 1050 px, origine du recadrage (0, 535), tricorne, fifre et mains entiers. Léger éclaircissement global des tons moyens et sombres (gamma 1,10), sans modification du visage ou reconstruction ; WebP sans perte après traitement, original intact. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Myriam Ceppi
+
+Jérôme valide explicitement le résultat recadré et légèrement éclairci de **Myriam Ceppi**, fifre. Copie définitive de référence : [Myriam_Ceppi.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ed783a530860819180cca1ac9fb524af_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
