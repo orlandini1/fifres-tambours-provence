@@ -1043,3 +1043,7 @@ Jérôme valide explicitement le résultat recadré de **Nicole Lyan**, préside
 ### La formation — douzième portrait du trombinoscope, 31 décembre 2026
 
 Jérôme précise le nom **Grégory Lerda**, tambour, et valide le choix de la photo nº 6 : [DSC01564.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-cd73b1b873908191a0a894ba1ebb1722_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie : [Gregory_Lerda.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ffed44684c6081919e36b729bce7131e_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 720 × 900 px, origine du recadrage (230, 600), tricorne entier, habit gris et baudrier, décor historique. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Grégory Lerda
+
+Jérôme valide explicitement le résultat recadré de **Grégory Lerda**, tambour. Copie définitive de référence : [Gregory_Lerda.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ffed44684c6081919e36b729bce7131e_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
