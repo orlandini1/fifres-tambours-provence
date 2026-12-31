@@ -1051,3 +1051,7 @@ Jérôme valide explicitement le résultat recadré de **Grégory Lerda**, tambo
 ### La formation — treizième portrait du trombinoscope, 31 décembre 2026
 
 Jérôme précise le nom **Laurène Sarraco**, ancienne fifre, qui n'est plus membre actuellement, et accepte la proposition de recadrage de sa seule photographie disponible : [355102059_678257594345703_2812473655438537287_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-27d8637f58f88191880b2fef3682be3f_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 px. Copie : [Laurene_Sarraco.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-bab7ce91b5588191b966d873b027d393_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 960 × 1200 px, origine du recadrage (210, 65), tricorne, fifre et mains visibles en entier, visage légèrement décentré, autre musicienne exclue pour l'essentiel. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Photographie signée Dream'Shoot by Mickaël V. sur l'original. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Laurène Sarraco
+
+Jérôme valide explicitement le résultat recadré de **Laurène Sarraco**, ancienne fifre, qui n'est plus membre actuellement. Copie définitive de référence : [Laurene_Sarraco.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-bab7ce91b5588191b966d873b027d393_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
