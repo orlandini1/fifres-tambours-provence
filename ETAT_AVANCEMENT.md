@@ -1109,3 +1109,7 @@ Jérôme valide explicitement le portrait [Robert_Brosolo.webp](https://chatgpt.
 ### La formation — Stéphanie Tallent, 31 décembre 2026
 
 Jérôme précise que **Stéphanie Tallent**, fifre, dirige la formation lors des prestations en tant que premier fifre, car le directeur musical n'est pas placé à l'avant. Proposition de légende : « 1er fifre — Direction de la formation lors des prestations ». L'intitulé précis et le choix de la photographie restent à valider. Aucune intégration au site ni publication à ce stade.
+
+### La formation — dix-neuvième portrait du trombinoscope, 31 décembre 2026
+
+**Stéphanie Tallent**, premier fifre et direction de la formation lors des prestations. Proposition à partir de la photo nº 3 : [DSC01603.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-224eae62ba98819180de9299dfa8c55c_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Portrait recadré : [Stephanie_Tallent.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-7dc1731d502c8191a9d39c70c777b71d_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 1000 × 1250 px, origine (290, 575). Tricorne entier, sourire, drapeau et membres de la formation en arrière-plan. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Le résultat et la formulation de la légende (« 1er fifre — Direction de la formation lors des prestations ») sont soumis à approbation définitive ; aucune intégration au site ni publication.
