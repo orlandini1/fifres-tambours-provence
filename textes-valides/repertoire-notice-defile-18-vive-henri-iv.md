@@ -9,7 +9,7 @@ Le premier couplet de cette chanson, d'auteur anonyme, aurait été composé ver
 
 Devenue l'un des chants emblématiques de la monarchie française sous la Restauration, cette mélodie inspire également de grands compositeurs : Grétry dans *Le Magnifique* (1773), Rossini dans *Le Voyage à Reims* (1825) et Tchaïkovski dans l'apothéose de son ballet *La Belle au bois dormant* (1890).
 
-*Arrangement pour deux parties de fifre, tambour et tambour basse : Jérôme Orlandini.*
+*Arrangement pour trois parties de fifre, tambour et tambour basse : Jérôme Orlandini.*
 
 ## Références de travail (hors notice publique)
 
