@@ -1023,3 +1023,7 @@ Jérôme revient sur sa validation : la photographie paraît trop pâle et manqu
 ### La formation — validation définitive du portrait corrigé de Louis Hénon
 
 Jérôme valide explicitement le portrait après correction du contraste. La version 1 de [Louis_Henon.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-a3a3bf34d710819186a76c7f50494271_e1e7686d8cd081918ba8405517346178&account_id=personal) est la référence définitive pour **Louis Hénon**, ancien tambour basse ; elle remplace la version 0 précédemment approuvée. Aucune intégration au site ni publication à ce stade.
+
+### La formation — dixième portrait du trombinoscope, 31 décembre 2026
+
+Jérôme précise le nom **Gérard Ceppi**, fifre et vice-président de la Miougrano, et valide le choix de la première photographie : [355135671_678257651012364_3802787697430882993_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-855cd0f28e9c8191a6cd7c18a748e4bf_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 px. Copie : [Gerard_Ceppi.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-d152f6079a308191b3ae681ad6c4081f_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 840 × 1050 px, origine du recadrage (445, 30), tricorne et fifre entiers ; marge supérieure réduite par le cadrage d'origine. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
