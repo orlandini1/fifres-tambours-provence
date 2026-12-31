@@ -49,3 +49,11 @@ Chromium 156 sous Linux avec Playwright, sur serveur local. La navigation tactil
 ## Réserves
 
 Le portrait correspond à la copie PNG remise, de faible définition. [Éditions Soldano](https://les-editions-soldano.fr/mouret-jean-joseph-2) · [JPEG référencé](https://les-editions-soldano.fr/wp-content/uploads/2018/09/Mouret-sur-site-1.jpg) · [Reprise par le CEDPI](https://centrepatrimoineimmateriel.fr/jean-joseph-mouret-compositeur/). L’auteur, la date, l’identité du modèle et les droits de diffusion restent à établir. Le choix du responsable ne vaut pas autorisation des titulaires des droits. Les [réserves précédentes](COMPTE_RENDU_INTEGRATION_NOTICES_REPERTOIRE.md) demeurent applicables, notamment aux reproductions du Louvre et de Poster Museum.
+
+## Livraison sur la branche de revue
+
+Le [commit des sept corrections `b68eee96c54a8fdb19d5a187471a0c9ce66f28fb`](https://github.com/orlandini1/fifres-tambours-provence/commit/b68eee96c54a8fdb19d5a187471a0c9ce66f28fb) succède à `3ac5a0268ccf197766e939e743770f16fbee602f`. Après l’envoi, les neuf fichiers de la livraison et les 34 MP3 ont été comparés aux objets Git de la branche distante. Ils correspondent aux fichiers locaux.
+
+Le [contrôle Cloudflare Pages dans GitHub](https://github.com/orlandini1/fifres-tambours-provence/runs/163881641792) a renvoyé `completed / success` pour ce SHA. [Prévisualisation précise des corrections](https://b5bcec92.fifres-tambours-provence-review.pages.dev/repertoire.html) · [Adresse habituelle de revue](https://fifres-tambours-provence-review.pages.dev/repertoire.html).
+
+Le proxy a refusé la connexion directe au domaine de prévisualisation (HTTP 403). La consultation web externe n’a pas abouti non plus. Le déploiement est confirmé par le statut de Cloudflare dans GitHub. Les essais visuels et interactifs ont porté sur la copie locale. Cette mise à jour du rapport ne modifie aucun fichier du site. Aucune fusion ni publication de production.
