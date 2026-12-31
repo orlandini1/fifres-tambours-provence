@@ -991,3 +991,7 @@ Jérôme précise le nom **Elfie Orlandini**, fifre et membre de l'orchestre de 
 ### La formation — validation du portrait d'Elfie Orlandini
 
 Jérôme valide explicitement le portrait nº 12 recadré et légèrement éclairci d'**Elfie Orlandini**, fifre et membre de l'orchestre de chambre. Copie définitive de référence : [Elfie_Orlandini.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-41f54fd16b1081919b88b8cd9b9226cf_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
+
+### La formation — septième portrait du trombinoscope, 31 décembre 2026
+
+Jérôme précise le parcours de **David Tallent**, musicien professionnel, ancien tambour basse de la formation, aujourd'hui fifre et membre de l'orchestre de chambre. Parmi les trois photographies fournies, choix validé de la nº 2, en interprétation au fifre : [11_image.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-609b50089cf881918e5e4ba38f512664_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 px. Copie : [David_Tallent.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-cf1401aa56c481919e2d5e841934ce9b_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 720 × 900 px, origine du recadrage (535, 160), légère réduction de la dominante bleue de scène (gamma B 0,90, G 1,02), WebP sans perte. Tricorne et fifre entiers ; partie du pupitre conservée, aucun contenu reconstruit, original intact. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
