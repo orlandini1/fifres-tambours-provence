@@ -76,6 +76,7 @@
             event.preventDefault();
             illustration = link;
             const image = link.querySelector('img').cloneNode();
+            zoom.hidden = image.classList.contains('taille-originale');
             image.loading = 'eager';
             image.id = 'document-agrandi';
             paper.replaceChildren(image);
@@ -85,6 +86,7 @@
             back.focus({ preventScroll: true });
         });
         function toggleZoom() {
+            if (zoom.hidden) return;
             const active = zoom.getAttribute('aria-pressed') === 'true';
             zoom.setAttribute('aria-pressed', String(!active));
             paper.scrollTo(0, 0);

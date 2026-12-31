@@ -204,14 +204,25 @@ html:has(.portrait-viewer[open]) { overflow: hidden; }
     letter-spacing: .17em;
     margin-bottom: 18px;
 }
-.programme > ol { counter-reset: morceau; padding: 0; list-style: none; border-top: 1px solid var(--filet); }
+.programme > ol {
+    --colonnes: 2.4em minmax(0, 1fr) auto auto;
+    counter-reset: morceau;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--filet);
+}
 .programme > ol > li {
     counter-increment: morceau;
     display: grid;
-    grid-template-columns: 2.4em minmax(0, 1fr) auto auto;
+    grid-template-columns: var(--colonnes);
     border-bottom: 1px solid var(--filet);
     align-items: start;
     padding-block: 9px;
+}
+/* Les lignes sans MP3 partagent les colonnes de durée et de lecture des autres lignes. */
+@supports (grid-template-columns: subgrid) {
+    .programme > ol { display: grid; grid-template-columns: var(--colonnes); }
+    .programme > ol > li { grid-column: 1 / -1; grid-template-columns: subgrid; }
 }
 .programme > ol > li::before { content: counter(morceau, decimal-leading-zero); line-height: 44px; }
 .programme .titre-air {
@@ -311,7 +322,7 @@ body:has(.repertoire) { padding-bottom: var(--lecteur, 0px); }
     .sommaire a { font-size: 16px; }
     .filtre { gap: 12px; }
     .repertoire section .mesure { gap: 5%; }
-    .programme > ol > li { grid-template-columns: 1.7em minmax(0, 1fr) auto auto; }
+    .programme > ol { --colonnes: 1.7em minmax(0, 1fr) auto auto; }
     .programme .titre-air { font-size: 18px; }
     .programme .duree { margin-inline: 9px; }
 }
@@ -356,7 +367,7 @@ body:has(.repertoire) { padding-bottom: var(--lecteur, 0px); }
 @media (max-width: 370px) {
     .sommaire a { font-size: 15px; }
     .programme .titre-air { font-size: 17px; }
-    .programme > ol > li { grid-template-columns: 1.45em minmax(0, 1fr) auto auto; }
+    .programme > ol { --colonnes: 1.45em minmax(0, 1fr) auto auto; }
     .programme .duree { margin-inline: 6px; font-size: 12px; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -506,6 +517,9 @@ html:has(.livret[open]) { overflow: hidden; }
     .illustree img { max-height: 56vh; }
     .illustree .planche { box-shadow: none; }
 }
+.notice-air .portrait-mouret { max-width: 260px; margin-inline: auto; text-align: center; }
+.portrait-mouret .planche { max-width: 156px; }
+.portrait-mouret .planche::after { right: -40px; bottom: 0; }
 .conducteur { display: grid; gap: 16px; }
 .conducteur figcaption { grid-column: 1 / -1; margin: 0; }
 @media (min-width: 740px) {
@@ -570,6 +584,7 @@ html:has(.livret[open]) { overflow: hidden; }
 .agrandissement button:focus-visible { outline-color: white; }
 .document { overflow: auto; overscroll-behavior: contain; }
 .document img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; cursor: zoom-in; }
+.document img.taille-originale { object-fit: scale-down; cursor: default; }
 .agrandissement:has([aria-pressed=true]) img { width: auto; min-width: 150%; height: auto; cursor: zoom-out; }
 @media (max-width: 650px) {
     .entete-notice { padding: 3px 6px 0 var(--marge); }
