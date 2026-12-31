@@ -971,3 +971,7 @@ Jérôme précise le nom **Fabrice Sarraco**, ancien fifre ne faisant plus parti
 ### La formation — validation du portrait de Fabrice Sarraco
 
 Jérôme valide explicitement le résultat recadré de Fabrice Sarraco, ancien fifre. Copie définitive de référence : [Fabrice_Sarraco.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-f1ee315c86b481918b1d608cba1068f5_e1e7686d8cd081918ba8405517346178&account_id=personal). Ce portrait sera présenté dans la rubrique des anciens membres de la formation. Aucune intégration au site ni publication à ce stade.
+
+### La formation — quatrième portrait du trombinoscope, 31 décembre 2026
+
+Jérôme précise le nom **Florian Romero**, tambour, et valide le choix de la sixième photographie de sa série, avec recadrage en buste. Source : [DSC01886.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-e0bee780bf008191a5b95dcb7389e4cc_e1e7686d8cd081918ba8405517346178&account_id=personal). Copie recadrée présentée pour validation visuelle : [Florian_Romero.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-9dd2e647058881918d5d54186969991c_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 1120 × 1400 px, fenêtre de recadrage 1120 × 1400 à l'origine (110, 365) sur l'original de 1365 × 2048 px. Tricorne complet, baudrier et porte-baguettes bien visibles, couleurs naturelles ; WebP sans perte (0 pixel différent après comparaison avec le recadrage source). Original intact. Cadrage précis soumis à validation par Jérôme ; aucune intégration au site ni publication.
