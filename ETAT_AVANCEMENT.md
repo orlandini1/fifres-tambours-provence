@@ -1085,3 +1085,7 @@ Jérôme précise le nom **Myriam Ceppi**, fifre, et valide le choix de la photo
 ### La formation — validation du portrait de Myriam Ceppi
 
 Jérôme valide explicitement le résultat recadré et légèrement éclairci de **Myriam Ceppi**, fifre. Copie définitive de référence : [Myriam_Ceppi.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ed783a530860819180cca1ac9fb524af_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
+
+### La formation — portrait d'Olivier Lyan à reprendre, 31 décembre 2026
+
+**Olivier Lyan**, fifre et membre de l'orchestre de chambre : trois photographies examinées ([DSC00362.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c348c57b1f008191994c3405011033ee_e1e7686d8cd081918ba8405517346178&account_id=personal), [DSC01325.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ee6928c93f94819186166b8717235c15_e1e7686d8cd081918ba8405517346178&account_id=personal), [DSC02119.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-0883728b17648191b2e4e263053090d8_e1e7686d8cd081918ba8405517346178&account_id=personal)). La photo nº 1 est une solution provisoire possible, mais Jérôme décide de différer la sélection afin de rechercher d'autres clichés. Aucun portrait ni recadrage validé.
