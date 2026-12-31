@@ -1139,3 +1139,7 @@ Jérôme confirme l'orthographe définitive **Hédi Boulahrouf** (et non Bouhahr
 ### La formation — validation du nouveau portrait de Hédi Boulahrouf, 1er janvier 2027
 
 Jérôme choisit explicitement le portrait B, nouvelle photo nº 2, en remplacement du portrait A. La version 1 de [Hedi_Boulahrouf.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-3c4914a2450c8191b7c36c7d9a8f89b9_e1e7686d8cd081918ba8405517346178&account_id=personal) est la référence définitive : 600 × 750 px, recadrage 4:5 sans retouche. La version 0 demeure conservée dans l'historique de la Bibliothèque ; légende **Hédi Boulahrouf — Tambour**. Aucune intégration au site ni publication.
+
+### La formation — portrait de Sandy Busnel, 1er janvier 2027
+
+Intitulé explicitement validé par Jérôme : **Sandy Busnel — Fifre**. Deux photos fournies ; proposition de retenir la photo nº 2, en situation de jeu ([DSC00703.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-aa5c27ee7298819199c3346c72698e43_e1e7686d8cd081918ba8405517346178&account_id=personal)). [Portrait recadré](https://chatgpt.com/library?file_id=libfile_fde3_f-e0b3d484afe48191ba84cd4d1008aaf8_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, au format 4:5, recadrage 640 × 800 px à l'origine (280, 720) sur le fichier 1365 × 2048 px, légère correction globale de luminosité (gamma 1,10), sans modification du visage. Portrait présenté pour validation visuelle ; pas encore validé définitivement. Aucune intégration au site ni publication.
