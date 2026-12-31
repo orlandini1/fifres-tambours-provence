@@ -1147,3 +1147,7 @@ Intitulé explicitement validé par Jérôme : **Sandy Busnel — Fifre**. Deux 
 ### La formation — correction des couleurs du portrait de Sandy Busnel, 1er janvier 2027
 
 Jérôme valide explicitement le recadrage 4:5 mais demande de corriger les couleurs, jugées blanchies. [Sandy_Busnel.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-e0b3d484afe48191ba84cd4d1008aaf8_e1e7686d8cd081918ba8405517346178&account_id=personal), version 1 : même recadrage depuis l'original, 640 × 800 px à l'origine (280, 720), suppression de l'éclaircissement gamma 1,10, contraste sigmoïdal 3 × 50 %, saturation +8 %, sans modification du visage. La version 0 demeure dans l'historique de la Bibliothèque. Intitulé et cadrage validés ; rendu colorimétrique de la version 1 soumis à validation. Aucune intégration ni publication.
+
+### La formation — validation définitive du portrait de Sandy Busnel, 1er janvier 2027
+
+Jérôme valide explicitement le rendu corrigé de la version 1 de [Sandy_Busnel.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-e0b3d484afe48191ba84cd4d1008aaf8_e1e7686d8cd081918ba8405517346178&account_id=personal). Portrait, recadrage 4:5, couleurs et intitulé **Sandy Busnel — Fifre** définitivement validés. La version 1 constitue la référence pour le trombinoscope. Aucune intégration au site ni publication à ce stade.
