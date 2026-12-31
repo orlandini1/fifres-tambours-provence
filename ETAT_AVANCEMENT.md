@@ -1167,3 +1167,7 @@ Virginie Bodeau — Fifre. Jérôme demande la comparaison des photos nº 3 et n
 ### La formation — choix du portrait de Virginie Bodeau, 1er janvier 2027
 
 Jérôme choisit explicitement la photo nº 5 (B du comparatif) et demande de ne pas mentionner le photographe dans la légende publique. [Virginie_Bodeau.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-04b6d3d719708191b202c567119ef35c_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, est le portrait retenu, identique au recadrage 1200 × 1500 px présenté en B, sans correction colorimétrique. Légende **Virginie Bodeau — Fifre**. Provenance conservée dans le journal ; autorisation de diffusion sans crédit apparent à confirmer avant publication. Aucune intégration ni publication à ce stade.
+
+### La formation — autorisation de diffusion du portrait de Virginie Bodeau, 1er janvier 2027
+
+Jérôme confirme avoir contacté Philippe Meurisse et obtenu son autorisation de diffusion de la photographie nº 5. Conformément au choix éditorial de Jérôme, la légende publique demeure **Virginie Bodeau — Fifre**, sans mention du photographe. Provenance documentée dans le journal. Portrait retenu : [Virginie_Bodeau.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-04b6d3d719708191b202c567119ef35c_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0. Aucune intégration ni publication à ce stade.
