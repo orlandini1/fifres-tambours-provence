@@ -1003,3 +1003,7 @@ Jérôme valide explicitement le résultat recadré et corrigé de **David Talle
 ### La formation — huitième portrait du trombinoscope, 31 décembre 2026
 
 Jérôme précise le nom **Quentin Billeton**, tambour basse, et valide le choix de la deuxième photographie de la série. Source : [DSC03088.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c749c7e45bf88191af92c325b90e546a_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie : [Quentin_Billeton.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-15beedb74f088191aabfbeedb143a927_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 680 × 850 px, origine du recadrage (245, 630), tricorne complet et baudrier visible, verre hors cadre. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Quentin Billeton
+
+Jérôme valide explicitement le résultat recadré de **Quentin Billeton**, tambour basse. Copie définitive de référence : [Quentin_Billeton.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-15beedb74f088191aabfbeedb143a927_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune intégration au site ni publication à ce stade.
