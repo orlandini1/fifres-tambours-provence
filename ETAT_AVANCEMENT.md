@@ -1039,3 +1039,7 @@ Jérôme précise le nom **Nicole Lyan**, présidente de la Miougrano et « Drô
 ### La formation — validation du portrait de Nicole Lyan
 
 Jérôme valide explicitement le résultat recadré de **Nicole Lyan**, présidente de la Miougrano et « Drôle de dame ». Copie définitive de référence : [Nicole_Lyan.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-19074ff54f5881918997e33452dbbef6_e1e7686d8cd081918ba8405517346178&account_id=personal). Aucune validation de la photographie collective proposée ni intégration au site ni publication à ce stade.
+
+### La formation — douzième portrait du trombinoscope, 31 décembre 2026
+
+Jérôme précise le nom **Grégory Lerda**, tambour, et valide le choix de la photo nº 6 : [DSC01564.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-cd73b1b873908191a0a894ba1ebb1722_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie : [Gregory_Lerda.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ffed44684c6081919e36b729bce7131e_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 720 × 900 px, origine du recadrage (230, 600), tricorne entier, habit gris et baudrier, décor historique. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
