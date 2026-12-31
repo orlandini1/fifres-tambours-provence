@@ -1127,3 +1127,7 @@ Fin de la séance. Olivier Lyan reste en attente de nouvelles photographies. Les
 ### La formation — nouvelle comparaison du portrait de Louis Hénon, 1er janvier 2027
 
 Jérôme a retrouvé trois photographies de Louis Hénon. Sur demande, comparaison du portrait déjà validé (version 1) avec la nouvelle photo nº 3 [475845254_922652463190187_169688865123032599_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-7760ccca48948191a55ce3dfd6a296ab_e1e7686d8cd081918ba8405517346178&account_id=personal), recadrée en 4:5, 1040 × 1300 px, origine (0, 20) dans l'original 2048 × 1441 px, sans retouche. [Comparatif A/B](https://chatgpt.com/library?file_id=libfile_fde3_f-2caa85ad419c81918d3abbe935ec32ff_e1e7686d8cd081918ba8405517346178&account_id=personal). A : portrait validé, B : nouveau cliché avec instrument. Préférence à confirmer par Jérôme ; la version 1 validée demeure la référence tant qu'aucun remplacement n'est autorisé.
+
+### La formation — confirmation du portrait de Louis Hénon, 1er janvier 2027
+
+Après comparaison A/B, Jérôme confirme le choix A : [Louis_Henon.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-a3a3bf34d710819186a76c7f50494271_e1e7686d8cd081918ba8405517346178&account_id=personal), version 1 déjà validée. La nouvelle photographie nº 3 n'est pas retenue pour le trombinoscope. Portrait et légende inchangés ; aucune intégration au site ni publication.
