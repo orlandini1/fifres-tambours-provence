@@ -7,6 +7,8 @@ Cette danse de la Renaissance, attribuée à Pierre-Francisque Caroubel, figure 
 
 Elle a été popularisée dans le monde des fifres et tambours sous le titre de *Village Dance*, notamment grâce à l’interprétation des Middlesex County Volunteers Fifes & Drums.
 
+Notre version se veut la plus fidèle possible à l’écriture originale de Caroubel.
+
 *Adaptation pour quatre voix de fifre : Jérôme Orlandini.*
 
 ## Références de travail (hors notice publique)
