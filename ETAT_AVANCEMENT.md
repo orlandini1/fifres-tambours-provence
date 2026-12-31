@@ -1019,3 +1019,7 @@ Jérôme valide explicitement le résultat recadré et légèrement éclairci de
 ### La formation — réouverture de la validation du portrait de Louis Hénon
 
 Jérôme revient sur sa validation : la photographie paraît trop pâle et manque de contraste. Le recadrage 4:5 reste inchangé. Nouvelle correction à partir du recadrage original (gamma 1,08, contraste sigmoïdal 3 × 50 %), sans retouche des traits. [Louis_Henon.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-a3a3bf34d710819186a76c7f50494271_e1e7686d8cd081918ba8405517346178&account_id=personal) : version 1, version 0 conservée dans l'historique de la Bibliothèque. Nouvelle version soumise à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation définitive du portrait corrigé de Louis Hénon
+
+Jérôme valide explicitement le portrait après correction du contraste. La version 1 de [Louis_Henon.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-a3a3bf34d710819186a76c7f50494271_e1e7686d8cd081918ba8405517346178&account_id=personal) est la référence définitive pour **Louis Hénon**, ancien tambour basse ; elle remplace la version 0 précédemment approuvée. Aucune intégration au site ni publication à ce stade.
