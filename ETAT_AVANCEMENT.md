@@ -891,3 +891,27 @@ Jérôme a vérifié la prévisualisation corrigée et valide les six premières
 ### Point de reprise — La formation, 31 décembre 2026
 
 Le Répertoire est achevé à ce stade. Prochaine page envisagée : La formation (actuellement une page provisoire). Le responsable accepte de reprendre sur la base de trois chapitres proposés : 01 — La naissance d'une formation (genèse, liens avec la Bravade de Fréjus, choix du XVIIIe siècle et évolution) ; 02 — La formation aujourd'hui (rattachement à La Miougrano, direction musicale, pupitres, défilé et orchestre de chambre) ; 03 — Les musiciens (trombinoscope organisé par pupitre, photos et noms/fonctions à valider). Ouverture photographique proposée avec une photo d'ensemble en tenue complète, issue des archives. Éviter les répétitions de Patrimoine, Instruments et Répertoire. Aucune rédaction ni illustration de cette page n'est encore validée individuellement. À la prochaine séance, commencer par le premier chapitre. Aucun changement de code, main ni publication.
+
+
+### La formation — choix éditoriaux et photographiques validés, 31 décembre 2026
+
+Jérôme valide les orientations des trois chapitres : 01 — La naissance d'une formation, récit chronologique et humain illustré comme un reportage photographique, sans multiplication de vignettes dépliables ; 02 — La formation aujourd'hui, présentation visuelle des deux configurations musicales avec textes courts sans redondance ; 03 — Les musiciens, trombinoscope par pupitre, portraits en tenue complète et présentation homogène à organiser. La mise en page précise reste à concrétiser et à valider sur la prévisualisation.
+
+Pour le chapitre 01, Jérôme a transmis 28 photographies de la première manifestation à Fréjus et valide les huit retenues ci-dessous. Numéros = ordre d'envoi dans les deux messages, et non noms de fichiers. Les photographies doivent rester dans leur rendu couleur d'origine, sans effet de vieillissement artificiel. L'ouverture devant la cathédrale, la cérémonie, le défilé, la dimension humaine et l'image nocturne en pleine largeur structurent le reportage. L'accent est mis sur les n°24, 16 et 5.
+
+| N° | Fichier original (Bibliothèque) | Sujet / usage proposé |
+| --- | --- | --- |
+| 7 | [117291927_290513335508535_1768651349729028625_n - Copie.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-77ce980790a481918a45569afdf428a3_e1e7686d8cd081918ba8405517346178&account_id=personal) | Vue d'ensemble devant la cathédrale — ouverture proposée |
+| 24 | [P1080054.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ef7efdcd67b08191b1c09883a381e993_e1e7686d8cd081918ba8405517346178&account_id=personal) | Remise du drapeau par Nicole Lyan |
+| 6 | [117236310_671470580381255_1842624257498110814_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-35f18b9489508191a3815c1912d52151_e1e7686d8cd081918ba8405517346178&account_id=personal) | Bénédiction du drapeau dans la cathédrale |
+| 15 | [essai_2.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-56df693319bc81919945d00f3e9f624b_e1e7686d8cd081918ba8405517346178&account_id=personal) | Défilé devant le mur de pierre |
+| 21 | [P1080026.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-2326a67b853c8191bc0793e93f3eb0d9_e1e7686d8cd081918ba8405517346178&account_id=personal) | Tambours en défilé devant la façade provençale |
+| 14 | [dav et greg 2.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-5dc4ea14d1b8819186ae99361fcd6fa0_e1e7686d8cd081918ba8405517346178&account_id=personal) | Deux musiciens souriants au tambour basse |
+| 16 | [P1070988.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-3ef5f2ef4a9c81919a469fd9ea8026b3_e1e7686d8cd081918ba8405517346178&account_id=personal) | Jérôme Orlandini et Rolland Peyré, encadré spécifique |
+| 5 | [117235835_297102208294450_5049691993313764083_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-db335def68e48191a4cfb5a58510802f_e1e7686d8cd081918ba8405517346178&account_id=personal) | Ensemble devant la cathédrale à la nuit tombée — conclusion proposée |
+
+La rubrique particulière consacrée à Rolland Peyré est validée dans son principe, avec la photo n°16. Témoignage de Jérôme : maître tambour, il a beaucoup œuvré dans le Var pour l'instruction du tambour ; fondateur des Tambours de l'Odyssée et de l'Académie française du tambour d'ordonnance (AFTO), aujourd'hui décédé ; professeur de Jérôme durant **cinq ans** (correction explicite, et non trois). Invité à la première manifestation, il lui a donné sa bénédiction. Orthographe initialement écrite par Jérôme : « Rolland Peyré » ; confirmer l'orthographe si nécessaire avant publication.
+
+Compléments confirmés au récit de création : le musicien ayant fabriqué les nouveaux tambours et tambours basses est Grégory Lerda. Les anciens membres ayant facilité l'achat des uniformes grâce à leurs contacts sont **Fabrice et Laurène Sarraco** (orthographe rectifiée explicitement). Le projet date de 2018, la création de 2019. Date exacte de la première manifestation encore à préciser.
+
+**À faire :** finaliser et soumettre le texte du chapitre 01 et le texte de l'hommage à validation explicite de Jérôme ; les enregistrer dans `textes-valides/` après accord. Puis poursuivre les chapitres 02 et 03 et préparer les consignes et médias pour Codex. Aucun texte définitif enregistré, aucun code modifié, aucune mission technique ni publication. Les huit choix iconographiques et le principe de l'hommage sont validés.
