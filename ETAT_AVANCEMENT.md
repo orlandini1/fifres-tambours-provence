@@ -848,3 +848,13 @@ Archive privée préparée, vérifiée et conservée en Bibliothèque dans Copie
 
 [Mission technique pour Codex](MISSION_CODEX_NOTICES_REPERTOIRE.md) enregistrée sur la branche de prévisualisation. Elle spécifie la modale pour chaque notice, les associations par identifiant, les crédits, la frise des Drapeaux, le conducteur et les tests. Les dernières propositions (mention multipiste, modal avec conducteur sans bouton de téléchargement, absence d'images supplémentaires pour les notices non tranchées) sont incluses pour revue par Jérôme ; sa transmission du prompt à Codex autorisera leur essai en prévisualisation. Aucun changement de code ni de main, aucune publication de production, aucun test de rendu ou déploiement constaté à ce stade. Attendre l'intervention de Codex et son rapport puis faire valider le résultat sur ordinateur et smartphone.
 
+
+## Répertoire — intégration des 43 notices pour revue, 31 décembre 2026
+
+Les 43 notices approuvées sont intégrées par identifiant sur `patrimoine-design-v2`. La liste conserve les quatre rubriques dans leur ordre initial, 34 enregistrements inchangés et neuf titres consultables sans MP3. Les boutons « + » ouvrent un livret avec défilement indépendant et accès au lecteur. Le filtre reste désactivé par défaut. Sans JavaScript, les notices et les pistes restent accessibles par les commandes du navigateur.
+
+Les 13 illustrations du manifeste sont reprises entières avec leurs légendes et crédits. La frise des Drapeaux comporte les cinq repères validés. L’autorisation du 31 décembre porte uniquement sur la présentation des deux pages du conducteur corrigé des Mousquetaires Noirs, sous forme de rendus agrandissables. La mention multipiste est proposée à proximité du filtre. Les textes sources et les autres pages restent inchangés.
+
+**Contrôles locaux réussis** sous Chromium aux quatre résolutions habituelles et en paysage à 844 × 390 et 568 × 320, avec et sans script. Vérification des correspondances éditoriales et des médias, du filtre, de la continuité d’écoute, du clavier, du tactile émulé et des agrandissements. [Compte rendu, inventaire et réserves](COMPTE_RENDU_INTEGRATION_NOTICES_REPERTOIRE.md).
+
+**À valider par Jérôme** sur [Cloudflare Pages](https://fifres-tambours-provence-review.pages.dev/repertoire.html) sur ordinateur et smartphone réel, notamment la lisibilité, les légendes, le conducteur et la mention multipiste. Les droits de plusieurs reproductions restent à confirmer. Cette prévisualisation ne vaut pas accord pour une diffusion définitive.

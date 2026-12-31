@@ -4,7 +4,7 @@
     const links = [...bar.querySelectorAll('a')];
     const sections = links.map(link => document.querySelector(link.hash));
     const filter = bar.querySelector('input');
-    const rows = [...page.querySelectorAll('.programme li')];
+    const rows = [...page.querySelectorAll('.programme > ol > li')];
 
     // Garder le lien direct si les dialogues natifs ne sont pas disponibles.
     const portrait = page.querySelector('.portrait > a');
@@ -21,6 +21,95 @@
             if (event.target === viewer) viewer.close();
         });
         viewer.addEventListener('close', () => portrait.focus({ preventScroll: true }));
+    }
+
+    // Le contenu reste lisible dans chaque <details> sans script ni dialogue natif.
+    const book = page.querySelector('.livret');
+    if (typeof book.showModal === 'function') {
+        const sheet = book.querySelector('.feuillet');
+        const reading = sheet.querySelector('.lecture');
+        const heading = sheet.querySelector('h2');
+        const close = sheet.querySelector('.fermer');
+        const enlargement = book.querySelector('.agrandissement');
+        const paper = enlargement.querySelector('.document');
+        const zoom = enlargement.querySelector('.zoom');
+        const back = enlargement.querySelector('.fermer');
+        let opener;
+        let illustration;
+
+        for (const row of rows) {
+            const details = row.querySelector('details');
+            const notice = details.querySelector('.notice-air');
+            const title = details.querySelector('.titre-air');
+            const category = row.closest('section').querySelector('h2').lastChild.textContent;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'ouvrir-notice';
+            button.append(title);
+            button.setAttribute('aria-haspopup', 'dialog');
+            button.setAttribute('aria-label', 'Ouvrir la notice — ' + title.textContent + ' · ' + category);
+            details.replaceWith(button);
+            button.addEventListener('click', () => {
+                opener = button;
+                sheet.querySelector('.entete-notice span').textContent = category + ' · ' + row.id.split('-')[1];
+                heading.textContent = title.textContent;
+                reading.querySelector('.contenu-notice').replaceChildren(notice);
+                // Garder les mêmes commandes fixes dans la zone interactive de la modale.
+                // L’objet Audio reste indépendant du DOM.
+                book.append(player);
+                book.showModal();
+                reading.scrollTop = 0;
+            });
+        }
+
+        function showText() {
+            enlargement.hidden = true;
+            sheet.inert = false;
+            book.setAttribute('aria-labelledby', heading.id);
+            zoom.setAttribute('aria-pressed', 'false');
+            paper.replaceChildren();
+            illustration.focus({ preventScroll: true });
+        }
+        reading.addEventListener('click', event => {
+            const link = event.target.closest('.planche');
+            if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            illustration = link;
+            const image = link.querySelector('img').cloneNode();
+            image.loading = 'eager';
+            image.id = 'document-agrandi';
+            paper.replaceChildren(image);
+            book.setAttribute('aria-labelledby', image.id);
+            sheet.inert = true;
+            enlargement.hidden = false;
+            back.focus({ preventScroll: true });
+        });
+        function toggleZoom() {
+            const active = zoom.getAttribute('aria-pressed') === 'true';
+            zoom.setAttribute('aria-pressed', String(!active));
+            paper.scrollTo(0, 0);
+        }
+        zoom.addEventListener('click', toggleZoom);
+        paper.addEventListener('click', event => {
+            if (event.target === paper) showText();
+            else toggleZoom();
+        });
+        back.addEventListener('click', showText);
+        close.addEventListener('click', () => book.close());
+        book.addEventListener('click', event => {
+            if (event.target === book) book.close();
+        });
+        book.addEventListener('cancel', event => {
+            if (!enlargement.hidden) {
+                event.preventDefault();
+                showText();
+            }
+        });
+        book.addEventListener('close', () => {
+            if (book.open) return;
+            page.append(player);
+            opener.focus({ preventScroll: true });
+        });
     }
 
     function markSection() {
@@ -71,7 +160,7 @@
         const onlyAudio = filter.checked;
         for (const row of rows) row.hidden = onlyAudio && !row.classList.contains('enregistre');
         for (const section of sections) {
-            const count = section.querySelectorAll('li:not([hidden])').length;
+            const count = section.querySelectorAll('.programme > ol > li:not([hidden])').length;
             section.querySelector('.quantite').textContent = count
                 ? count + (count === 1 ? ' morceau' : ' morceaux')
                 : 'Aucun enregistrement disponible';
@@ -189,6 +278,10 @@
         player.hidden = true;
         reserveSpace();
         syncButtons();
+        if (book.open) {
+            book.querySelector('.fermer:not([inert] *, [hidden] *)').focus({ preventScroll: true });
+            return;
+        }
         origin.focus({ preventScroll: true });
         origin.scrollIntoView({ block: 'nearest', behavior: 'instant' });
     });
