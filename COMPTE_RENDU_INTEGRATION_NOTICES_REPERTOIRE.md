@@ -6,7 +6,11 @@
 
 La prévisualisation est destinée à la revue de Jérôme sur ordinateur et smartphone. La validation visuelle, les légendes proposées et la vérification des droits restent ouvertes. Aucune fusion ni publication définitive.
 
-Base de travail `19026ad221ad970da101d775864d5e0f19d40207`. Le contrôle du déploiement suivra l’envoi à GitHub.
+Base de travail `19026ad221ad970da101d775864d5e0f19d40207`. [Commit d’intégration `763569e26e163663e5345576aeca32b7335325f4`](https://github.com/orlandini1/fifres-tambours-provence/commit/763569e26e163663e5345576aeca32b7335325f4). La branche distante a été contrôlée après l’envoi. Les identifiants Git des 20 fichiers livrés et des 34 MP3 correspondent aux fichiers locaux.
+
+Le [contrôle Cloudflare Pages sur GitHub](https://github.com/orlandini1/fifres-tambours-provence/runs/163861485877) est terminé avec le résultat `success` et le message « Deploy successful! » pour ce commit. [Prévisualisation précise de l’intégration](https://0eb6b4b5.fifres-tambours-provence-review.pages.dev/repertoire.html) · [Adresse habituelle de revue](https://fifres-tambours-provence-review.pages.dev/repertoire.html).
+
+Le proxy de l’environnement bloque la connexion au domaine de revue avant d’atteindre le site (HTTP 403). La consultation web externe n’a pas pu ouvrir les adresses. Le statut du déploiement est confirmé par Cloudflare via GitHub. Les essais de rendu et d’interaction ci-dessous concernent la copie locale. La mise à jour documentaire suivant ce déploiement ne change aucun fichier du site.
 
 ## Réalisation
 
