@@ -1101,3 +1101,11 @@ Jérôme valide explicitement le portrait [Paul_Lyan.webp](https://chatgpt.com/l
 ### La formation — dix-huitième portrait du trombinoscope, 31 décembre 2026
 
 **Robert Brosolo**, porte-drapeau. Jérôme valide le choix de la photo nº 3 : [DSC01909.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-896c6cc4f36c8191a2cc80a23a8e1d60_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Proposition recadrée : [Robert_Brosolo.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-91637b0148b48191b2037cbdd68728b1_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 1120 × 1400 px, origine (0, 500). Le cadrage conserve le tricorne et une portion du drapeau en diagonale ; quelques éléments du décor restent visibles. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
+
+### La formation — validation du portrait de Robert Brosolo, 31 décembre 2026
+
+Jérôme valide explicitement le portrait [Robert_Brosolo.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-91637b0148b48191b2037cbdd68728b1_e1e7686d8cd081918ba8405517346178&account_id=personal) et l'intitulé **Robert Brosolo — Porte-drapeau**.
+
+### La formation — Stéphanie Tallent, 31 décembre 2026
+
+Jérôme précise que **Stéphanie Tallent**, fifre, dirige la formation lors des prestations en tant que premier fifre, car le directeur musical n'est pas placé à l'avant. Proposition de légende : « 1er fifre — Direction de la formation lors des prestations ». L'intitulé précis et le choix de la photographie restent à valider. Aucune intégration au site ni publication à ce stade.
