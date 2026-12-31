@@ -999,3 +999,7 @@ Jérôme précise le parcours de **David Tallent**, musicien professionnel, anci
 ### La formation — validation du portrait de David Tallent
 
 Jérôme valide explicitement le résultat recadré et corrigé de **David Tallent**. Copie définitive de référence : [David_Tallent.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-cf1401aa56c481919e2d5e841934ce9b_e1e7686d8cd081918ba8405517346178&account_id=personal). Mention complémentaire demandée pour sa description : **Tambour-Major de la batterie-fanfare de la bravade de Fréjus.** Il est aujourd'hui fifre et membre de l'orchestre de chambre des Fifres et Tambours du 1er Régiment de Provence, après avoir commencé comme tambour basse. Aucune intégration au site ni publication à ce stade.
+
+### La formation — huitième portrait du trombinoscope, 31 décembre 2026
+
+Jérôme précise le nom **Quentin Billeton**, tambour basse, et valide le choix de la deuxième photographie de la série. Source : [DSC03088.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c749c7e45bf88191af92c325b90e546a_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 px. Copie : [Quentin_Billeton.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-15beedb74f088191aabfbeedb143a927_e1e7686d8cd081918ba8405517346178&account_id=personal), format 4:5, 680 × 850 px, origine du recadrage (245, 630), tricorne complet et baudrier visible, verre hors cadre. WebP sans perte (0 pixel différent du recadrage source), original intact, aucune retouche. Résultat soumis à validation visuelle ; aucune intégration au site ni publication.
