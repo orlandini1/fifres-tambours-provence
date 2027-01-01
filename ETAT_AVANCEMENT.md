@@ -1220,3 +1220,11 @@ Aucune modification des traits ni reconstruction. Choix définitif en attente ; 
 ### La formation — validation définitive du portrait d'Olivier Lyan, 1er janvier 2027
 
 Jérôme choisit explicitement A (nouvelle photo n° 1) et confirme l'autorisation de diffusion d'Alain Mistral. Portrait définitif enregistré dans la Bibliothèque : [Olivier_Lyan.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-8b7b52b567348191862d65f4c59b366b_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, identique au recadrage A présenté (800 × 1000 px, origine (650, 365), couleurs originales, sans retouche des traits). Intitulé : **Olivier Lyan — Fifre et membre de l'orchestre de chambre**. Choix et autorisation validés ; l'illustration éventuelle de l'orchestre de chambre par la photo n° 2 reste une proposition. Aucune intégration ni publication à ce stade.
+
+### La formation — proposition de portrait d'Evelyne Brosolo, 1er janvier 2027
+
+Intitulé fourni par Jérôme : **Evelyne Brosolo — « Drôle de dame »**. Cinq photographies fournies. Comparaison de deux portraits recadrés au format 4:5 : [Evelyne_Brosolo_comparatif.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-0cf6ff9799c081918185430475a7477f_e1e7686d8cd081918ba8405517346178&account_id=personal).
+- A : photo n° 2, [DSC02471.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c5e5c53f551c819181f9cdfa94a535a2_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 1120 × 1400 px, origine (245, 130), gamma 1,19, contraste sigmoïdal 2 × 50 %. Recommandation éditoriale.
+- B : photo n° 4, [DSC02838.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-5711b5df9fdc8191a5162bda81784b2f_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 1088 × 1360 px, origine (665, 5), gamma 1,10, contraste sigmoïdal 1,5 × 50 %. Extrémités du chapeau légèrement coupées.
+- Photo n° 5, [photo_21(1).jpg](https://chatgpt.com/library?file_id=libfile_fde3_f-1122eb38ed4c8191827aeb3514471152_e1e7686d8cd081918ba8405517346178&account_id=personal) : proposition d'illustration collective des « Drôles de dames », à valider séparément.
+Aucune retouche des traits ni reconstruction. Choix définitif de Jérôme en attente ; aucune intégration ni publication.
