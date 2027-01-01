@@ -1334,3 +1334,7 @@ Nicolas Roméo — Ancien fifre. Jérôme fournit une photo et indique une séqu
 ### La formation — choix B et correction colorimétrique proposée pour Nicolas Roméo
 
 Jérôme choisit la variante B (arrêt sur image à 10 s) et demande de corriger les couleurs un peu pâles et jaunâtres. [Nicolas_Romeo_proposition_corrigee.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-f5125e1f61848191b5a5148769801af5_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0 : même recadrage 600 × 750, gains R 0,96, G 0,985 et B 1,035, contraste sigmoïdal 3,2 × 50 %, saturation 103 %. Aucun changement des traits. Légende proposée : **Nicolas Roméo — Ancien fifre**. Validation finale des couleurs en attente. Aucun changement sur le site.
+
+### La formation — validation définitive du portrait de Nicolas Roméo
+
+Jérôme valide explicitement la version B corrigée (« Oui je valide »). [Nicolas_Romeo.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-f5125e1f61848191b5a5148769801af5_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, fichier de la proposition corrigée renommé sans modification du contenu. Arrêt sur image à 10 s, recadrage 600 × 750 et correction colorimétrique décrite ci-dessus. Légende publique : **Nicolas Roméo — Ancien fifre**. À classer parmi les anciens membres. Total : 34 portraits individuels validés, 26 membres actuels et 8 anciens membres. Aucun changement sur le site.
