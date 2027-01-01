@@ -1298,3 +1298,7 @@ Jérôme choisit explicitement B (photo n° 4). [Daniele_Rajot.webp](https://cha
 ### La formation — quatrième proposition pour Sylvain Beaudray
 
 À la demande de Jérôme, [proposition D](https://chatgpt.com/library?file_id=libfile_fde3_f-a92570ad89a88191a6af6c3d4be3d477_e1e7686d8cd081918ba8405517346178&account_id=personal) à partir de la photo n° 4 (photo_06(1).webp, 2047 × 1106) : recadrage 760 × 950 à l'origine (390, 0), couleurs d'origine, aucune retouche des traits. Bonne netteté, fifre entier et lumière favorable ; yeux fermés et sommet du tricorne au bord du cadre dès l'original. Choix définitif en attente.
+
+### La formation — validation définitive du portrait de Sylvain Beaudray
+
+Jérôme choisit explicitement D (photo n° 4). [Sylvain_Beaudray.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-fc71c9cca26081918a6f508f2a9d7bad_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, portrait définitif identique à la variante D : source photo_06(1).webp, recadrage 760 × 950 à l'origine (390, 0), couleurs d'origine, sans retouche des traits. Le sommet du tricorne touche le bord supérieur dans la photographie originale. Légende : **Sylvain Beaudray — Fifre et membre de l'orchestre de chambre**. Total : 30 portraits individuels validés, 25 membres actuels et 5 anciens membres. Aucun changement sur le site.
