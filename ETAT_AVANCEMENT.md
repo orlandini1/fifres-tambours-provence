@@ -1197,3 +1197,10 @@ Jérôme confirme le choix A (portrait précédemment retenu), mais le trouve un
 ### La formation — validation définitive du portrait d'Alain Lovera, 1er janvier 2027
 
 Jérôme valide explicitement le résultat éclairci (« OK je valide »). [Alain_Lovera.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-48c703c6d1d48191868586ac8926e03d_e1e7686d8cd081918ba8405517346178&account_id=personal), version 1, remplace la version 0 sans modifier son identité dans la Bibliothèque ; le contenu est identique à la proposition éclaircie validée. Cadrage 880 × 1100 px inchangé, gamma 1,35, contraste sigmoïdal 2,5 × 50 %, saturation 103 %. Intitulé : **Alain Lovera — Fifre et membre de l'orchestre de chambre**. Le portrait est définitivement validé. Aucune intégration ni publication à ce stade.
+
+### La formation — proposition de portrait de Gérard Rajot, 1er janvier 2027
+
+Intitulé fourni par Jérôme : **Gérard Rajot — Fifre**. Six photographies fournies, dont les n° 1 et 4, puis les n° 2 et 5, quasiment identiques. Deux portraits proposés au format 4:5 dans [Gerard_Rajot_comparatif.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-b800d59208908191acece2ce09bf776a_e1e7686d8cd081918ba8405517346178&account_id=personal) :
+- A : photo n° 2, [606470966_1160504979404933_2380451647976107960_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-23d15432cbe48191bcec20ff21aea8d6_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 960 × 1200 px, origine (180, 690), gamma 1,14, contraste sigmoïdal 2 × 50 %.
+- B : photo n° 3, [742254067_1311111727677590_5642411333481959292_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c40f5f68ff4081919f09ee68c24438a6_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 960 × 1200 px, origine (180, 85), couleurs d'origine. Photographe : Philippe Meurisse ; autorisation de diffusion à confirmer si cette photo est retenue.
+Aucune modification des traits ni reconstruction de l'image. Préférence éditoriale pour B, A constituant une bonne alternative en habit gris. Choix de Jérôme en attente ; aucune intégration ni publication.
