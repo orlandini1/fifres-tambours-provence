@@ -1376,3 +1376,14 @@ Jérôme fournit une photo de Melvin Gallois en tenue. Source [20261212_142155.w
 ### La formation — validation définitive du portrait de Melvin Gallois
 
 Jérôme valide explicitement le recadrage proposé. [Melvin_Gallois.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-9af4f4db845c81918fb1c723ad1807a2_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, renommé sans changement de contenu : source 20261212_142155.webp, recadrage 720 × 900 à l'origine (414, 185), couleurs d'origine et traits inchangés. Légende publique : **Melvin Gallois — Tambour basse**. Le pupitre des quatre tambours basses est complet. Total : 37 portraits validés (29 membres actuels sur 31 et 8 anciens). Restent Emma et Julien Ferrari parmi les membres actuels. Aucun changement sur le site.
+
+### La formation — propositions de portrait provisoire de Julien Ferrari
+
+Jérôme fournit quatre photographies de Julien Ferrari en tenue de grenadier de la batterie-fanfare de la Bravade de Fréjus, en attendant une photographie en tenue du Régiment de Provence. Portrait provisoire seulement, sans transformation de la tenue. Légende publique proposée : **Julien Ferrari — Tambour**.
+
+- A : [DSC05896.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-5a71c826c8048191ad38485d822cc4cd_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 ; recadrage 4:5 760 × 950, origine (280, 120), sans retouche.
+- B : [DSC07419.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-b4905b6856848191b7d0f44b7a7b6641_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 ; recadrage 4:5 840 × 1050, origine (340, 250), sans retouche.
+- C : [DSC07421.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-605fb8a6bde0819196ea89347ec7bea5_e1e7686d8cd081918ba8405517346178&account_id=personal), 1365 × 2048 ; recadrage 4:5 800 × 1000, origine (370, 580), gamma 1,16 pour éclaircir.
+- D : [FB_IMG_1682845470671.jpg](https://chatgpt.com/library?file_id=libfile_fde3_f-7983a8ed8d888191a62ccae903b15afb_e1e7686d8cd081918ba8405517346178&account_id=personal), 720 × 960 ; recadrage 4:5 400 × 500, origine (180, 100), sans retouche.
+
+[Julien_Ferrari_comparatif.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-576fb53fd3808191ac70af16940135a7_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0. Préférence éditoriale pour B (portrait isolé, visage bien visible ; bonnet de grenadier coupé dès la photographie originale). Choix et validation de Jérôme en attente. Aucun changement sur le site.
