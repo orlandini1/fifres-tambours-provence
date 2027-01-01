@@ -1401,3 +1401,9 @@ Orthographe confirmée par Jérôme : Emma Franchino. Dernière membre actuelle 
 - C : [DSC07392.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-d71cc302a13c8191964b7fb7d59cf2f3_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 ; recadrage 880 × 1100 à l'origine (620, 240), sans retouche.
 
 [Emma_Franchino_comparatif.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c908c2663c148191a41cc69ded89eff9_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0. Préférence éditoriale pour A : sourire, regard face à l'objectif, bonnet de grenadier porté à la main. Portrait provisoire à remplacer après validation quand une photo en tenue du Régiment sera disponible. Choix de Jérôme en attente ; aucun changement sur le site.
+
+### La formation — validation du portrait provisoire d'Emma Franchino et fin de la collecte des portraits
+
+Jérôme choisit explicitement A (« OK pour la A »). [Emma_Franchino.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-380e7fc3a78481919523237836bf3203_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, portrait provisoire validé : source 20230429_100752.webp, recadrage 600 × 750 à l'origine (140, 0), sans retouche des couleurs ni des traits. Légende publique : **Emma Franchino — Fifre**. Le portrait en tenue de grenadier sera remplacé, après validation de Jérôme, lorsqu'une photographie en tenue du Régiment de Provence sera disponible.
+
+La collecte des portraits individuels est terminée : 39 portraits validés (31 membres actuels et 8 anciens), dont 2 provisoires (Julien Ferrari et Emma Franchino). Répartition actuelle : 15 fifres, 5 tambours (Jérôme compté dans ce pupitre), 4 tambours basses, 1 porte-drapeau, 2 pertuisaniers et 4 Drôles de dames. Étape suivante : conception et construction de la page « La formation », avec la maquette et l'organisation du trombinoscope soumises à Jérôme. Aucun changement sur le site.
