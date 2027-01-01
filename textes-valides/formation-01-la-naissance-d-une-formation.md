@@ -16,6 +16,8 @@ Les premiers musiciens sont essentiellement issus de la batterie-fanfare de la B
 
 Les répétitions s'organisent à la tour, place Agricola, à Fréjus. À l'apprentissage du répertoire s'ajoutent la formation de nouveaux musiciens et le travail du défilé. Malgré les difficultés liées à la crise sanitaire, le projet poursuit son développement.
 
+La préparation de notre première représentation officielle a nécessité de nombreuses répétitions, tant sur le plan musical que dans l'apprentissage du défilé.
+
 ## Les premiers pas
 
 La remise du drapeau par Nicole Lyan, présidente de La Miougrano, sa bénédiction dans la cathédrale et le premier défilé dans les rues de Fréjus marquent l'aboutissement de cette aventure et le début de la vie publique de la formation.
