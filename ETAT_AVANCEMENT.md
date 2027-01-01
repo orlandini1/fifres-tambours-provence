@@ -1228,3 +1228,9 @@ Intitulé fourni par Jérôme : **Evelyne Brosolo — « Drôle de dame »**. Ci
 - B : photo n° 4, [DSC02838.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-5711b5df9fdc8191a5162bda81784b2f_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 1088 × 1360 px, origine (665, 5), gamma 1,10, contraste sigmoïdal 1,5 × 50 %. Extrémités du chapeau légèrement coupées.
 - Photo n° 5, [photo_21(1).jpg](https://chatgpt.com/library?file_id=libfile_fde3_f-1122eb38ed4c8191827aeb3514471152_e1e7686d8cd081918ba8405517346178&account_id=personal) : proposition d'illustration collective des « Drôles de dames », à valider séparément.
 Aucune retouche des traits ni reconstruction. Choix définitif de Jérôme en attente ; aucune intégration ni publication.
+
+### La formation — validation définitive du portrait d'Evelyne Brosolo, 1er janvier 2027
+
+Jérôme valide la proposition A (photo n° 2). Portrait définitif enregistré dans la Bibliothèque : [Evelyne_Brosolo.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-2c004a8467e4819193c0db83e3cb2286_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, identique au recadrage A présenté : 1120 × 1400 px, origine (245, 130), gamma 1,19, contraste sigmoïdal 2 × 50 %, sans retouche des traits. Intitulé : **Evelyne Brosolo — « Drôle de dame »**. La photographie collective n° 5 reste une proposition non validée.
+
+Fin de la séance de sélection des portraits : 26 portraits individuels validés, dont des anciens membres, à intégrer ultérieurement au site. Aucun portrait n'a été intégré ni publié dans cette séance ; la branche main reste inchangée. À la reprise, vérifier le classement des personnes, l'exhaustivité du trombinoscope et les propositions photographiques collectives, puis soumettre la mise en page à Jérôme.
