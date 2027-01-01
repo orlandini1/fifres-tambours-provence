@@ -1208,3 +1208,11 @@ Aucune modification des traits ni reconstruction de l'image. Préférence édito
 ### La formation — validation définitive du portrait de Gérard Rajot, 1er janvier 2027
 
 Jérôme choisit explicitement la proposition B (photo n° 3) et confirme l'autorisation de diffusion de Philippe Meurisse (« La B et autorisation aussi accordée »). Portrait définitif enregistré dans la Bibliothèque : [Gerard_Rajot.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-eb2dedbad77481919c688fbc9e7fd07b_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, identique au recadrage B présenté : 960 × 1200 px, origine (180, 85), couleurs d'origine, sans retouche des traits. Intitulé : **Gérard Rajot — Fifre**. Choix et autorisation validés ; aucune intégration ni publication à ce stade.
+
+### La formation — nouvelles propositions de portrait d'Olivier Lyan, 1er janvier 2027
+
+Jérôme fournit trois nouveaux clichés après avoir différé le choix précédent. Intitulé inchangé : **Olivier Lyan — Fifre et membre de l'orchestre de chambre**. Comparaison 4:5 dans [Olivier_Lyan_comparatif.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-5e54b7fc46e48191abc7f5cad8540043_e1e7686d8cd081918ba8405517346178&account_id=personal).
+- A : nouvelle photo n° 1, [736314271_1305592818229481_5339610406245565614_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-419a6e7435e48191ba1ed4d9df2dc06f_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 800 × 1000 px, origine (650, 365), couleurs originales. Photographe : Alain Mistral ; autorisation de diffusion à confirmer si retenue. Recommandation éditoriale.
+- B : nouvelle photo n° 3, [793159017_1354597313329031_7410377834918358251_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-ba90cfdcd35081918958bc175516a4ad_e1e7686d8cd081918ba8405517346178&account_id=personal), crop 680 × 850 px, origine (855, 75), gamma 1,16 et contraste sigmoïdal 2 × 50 %.
+- Nouvelle photo n° 2, [765872195_1333641022091327_3448778649198835196_n.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c171ef1014e481918c9e6d554fe3a616_e1e7686d8cd081918ba8405517346178&account_id=personal) : illustration éventuelle de l'orchestre de chambre, à soumettre à Jérôme. 
+Aucune modification des traits ni reconstruction. Choix définitif en attente ; aucune intégration ni publication.
