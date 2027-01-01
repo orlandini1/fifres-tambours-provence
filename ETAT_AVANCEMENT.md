@@ -1391,3 +1391,13 @@ Jérôme fournit quatre photographies de Julien Ferrari en tenue de grenadier de
 ### La formation — validation du portrait provisoire de Julien Ferrari
 
 Jérôme choisit explicitement B (« OK pour la B »). [Julien_Ferrari.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-981a7bee37e4819181f45cc11bc581ff_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, portrait provisoire validé : source DSC07419.webp, recadrage 840 × 1050 à l'origine (340, 250), sans retouche des couleurs ni des traits. Légende publique : **Julien Ferrari — Tambour**. Le portrait en tenue de grenadier sera remplacé, après validation de Jérôme, par une photographie en tenue du Régiment de Provence dès qu'elle sera disponible. Le pupitre des cinq tambours est complet pour la construction de la page. Total : 38 portraits validés (30 membres actuels sur 31, dont Julien à titre provisoire, et 8 anciens). Reste Emma, fifre. Aucun changement sur le site.
+
+### La formation — propositions de portrait provisoire d'Emma Franchino
+
+Orthographe confirmée par Jérôme : Emma Franchino. Dernière membre actuelle dont le portrait est à valider. Elle n'a pas encore effectué de prestation en tenue du Régiment de Provence ; les trois photos fournies montrent la tenue de grenadier de la batterie-fanfare de la Bravade de Fréjus. Légende publique proposée : **Emma Franchino — Fifre**. Aucun changement de tenue ni des traits.
+
+- A : [20230429_100752.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-7bcc8a61625c81918337a13dc4e1bb7e_e1e7686d8cd081918ba8405517346178&account_id=personal), 881 × 2047 ; recadrage 600 × 750 à l'origine (140, 0), sans retouche.
+- B : [DSC05306.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-9ee69f96b6508191884ffe552cdeae90_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 ; recadrage 840 × 1050 à l'origine (1120, 260), correction légère de l'exposition et de la dominante froide (gamma R 1,40, G 1,32, B 1,23 ; contraste sigmoïdal 2×50 %).
+- C : [DSC07392.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-d71cc302a13c8191964b7fb7d59cf2f3_e1e7686d8cd081918ba8405517346178&account_id=personal), 2048 × 1365 ; recadrage 880 × 1100 à l'origine (620, 240), sans retouche.
+
+[Emma_Franchino_comparatif.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-c908c2663c148191a41cc69ded89eff9_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0. Préférence éditoriale pour A : sourire, regard face à l'objectif, bonnet de grenadier porté à la main. Portrait provisoire à remplacer après validation quand une photo en tenue du Régiment sera disponible. Choix de Jérôme en attente ; aucun changement sur le site.
