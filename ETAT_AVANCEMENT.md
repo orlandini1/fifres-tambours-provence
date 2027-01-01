@@ -1463,3 +1463,14 @@ Vidéo : [mousquetaires.mp4](https://chatgpt.com/library?file_id=libfile_fde3_f-
 ### La formation — validation des archives de répétition et confirmation des dates (1er janvier 2027)
 
 Jérôme confirme ses choix et les deux dates : répétition générale en extérieur le **8 juillet 2021** ; dernière répétition en salle le **7 octobre 2021**. Présélection des quatre photographies de la répétition générale (n° 1, 2, 6 et 8) et principe d'intégration de la vidéo mousquetaires.mp4 approuvés. Les autres vues restent en réserve. La mise en scène précise et l'optimisation technique de la vidéo seront arrêtées lors de la maquette. La collecte se poursuit ; ne pas lancer la construction de la page pour l'instant. Aucun changement sur le site.
+
+### La formation — réception des tenues et essayages
+
+Jérôme transmet quatre photographies de la réception des tenues et des essayages. Elles documentent l'étape évoquée dans « Une identité musicale et historique » du chapitre 01 (commande et financement de vingt-cinq tenues par La Miougrano). Sources reçues, dans l'ordre d'envoi :
+
+1. [20220524_195503.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-32fcdca20d248191a135ec7b4f36789c_e1e7686d8cd081918ba8405517346178&account_id=personal) — essayage, vue de trois quarts ; complément.
+2. [20220524_195514(1).webp](https://chatgpt.com/library?file_id=libfile_fde3_f-0effc6b8f54481919953a5cdabb65795_e1e7686d8cd081918ba8405517346178&account_id=personal) — trois personnes de face dans leurs tenues en cours d'essayage ; le sujet et le nom correspondent à la photographie n° 2 déjà validée (20220524_195514.webp, doublon exact à vérifier avant toute intégration). Conserver la version précédemment validée.
+3. [image_103.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-53ca0feeca108191a9eef8da1676842d_e1e7686d8cd081918ba8405517346178&account_id=personal) — tenues encore conditionnées sur palette ; candidate pour illustrer la réception.
+4. [image_105.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-d51f8189d2f081918166b32f01c02dec_e1e7686d8cd081918ba8405517346178&account_id=personal) — tenues emballées disposées sur une table ; réserve.
+
+Proposition : associer la vue de réception n° 3 et la vue d'essayage de face précédemment validée, dans une courte séquence photographique. La première vue d'essayage et la quatrième image peuvent servir de compléments. Date des essayages suggérée par noms de fichiers : 24 mai 2022, à confirmer ; ne pas attribuer automatiquement cette date à la livraison. Emplacement et nouvelle sélection à valider. Vérifier les autorisations de publication si nécessaire. Collecte encore en cours ; aucun texte ou visuel validé modifié, aucune intervention sur le site.
