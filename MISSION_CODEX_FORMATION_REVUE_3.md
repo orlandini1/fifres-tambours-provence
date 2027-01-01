@@ -12,7 +12,7 @@ Conserver les légendes et libellés des photos/vidéo sans date, sans ajouter d
 
 ## 2. Portrait de Laurène Sarraco
 
-Jérôme souhaite retirer la mention apparente « Photo : Dream'Shoot by Mickaël V. » de la légende du portrait, dans la grille et dans la visionneuse (et dans tout autre affichage associé). Conserver le nom et la fonction. L'autorisation de diffusion déjà accordée ne vaut pas nécessairement autorisation de supprimer l'attribution : effectuer le retrait seulement après confirmation explicite de l'autorisation de diffusion sans crédit apparent ; sinon conserver le crédit et signaler ce point dans le rapport. Conserver la provenance dans le journal/documentation interne ainsi que le fichier source. Aucun changement sur les autres portraits.
+Jérôme souhaite retirer la mention apparente « Photo : Dream'Shoot by Mickaël V. » de la légende du portrait, dans la grille et dans la visionneuse (et dans tout autre affichage associé). Conserver le nom et la fonction. Jérôme a explicitement confirmé le 1er janvier 2027 l'autorisation de supprimer ce crédit photographique apparent : le retrait peut être effectué. Conserver la provenance dans le journal/documentation interne ainsi que le fichier source. Aucun changement sur les autres portraits.
 
 ## 3. Vidéo de répétition : deux boutons de lecture superposés
 
