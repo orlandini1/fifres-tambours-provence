@@ -1595,3 +1595,11 @@ Les 31 membres actuels et les 8 anciens conservent leurs portraits, leur ordre e
 - Le proxy de l'environnement a refusé la requête Range adressée au domaine Cloudflare de revue avant déploiement (HTTP 403). La vérification locale ne remplace pas un essai du serveur distant. Sur la prévisualisation, démarrer la répétition, faire glisser le curseur vers 20 s puis 6 s, répéter en pause et vérifier à la reprise que le son et l'image repartent ensemble à la position choisie. En cas de chargement sans plages HTTP, refaire l'essai une fois le transfert terminé. Refaire le geste sur smartphone réel.
 
 **En attente de Jérôme** — validation visuelle et ergonomique de cette deuxième revue, confirmation des deux formulations proposées et essai de la vidéo sur les appareils réels. Aucun changement de production.
+
+### 1er janvier 2027 — La formation, observations de la deuxième revue et nouvelle mission
+
+Jérôme a terminé son examen. Il demande une correction de la superposition de deux boutons de lecture (marron et blanc) au premier chargement sur smartphone, ainsi qu'un éclaircissement modéré des trois seules photographies suivantes : Paul Lyan essayant le drapeau sur son mât, départ du défilé devant le buste de l'abbé Sieyès, complicité des deux tambours basses. Cette décision remplace pour ces trois vues la précédente consigne de ne pas retoucher les photos ; aucune retouche pour Rolland Peyré ou les autres images. Il souhaite également retirer le crédit apparent du portrait de Laurène Sarraco (Dream'Shoot by Mickaël V.), sous réserve de confirmer l'autorisation de diffusion sans cette attribution.
+
+La phrase « La préparation de notre première représentation officielle a nécessité de nombreuses répétitions, tant sur le plan musical que dans l'apprentissage du défilé. » a été validée et enregistrée dans `textes-valides/formation-01-la-naissance-d-une-formation.md`. Elle reste à intégrer à la page dans « Une aventure collective ». Les légendes et libellés des archives restent sans date ni précision chronologique supplémentaire.
+
+Les directives complètes sont consignées dans [MISSION_CODEX_FORMATION_REVUE_3.md](MISSION_CODEX_FORMATION_REVUE_3.md), commit `f8880137e407806899d907eddf1bbeb5841d4abf`. Nouvelle réalisation technique et validation finale par Jérôme en attente. Aucun changement de code, de média ni de production par ChatGPT.
