@@ -1372,3 +1372,7 @@ Jérôme choisit explicitement B. Le portrait définitif [Antonin_Tallent.webp](
 ### La formation — proposition de portrait de Melvin Gallois
 
 Jérôme fournit une photo de Melvin Gallois en tenue. Source [20261212_142155.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-26738b1fd5e88191bb566aff851a08f8_e1e7686d8cd081918ba8405517346178&account_id=personal), 1536 × 2048. [Melvin_Gallois_proposition.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-9af4f4db845c81918fb1c723ad1807a2_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, recadrage 720 × 900 à l'origine (414, 185), cadrage 4:5 en buste, tricorne entier, sans changement des couleurs ni retouche des traits. Légende publique proposée : **Melvin Gallois — Tambour basse**. Validation du recadrage en attente ; aucun changement sur le site.
+
+### La formation — validation définitive du portrait de Melvin Gallois
+
+Jérôme valide explicitement le recadrage proposé. [Melvin_Gallois.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-9af4f4db845c81918fb1c723ad1807a2_e1e7686d8cd081918ba8405517346178&account_id=personal), version 0, renommé sans changement de contenu : source 20261212_142155.webp, recadrage 720 × 900 à l'origine (414, 185), couleurs d'origine et traits inchangés. Légende publique : **Melvin Gallois — Tambour basse**. Le pupitre des quatre tambours basses est complet. Total : 37 portraits validés (29 membres actuels sur 31 et 8 anciens). Restent Emma et Julien Ferrari parmi les membres actuels. Aucun changement sur le site.
