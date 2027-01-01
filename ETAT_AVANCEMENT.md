@@ -1435,3 +1435,7 @@ Toutes ces nouvelles propositions sont à soumettre à Jérôme. Confirmer les a
 ### La formation — accord provisoire sur la présélection des illustrations (1er janvier 2027)
 
 Jérôme confirme : « Pour l'instant je valide l'ensemble de tes choix. J'ai encore quelques photos à t'envoyer. » Présélection approuvée à ce stade : pour les Drôles de dames, 742362302_1311992194256210_7525769159015986302_n.webp (Philippe Meurisse) comme candidate principale ; pour les enfants, les photos n° 1 et 2 de la liste ci-dessus, et la n° 10 (Istres) en complément. Les illustrations précédemment validées restent conservées. Emplacements et éventuels remplacements définitifs à arrêter lors de la maquette avec Jérôme. Collecte encore en cours ; ne pas engager la construction de la page à ce stade.
+
+### La formation — photographie de la préparation de la première prestation
+
+Jérôme transmet [image_104.webp](https://chatgpt.com/library?file_id=libfile_fde3_f-01877b9f4ed08191a7e5b0eaec3e34fb_e1e7686d8cd081918ba8405517346178&account_id=personal) : selon son identification, Paul Lyan essayant le drapeau sur le mât qu'il a fabriqué. Photographie documentaire des préparatifs, proposée en complément du chapitre 01, dans « Une aventure collective », en transition vers « Les premiers pas ». Proposition de légende : « Paul Lyan procède aux premiers essais du drapeau sur le mât qu'il a lui-même fabriqué. » Emplacement et légende à valider avec Jérôme. Conserver les illustrations et le texte déjà validés ; pas de modification ni de publication du site.
