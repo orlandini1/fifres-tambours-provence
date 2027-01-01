@@ -51,6 +51,18 @@
     font: 16px/1.4 Georgia, serif;
     text-wrap: pretty;
 }
+.formation :is(#naissance, #aujourdhui) figcaption {
+    text-align: center;
+    font: 14px/1.4 Arial, sans-serif;
+    color: #62584a;
+    margin-top: 12px;
+}
+.formation #naissance .vin figcaption {
+    color: #fff8e9;
+    font-size: 15px;
+    margin-top: 8px;
+}
+.formation .costumes small { display: block; font-size: 13px; margin-top: 3px; }
 .formation .photo::after {
     content: "";
     position: absolute;
@@ -72,20 +84,10 @@
     align-items: center;
     text-align: center;
 }
-.frontispice h1 { font-size: min(7.5vw, 128px); line-height: .96; letter-spacing: -.045em; }
-.frontispice h1 i {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: .55em;
-    font-size: .73em;
-    color: var(--or);
-}
-.frontispice h1 i::before, .frontispice h1 i::after {
-    content: "";
-    width: 1.2em;
-    height: 1px;
-    background: currentColor;
+.frontispice h1 {
+    font: 500 min(6.3vw, 108px)/1.02 'Cormorant Garamond', Garamond, Georgia, serif;
+    letter-spacing: -.035em;
+    color: #fff8e9;
 }
 .frontispice .descendre {
     display: inline-grid;
@@ -109,11 +111,12 @@
     border-block: 1px solid var(--filet);
     background: #fffcf5;
     height: var(--sommaire);
-    font: clamp(17px, 1.4vw, 21px) Georgia, serif;
+    color: #62584a;
+    font: 400 clamp(18px, 1.4vw, 20px)/1.2 'Cormorant Garamond', Georgia, serif;
 }
 .chapitres a { display: flex; align-items: center; gap: .7em; }
 .chapitres span { color: var(--or); font: 13px Arial, sans-serif; letter-spacing: .06em; }
-.chapitres a:is(:hover,[aria-current]) { color: var(--vin); box-shadow: inset 0 -2px var(--vin); }
+.chapitres a:is(:hover,[aria-current]) { color: #741e27; box-shadow: inset 0 -2px currentColor; }
 .formation .introduction {
     display: grid;
     grid-template-columns: 38fr 54fr;
@@ -154,12 +157,12 @@
     margin: 0 auto calc(var(--espace) * .55);
 }
 .collectif .colonnes p { margin: 0; }
-.formation :is(.exterieur,.repetition,.diptyque,.preparatifs,.defile,.transmission,.effectifs,.generations,.expressions) {
+.formation :is(.exterieur,.repetition,.preparatifs,.defile,.transmission,.effectifs,.generations,.expressions) {
     display: grid;
     gap: var(--gouttiere);
     align-items: start;
 }
-.collectif .exterieur { grid-template-columns: 1.454fr 1.24fr 1.107fr; }
+.collectif .exterieur { grid-template-columns: 1.24fr 1.107fr; max-width: 1150px; margin-inline: auto; }
 .collectif .repetition {
     grid-template-columns: 1.73fr .567fr;
     margin: calc(var(--gouttiere) * 1.75) auto 0;
@@ -181,17 +184,11 @@
     cursor: pointer;
 }
 .repetition .lancer:hover { background: #571720; }
-.formation .diptyque {
-    grid-template-columns: 1fr 1fr;
-    row-gap: 0;
-    margin-block: calc(var(--espace) * .7);
-}
-.diptyque figcaption { grid-column: 1 / -1; text-align: center; }
 .formation .preparatifs {
     grid-template-columns: .94fr .664fr;
     gap: 7%;
     max-width: 900px;
-    margin-inline: auto;
+    margin: calc(var(--espace) * .7) auto 0;
     padding-top: calc(var(--espace) * .7);
     border-top: 1px solid var(--filet);
 }
@@ -230,10 +227,9 @@
     background: var(--filet);
     margin-bottom: 28px;
 }
-.formation .nuit { max-width: 1380px; margin-inline: auto; }
 
 /* La formation aujourd'hui */
-.formation #aujourdhui .introduction { align-items: center; }
+.formation #aujourdhui .introduction { border-top: 1px solid var(--filet); align-items: center; }
 .formation .effectifs {
     grid-template-columns: 1.6fr 1fr;
     gap: 5%;
@@ -242,30 +238,23 @@
 }
 .effectifs ul {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1.1fr 1.55fr;
     gap: 24px 12px;
     padding-block: 23px;
     border-block: 1px solid var(--filet);
     font: 17px/1.2 Georgia, serif;
     text-align: center;
 }
+.effectifs li { text-wrap: balance; }
 .effectifs strong { display: block; font-size: clamp(42px, 4vw, 64px); font-weight: normal; color: var(--vin); }
 .effectifs p { font: italic 17px/1.4 Georgia, serif; margin-top: 20px; }
 .formation .generations {
     grid-template-columns: 1fr 1fr;
-    align-items: center;
+    align-items: start;
     gap: 6%;
     padding-block: var(--espace);
 }
 .generations > div { display: flex; flex-direction: column; gap: var(--gouttiere); }
-.portraits-enfants {
-    display: grid;
-    grid-template-columns: 1.46fr 1fr;
-    gap: var(--gouttiere);
-    align-items: center;
-}
-.portraits-enfants figure:first-child { grid-row: span 2; }
-.portraits-enfants figure:last-child { width: 76%; justify-self: center; }
 .formation .expressions {
     padding-block: var(--espace);
     grid-template-columns: 1.7fr 1fr;
@@ -336,7 +325,8 @@
     padding-left: 12px;
     border-left: 2px solid #ac803c;
 }
-#anciens h3 { font-style: italic; margin-bottom: 1em; }
+#anciens h3 { font-style: italic; margin-bottom: .45em; }
+#anciens p { margin-bottom: 2em; }
 
 /* Les commandes et la légende restent en dehors de l’image. */
 html:has(.album[open]) { overflow: hidden; }
@@ -384,8 +374,10 @@ html:has(.album[open]) { overflow: hidden; }
     text-align: center;
     max-height: 22vh;
     overflow: auto;
-    font: clamp(16px,1.35vw,22px)/1.35 Georgia, serif;
+    font: 15px/1.4 Arial, sans-serif;
+    color: #fff8e9;
 }
+.album .legende:has(strong) { font: clamp(16px,1.35vw,22px)/1.35 Georgia, serif; }
 .album .legende :is(strong,span,small) { display: block; }
 .album .legende span, .album .legende small { font: 15px/1.35 Arial, sans-serif; }
 .album .legende small { color: #f0d7a8; }
@@ -442,8 +434,7 @@ html:has(.album[open]) { overflow: hidden; }
     .formation .mesure { width: 89%; }
     .frontispice { grid-template-columns: 1fr; }
     .frontispice h1 { font-size: 12.5vw; padding: 25px 0; }
-    .frontispice h1 i { display: inline; font-size: 1em; }
-    .frontispice h1 i::before, .frontispice h1 i::after, .frontispice .descendre { display: none; }
+    .frontispice .descendre { display: none; }
     .formation .chapitres { gap: 0; justify-content: space-evenly; font-size: clamp(15px,4.35vw,18px); }
     .chapitres a span { display: none; }
     .formation h2 { font-size: clamp(37px,9vw,46px); }
@@ -454,20 +445,15 @@ html:has(.album[open]) { overflow: hidden; }
     .tenues .essayage { width: 75%; justify-self: end; margin-top: 12px; }
     .collectif .colonnes, .formation .transmission { grid-template-columns: 1fr; gap: 1em; }
     .collectif .exterieur { grid-template-columns: 1fr 1fr; }
-    .exterieur figure:first-child, .portraits-enfants figure:first-child { grid-column: 1 / -1; }
     .collectif .repetition { grid-template-columns: 1fr; gap: 26px; }
     .repetition figure:last-child { width: min(78%, 290px); margin-inline: auto; }
-    .repetition figure:last-child figcaption { text-align: center; }
     .formation figcaption { font-size: 15px; margin-top: 9px; }
     .formation .preparatifs { gap: 34px; grid-template-columns: 1fr; }
     .preparatifs figure { width: 84%; }
     .preparatifs figure:last-child { margin-left: auto; width: 74%; }
     .formation .transmission { gap: 26px; }
-    .effectifs ul { font-size: 15px; }
+    .effectifs ul { font-size: 15px; grid-template-columns: 1fr 1.35fr; }
     .effectifs strong { font-size: 39px; }
-    .portraits-enfants { grid-template-columns: 1fr .73fr; }
-    .portraits-enfants figure:first-child { width: 78%; justify-self: center; grid-row: auto; }
-    .portraits-enfants figure:last-child { width: 100%; }
     .expressions .chambre { gap: 16px; }
     .expressions h4 { font-size: 25px; }
     .filtres { margin-top: 20px; gap: 0 16px; }
@@ -489,7 +475,7 @@ html:has(.album[open]) { overflow: hidden; }
 @media (max-height: 460px) {
     .formation { --sommaire: 46px; }
     .album[open] { padding-block: 4px; gap: 4px; }
-    .album .legende { font-size: 15px; }
+    .album .legende:has(strong) { font-size: 15px; }
 }
 @media (prefers-reduced-motion: no-preference) {
     .formation .photo::after, .formation .descendre, .formation .chapitres a { transition: opacity .2s, color .2s, background-color .2s, box-shadow .2s; }

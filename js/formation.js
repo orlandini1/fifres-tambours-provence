@@ -34,12 +34,35 @@
         for (const audio of document.querySelectorAll('audio')) audio.pause();
     });
 
+    // Sans plages HTTP, le curseur natif peut rester bloqué même en lecture.
+    // Ne charger une copie locale qu'après démarrage et si le saut est impossible.
+    film.addEventListener('playing', async () => {
+        if (film.seekable.length && film.seekable.end(0) >= film.duration - .05) return;
+
+        const source = film.currentSrc;
+        try {
+            const response = await fetch(source);
+            if (response.status !== 200) return;
+            const data = await response.blob();
+            if (film.currentSrc !== source || film.ended) return;
+
+            // Conserver les choix faits pendant le transfert, y compris une pause.
+            const position = film.currentTime;
+            const resume = !film.paused;
+            film.src = URL.createObjectURL(data);
+            film.currentTime = position;
+            if (resume) await film.play();
+        } catch {
+            // Le flux initial ou les commandes natives restent utilisables.
+        }
+    }, { once: true });
+
     const filters = page.querySelector('.filtres');
     const groups = [...page.querySelectorAll('.pupitre')];
     for (const group of [null, ...groups]) {
         const button = document.createElement('button');
         button.type = 'button';
-        button.textContent = !group ? 'Tous' : group.id === 'anciens' ? 'Anciens' : group.querySelector('h3').textContent;
+        button.textContent = group ? group.dataset.filtre || group.querySelector('h3').textContent : 'Tous';
         button.setAttribute('aria-pressed', String(!group));
         button.addEventListener('click', () => {
             for (const item of filters.children) item.setAttribute('aria-pressed', String(item === button));

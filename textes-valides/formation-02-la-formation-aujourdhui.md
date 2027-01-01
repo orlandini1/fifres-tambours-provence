@@ -9,7 +9,7 @@ Section musicale de La Miougrano de Fréjus, les Fifres et Tambours du 1ᵉʳ R�
 - 4 tambours basses
 - 1 porte-drapeau
 - 2 porteurs de pertuisane
-- 4 Drôles de dames
+- 4 dames en costumes civils du XVIIIᵉ siècle
 
 Auxquels se joignent les enfants de la formation.
 
