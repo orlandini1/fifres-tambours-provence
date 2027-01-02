@@ -1605,3 +1605,34 @@ La phrase « La préparation de notre première représentation officielle a né
 Les directives complètes sont consignées dans [MISSION_CODEX_FORMATION_REVUE_3.md](MISSION_CODEX_FORMATION_REVUE_3.md), commit `f8880137e407806899d907eddf1bbeb5841d4abf`. Nouvelle réalisation technique et validation finale par Jérôme en attente. Aucun changement de code, de média ni de production par ChatGPT.
 
 **Confirmation complémentaire du 1er janvier 2027 :** Jérôme confirme explicitement l'autorisation de supprimer le crédit photographique apparent de Laurène Sarraco (Dream'Shoot by Mickaël V.). La réserve de la troisième mission est levée ; conserver la provenance documentaire. Jérôme transmettra la directive à Codex à sa prochaine reprise. Aucune intervention sur le code ou les médias à ce stade.
+
+## 2 janvier 2027 — La formation, troisième revue
+
+### Corrections réalisées sur `patrimoine-design-v2`
+
+- Dans `formation.html`, insertion mot pour mot de la phrase validée sur la préparation de la première représentation, juste avant le reportage dans « Une aventure collective ». Le texte est centré devant les deux photos sur ordinateur et aligné à gauche sur petit écran. Les archives restent sans date. La fondation en 2019 et la première manifestation du samedi 8 août 2020 sont inchangées.
+- La carte de Laurène Sarraco et sa légende dans la visionneuse conservent son nom et « Fifre ». **Attribution réglée** — Jérôme a confirmé le 1er janvier 2027 le retrait de la mention apparente. La provenance du portrait reste Dream'Shoot by Mickaël V. Les fichiers du portrait et de sa vignette sont intacts. Aucune autorisation complémentaire en attente pour cette revue.
+- Le lecteur natif et le bouton bordeaux pouvaient s'afficher simultanément. Dans `js/formation.js` et `css/formation.css`, le lecteur natif est seul visible avant initialisation ou sans JavaScript. Au repos, le script le masque avant de présenter la même affiche avec le bouton bordeaux. Il respecte une lecture déjà engagée ou le focus déjà placé sur le lecteur. L'activation volontaire masque le bouton et rend le lecteur visible avec le focus et ses commandes natives. Le MP4 de 27,656 s, l'affiche et la solution de repli pour les serveurs sans plages HTTP sont inchangés.
+
+### Photographies
+
+Les trois nouveaux fichiers de `images/formation/reportage/01/` sont utilisés à l'identique pour la page et l'agrandissement. Éclaircissement des ombres et des tons moyens, sur la seule composante de clarté L* de l'espace Lab, avec une courbe progressive différente par image. Aucun recadrage, aucune génération, aucune modification des personnes ni réglage de saturation. Export WebP en qualité 92.
+
+| Fichier | Dimensions | Poids en octets | Gain moyen de L* entre 10 et 50 |
+| --- | ---: | ---: | ---: |
+| `essai-drapeau-lumiere.webp` | 574 × 610 | 60 462 | +5,89 |
+| `premier-defile-lumiere.webp` | 1 151 × 580 | 178 396 | +7,98 |
+| `premiere-convivialite-lumiere.webp` | 1 208 × 1 058 | 164 278 | +7,29 |
+
+La courbe laisse les hautes lumières intactes dès L* = 82. Après compression, la variation moyenne mesurée dans cette zone va de −0,10 à −0,05 point. Les trois dérivés totalisent 403 136 octets, soit 116 406 octets de plus que les trois originaux. Les photos gardent leur chargement différé. Contrôle des empreintes des fichiers sources, dont la photographie de Rolland Peyré. Comparatif avant/après fourni séparément pour la validation.
+
+### Contrôles et limites
+
+- Comparaison de `formation.html` à `7f9ed41`, en isolant uniquement la phrase, la suppression de la mention et les six chemins d'images. Tout le reste est identique. Vérification des identifiants, des liens locaux, des dimensions et des fichiers originaux, de la syntaxe JavaScript et des différences Git.
+- Chromium 156.0.8078.79 sous Linux, écrans mobiles émulés, polices distantes non chargées. À 1 920 × 1 080, 1 440 × 900, 390 × 844 et 320 × 568, contrôle du premier chargement et du rechargement, avec et sans JavaScript. Retard volontaire du script d'au moins 1,25 s. À chaque rafraîchissement observé pendant cette transition, un seul élément de lecture visible, hauteur stable à moins d'un pixel, aucune requête MP4 avant action. Tabulation, focus visible, Entrée, transfert du focus, pause et contrôle de la légende de Laurène et des trois photos agrandies. À 390 et 1 440 px, une lecture déclenchée avant la fin du chargement du script se poursuit.
+- En HTTP 206, essai du curseur natif à la souris en 1 440 × 900 avec transfert ralenti et au toucher émulé en 390 × 844. Avance vers 20,4 s, retour vers 6,4 s, en lecture puis en pause. Position stable en pause et progression du son et de l'image décodés à la reprise. Même parcours sans JavaScript en 1 280 × 720 et 360 × 800. Sans script, le déplacement dépend de la prise en charge des plages HTTP par le serveur.
+- Simulation d'un serveur répondant en HTTP 200 sans plages avec JavaScript, en 1 440 × 900 et 390 × 844. Après transfert complet en mémoire, le curseur natif permet les mêmes déplacements dans les deux sens en lecture et en pause. Le repli peut nécessiter un second transfert. Pause à l'ouverture de la visionneuse et à la sortie de la page vérifiée.
+- Contrôles avec et sans JavaScript sur les quatre formats ci-dessus et en 1 280 × 720, 360 × 800 et 844 × 390. Aucun débordement horizontal constaté. Menu, sommaire, ancres, réduction des animations, proportions, clavier et accès direct aux photos sans JavaScript. Avec script, filtres du trombinoscope, retour à « Tous », balayage, zoom, limites des séries et restitution du focus. Les 58 agrandissements (19 vues et 39 portraits) ont été contrôlés individuellement à 390 et 1 440 px.
+- La politique réseau de l'environnement interdit l'accès HTTP direct à [la page de revue](https://fifres-tambours-provence-review.pages.dev/formation.html) (refus 403 du proxy). Le contrôle du déploiement repose sur le résultat Cloudflare Pages associé au commit sur GitHub. Les essais du lecteur sont locaux. Aucun essai sur iPhone, Android physique ou dans Safari.
+
+**Validation à obtenir de Jérôme** — apprécier la luminosité des trois photographies sur ordinateur et smartphone et confirmer le bouton unique dès le premier affichage, après rechargement et lors des déplacements dans la vidéo sur téléphone réel. La validation définitive reste ouverte. Aucune fusion ni mise en production.

@@ -156,6 +156,12 @@
     margin: 0 auto calc(var(--espace) * .55);
 }
 .collectif .colonnes p { margin: 0; }
+.collectif .preparation {
+    max-width: 74ch;
+    margin: 0 auto var(--gouttiere);
+    text-align: center;
+    text-wrap: balance;
+}
 .formation :is(.exterieur,.repetition,.preparatifs,.defile,.transmission,.effectifs,.generations,.expressions) {
     display: grid;
     gap: var(--gouttiere);
@@ -167,22 +173,29 @@
     margin: calc(var(--gouttiere) * 1.75) auto 0;
     max-width: 1150px;
 }
-.repetition .film { position: relative; background: #211a17; }
+.repetition .film { background: #211a17; }
 .repetition .lancer:not([hidden]) {
-    position: absolute;
-    inset: 0;
-    margin: auto;
     display: grid;
     place-items: center;
-    width: 68px;
-    height: 68px;
-    border-radius: 50%;
-    border: 1px solid #efd39c;
-    background: #571720e8;
+    width: 100%;
+    aspect-ratio: 612 / 1080;
+    padding: 0;
+    border: 0;
+    background: center / contain no-repeat;
     color: var(--ivoire);
     cursor: pointer;
 }
-.repetition .lancer:hover { background: #571720; }
+.repetition .lancer svg {
+    box-sizing: border-box;
+    width: 68px;
+    height: 68px;
+    padding: 17px;
+    border-radius: 50%;
+    border: 1px solid #efd39c;
+    background: #571720e8;
+}
+.repetition .lancer:hover svg { background: #571720; }
+.repetition .lancer:focus-visible { outline-color: var(--vin); }
 .formation .preparatifs {
     grid-template-columns: .94fr .664fr;
     gap: 7%;
@@ -443,6 +456,7 @@ html:has(.album[open]) { overflow: hidden; }
     .formation .tenues { grid-template-columns: 1fr; grid-template-areas: "texte" "livraison" "essayage"; }
     .tenues .essayage { width: 75%; justify-self: end; margin-top: 12px; }
     .collectif .colonnes, .formation .transmission { grid-template-columns: 1fr; gap: 1em; }
+    .collectif .preparation { text-align: left; text-wrap: pretty; }
     .collectif .exterieur { grid-template-columns: 1fr 1fr; }
     .collectif .repetition { grid-template-columns: 1fr; gap: 26px; }
     .repetition figure:last-child { width: min(78%, 290px); margin-inline: auto; }

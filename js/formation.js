@@ -21,16 +21,24 @@
     window.addEventListener('pageshow', progress);
     progress();
 
-    // Les commandes natives restent disponibles sans script.
+    // Au repos, remplacer le lecteur par son affiche pour éviter deux boutons
+    // de lecture. Respecter une interaction commencée avant le chargement du script.
     const play = page.querySelector('.lancer');
-    play.hidden = false;
+    if (film.paused && film.readyState === 0 && document.activeElement !== film) {
+        play.style.backgroundImage = `url("${film.poster}")`;
+        film.hidden = true;
+        play.hidden = false;
+    }
     play.addEventListener('click', () => {
+        play.hidden = true;
+        film.hidden = false;
         film.focus({ preventScroll: true });
-        film.play().catch(() => { play.hidden = true; });
+        film.play().catch(() => { /* Les commandes natives permettent de réessayer. */ });
     });
     window.addEventListener('pagehide', () => film.pause());
     film.addEventListener('play', () => {
         play.hidden = true;
+        film.hidden = false;
         for (const audio of document.querySelectorAll('audio')) audio.pause();
     });
 
