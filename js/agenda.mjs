@@ -7,6 +7,9 @@ const fermer = fiche.querySelector('.fermer');
 const atlas = page.querySelector('#atlas');
 const bascule = page.querySelector('.bascule');
 const onglets = [...bascule.querySelectorAll('button')];
+const annees = page.querySelector('#annees');
+const archives = page.hasAttribute('data-archives');
+const barre = page.querySelector('.filtre') || bascule;
 const mobile = matchMedia('(max-width: 860px), (max-height: 520px)');
 const demo = page.dataset.reference;
 const attente = document.querySelector('.attente')?.cloneNode(true);
@@ -31,11 +34,11 @@ function placerFiche() {
 }
 
 function rendreVisible(el, aligner = false) {
-    const haut = bascule.offsetHeight ? bascule.getBoundingClientRect().bottom : document.querySelector('.site-header').getBoundingClientRect().bottom;
+    const haut = barre.offsetHeight ? barre.getBoundingClientRect().bottom : document.querySelector('.site-header').getBoundingClientRect().bottom;
     const rect = el.getBoundingClientRect();
     const marge = el === atlas ? 0 : 10;
     const sommet = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--compact-height')) || 0)
-        + (page.querySelector('.demo')?.offsetHeight || 0) + bascule.offsetHeight;
+        + (page.querySelector('.demo')?.offsetHeight || 0) + barre.offsetHeight;
     const min = sommet + marge;
     const delta = aligner || rect.top < Math.max(haut, min)
         ? rect.top - min : Math.max(0, rect.bottom - innerHeight + marge);
@@ -99,7 +102,7 @@ function ouvrir(e, commande) {
         image.alt = e.alt;
         contenu.prepend(image);
     }
-    contenu.append(element('p', statut(e), 'statut'));
+    contenu.append(element('p', statut(e, archives), 'statut'));
     contenu.append(element('p', [e.commune, e.lieu].filter(Boolean).join(' · ')));
     const precisions = [horaires(e), e.type].filter(Boolean);
     if (precisions.length) contenu.append(element('p', precisions.join(' · ')));
@@ -110,7 +113,18 @@ function ouvrir(e, commande) {
         contenu.append(lien);
     }
     const groupe = evenements.filter(item => item.commune === e.commune);
-    if (groupe.length > 1) {
+    if (archives && groupe.length > 1) {
+        const dates = element('select');
+        dates.setAttribute('aria-label', 'Choisir une date à ' + e.commune);
+        dates.add(new Option('Les ' + groupe.length + ' dates à ' + e.commune, ''));
+        for (const item of groupe) {
+            dates.add(new Option(dateLongue(item) + ' · ' + item.titre, item.id));
+        }
+        dates.onchange = () => {
+            if (dates.value) ouvrir(groupe.find(item => item.id === dates.value));
+        };
+        contenu.append(dates);
+    } else if (groupe.length > 1) {
         const suivant = groupe[(groupe.indexOf(e) + 1) % groupe.length];
         const autre = element('button', 'Autre date à ' + e.commune);
         autre.addEventListener('click', () => ouvrir(suivant));
@@ -136,9 +150,9 @@ function afficher(liste) {
     evenements = liste;
     boutons.clear();
     page.classList.toggle('vide', !liste.length);
-    page.classList.toggle('court', liste.length > 0 && liste.length <= 2);
+    page.classList.toggle('court', !archives && liste.length > 0 && liste.length <= 2);
     if (!liste.length) {
-        frise.replaceChildren(attente || element('p', 'Aucune manifestation annoncée pour le moment.', 'attente'));
+        frise.replaceChildren(attente || element('p', archives ? 'Aucune manifestation archivée.' : 'Aucune manifestation annoncée pour le moment.', 'attente'));
         return;
     }
     const fil = element('ol');
@@ -150,19 +164,20 @@ function afficher(liste) {
         const bouton = element('button');
         bouton.setAttribute('aria-controls', 'fiche');
         bouton.setAttribute('aria-expanded', 'false');
-        bouton.setAttribute('aria-label', [dateLongue(e), e.commune, e.titre, statut(e)].join(' · '));
+        bouton.setAttribute('aria-label', [dateLongue(e), e.commune, e.titre, statut(e, archives)].join(' · '));
         const quand = element('span', null, date[0].includes('–') ? 'quand periode' : 'quand');
         if (an && an !== annee) {
             item.append(element('span', an, 'annee'));
             annee = an;
         }
-        if (liste.length <= 2 && (!e.fin || e.fin === e.debut)) {
+        if (e.debut && liste.length <= 2 && (!e.fin || e.fin === e.debut)) {
             quand.append(element('em', dateLongue(e).split(' ')[0]));
         }
         quand.append(element('strong', date[0]), date[1]);
         const quoi = element('span', null, 'quoi');
-        if (e === liste[0] && an && e.statut === 'confirmé') quoi.append(element('small', 'Prochain rendez-vous'));
-        quoi.append(element('strong', e.commune), element('span', e.titre), element('span', statut(e), 'statut'));
+        if (!archives && e === liste[0] && an && e.statut === 'confirmé') quoi.append(element('small', 'Prochain rendez-vous'));
+        quoi.append(element('strong', e.commune), element('span', e.titre));
+        if (e.statut !== 'effectué') quoi.append(element('span', statut(e, archives), 'statut'));
         bouton.append(quand, quoi);
         bouton.addEventListener('click', () => ouvrir(e, bouton));
         boutons.set(e.id, bouton);
@@ -177,16 +192,41 @@ async function lancer() {
     const reponse = await fetch(demo ? 'data/agenda-demo.json' : 'data/agenda.json');
     if (!reponse.ok) throw new Error('Données indisponibles');
     const donnees = await reponse.json();
-    function actualiser() {
-        const liste = selection(donnees, 'agenda', demo ? new Date(demo) : new Date());
-        if (frise.querySelector('ol, .attente') && liste.length === evenements.length && liste.every((e, i) => e === evenements[i])) return;
+    let corpus;
+    function filtrer() {
+        const an = annees?.value;
+        const liste = an ? corpus.filter(e => e.debut?.startsWith(an + '-')) : corpus;
         afficher(liste);
+        if (archives) {
+            const n = new Set(liste.map(e => e.commune)).size;
+            barre.querySelector('.bilan').textContent =
+                liste.length + (liste.length > 1 ? ' dates' : ' date') + ' · ' + n + (n > 1 ? ' communes' : ' commune');
+        }
         if (carte) {
-            if (page.classList.contains('vue-carte')) vue('frise');
             carte.charger(liste);
             bascule.hidden = !liste.some(e => e.position);
+            if (bascule.hidden) page.classList.remove('vue-carte');
         }
     }
+    function actualiser() {
+        const liste = selection(donnees, archives ? 'archives' : 'agenda', demo ? new Date(demo) : new Date());
+        if (corpus && liste.length === corpus.length && liste.every((e, i) => e === corpus[i])) return;
+        corpus = liste;
+        if (archives) {
+            const choix = annees.value;
+            const ans = new Set(liste.map(e => e.debut?.slice(0, 4)).filter(Boolean));
+            annees.replaceChildren(new Option('Toutes les années', ''));
+            for (const an of ans) annees.add(new Option(an, an));
+            if (ans.has(choix)) annees.value = choix;
+            barre.hidden = !liste.length;
+        }
+        filtrer();
+    }
+    annees?.addEventListener('change', () => {
+        filtrer();
+        if (page.classList.contains('vue-carte')) rendreVisible(atlas, true);
+        else window.scrollTo({ top: 0, behavior: 'instant' });
+    });
     actualiser();
     if (!demo && donnees.length) {
         setInterval(actualiser, 30000);

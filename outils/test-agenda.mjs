@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { classer, selection, dateLongue } from '../js/manifestations.mjs';
+import { classer, selection, dateLongue, statut } from '../js/manifestations.mjs';
 
 // Dates de test injectées, sans modifier l'horloge de la page.
 const evenement = Object.freeze({ statut: 'confirmé', debut: '2027-01-02' });
@@ -40,4 +40,16 @@ for (const debut of [null, '2027', '2027-05', '2027-02-29', '2027-13-01']) {
     assert.equal(classer({...option, debut}, date), null);
 }
 assert.equal(classer({ ...ete, fin: '2027-07' }, date), null);
+
+// Les Archives peuvent réunir une date échue et une prestation attestée.
+assert.equal(statut(evenement), 'Confirmé');
+assert.equal(statut(evenement, true), 'Date échue — réalisation à vérifier');
+assert.equal(statut(effectue, true), 'Effectué');
+const temoin = { statut: 'effectué', debut: '2020-08-08' };
+const historique = [temoin, ete, option, report, annulation, abandon, evenement];
+assert.deepEqual(selection(historique, 'archives', date), [evenement, temoin]);
+assert.deepEqual(selection(historique, 'agenda', date), [ete]);
+assert.deepEqual(selection(historique, 'archives', new Date('2027-07-02T22:00Z')), [ete, evenement, temoin]);
+assert.equal(classer({ ...option, fin: '2027-01-11' }, date), 'agenda');
+assert.equal(classer({ ...option, fin: '2027-01-09' }, date), null);
 console.log('Classement Agenda et Archives conforme.');

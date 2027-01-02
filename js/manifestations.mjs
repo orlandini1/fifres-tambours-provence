@@ -44,6 +44,7 @@ export function dateLongue(e) {
 }
 
 export function dateCourte(e) {
+    if (!e.debut) return ['', e.periode || ''];
     const mois = iso => jour(iso, { month: 'short' });
     const numero = iso => jour(iso, { day: 'numeric' });
     const dernier = e.fin && e.fin !== e.debut ? e.fin : null;
@@ -64,7 +65,9 @@ export function horaires(e) {
     return [e.heure && heure(e.heure), e.heureFin && (e.heure ? '' : 'Fin à ') + heure(e.heureFin)].filter(Boolean).join(' – ');
 }
 
-export function statut(e) {
+export function statut(e, archives = false) {
+    if (e.statut === 'effectué') return 'Effectué';
+    if (archives && e.statut === 'confirmé') return 'Date échue — réalisation à vérifier';
     return e.statut === 'pressenti' ? 'Pressenti — sous réserve de confirmation' : 'Confirmé';
 }
 

@@ -6,6 +6,7 @@ const ratio = 1 / Math.cos(43.5 * Math.PI / 180);
 const limiter = (n, min, max) => Math.min(max, Math.max(min, n));
 
 export async function creerCarte(cadre, ouvrir) {
+    const archives = !!cadre.closest('[data-archives]');
     const reponse = await fetch('data/carte/atlas.json');
     if (!reponse.ok) throw new Error('Fond indisponible');
     const donnees = await reponse.json();
@@ -19,7 +20,7 @@ export async function creerCarte(cadre, ouvrir) {
     const relief = document.createElement('canvas');
     const image = new Image();
     const groupes = new Map();
-    const cleGroupe = e => e.position?.join() + '/' + e.statut;
+    const cleGroupe = e => e.position?.join() + '/' + (archives ? e.commune : e.statut);
     const legende = document.createElement('div');
     legende.className = 'legende-carte';
     cadre.before(legende);
@@ -50,9 +51,16 @@ export async function creerCarte(cadre, ouvrir) {
             if (provence && largeur > 600 && points.length > 1) {
                 echelle = Math.min(echelle, largeur / 3.2, hauteur / 2.45);
             }
+            if (archives && points.length > 6) {
+                // Réserver la colonne du zoom sur les formats étroits.
+                const marge = largeur < 620 ? 52 : 0;
+                echelle = Math.min((largeur - marge - 66) / (est - ouest),
+                    Math.max(80, hauteur - 92) / ((nord - sud) * ratio), largeur / 1.65, hauteur / 1.4);
+                lon += marge / (2 * echelle);
+            }
             // Laisser de la place aux cartouches, quelle que soit l'étendue.
             lat = (sud + nord) / 2 + 11 / (echelle * ratio);
-            if (provence && largeur > 600 && hauteur > 420 && points.length > 1) lat -= .13;
+            if (provence && largeur > 600 && hauteur > 420 && points.length > 1 && !(archives && points.length > 6)) lat -= .13;
             lon += (largeur < 540 ? 0 : 10) / echelle;
         }
         dessiner();
@@ -142,6 +150,11 @@ export async function creerCarte(cadre, ouvrir) {
             !occupes.some(b => r[0] < b[2] && r[2] > b[0] && r[1] < b[3] && r[3] > b[1]);
         const marques = [];
         const noms = new Set();
+        const dense = archives && groupes.size > 6 && (largeur < 620 || hauteur < 380);
+        reperes.classList.toggle('dense', dense);
+        const taille = dense ? 32 : 44;
+        // Calculer une position proche du point source, en ménageant la place des voisins.
+        const points = archives ? [...groupes.values()].map(g => projeter(g.position)) : [];
         for (const g of groupes.values()) {
             const [px, py] = projeter(g.position);
             const bouton = g.bouton;
@@ -150,28 +163,54 @@ export async function creerCarte(cadre, ouvrir) {
             if (!visible) continue;
             // Décaler les repères trop proches, en gardant un trait vers leur position exacte.
             let x = px, y = py;
-            for (let i = 0; i < 120 && !libre([x-22,y-45,x+22,y+3]); i++) {
+            const placeLibre = () => libre([x-taille/2,y-taille-1,x+taille/2,y+3]);
+            if (archives && !placeLibre()) {
+                let meilleur = Infinity;
+                let choix = [px, py];
+                for (let i = 1; i < 700; i++) {
+                    const rayon = 7 * Math.sqrt(i);
+                    if (rayon > meilleur) break;
+                    x = px + Math.cos(i * 2.4) * rayon;
+                    y = py + Math.sin(i * 2.4) * rayon;
+                    if (!placeLibre()) continue;
+                    let cout = rayon;
+                    for (const [a,b] of points) {
+                        if (a !== px || b !== py) cout += Math.max(0, taille - Math.hypot(a-x, b-y));
+                    }
+                    if (cout < meilleur) {
+                        meilleur = cout;
+                        choix = [x, y];
+                    }
+                }
+                [x,y] = choix;
+            }
+            for (let i = 0; !archives && i < 120 && !placeLibre(); i++) {
                 x = px + Math.cos(i * 2.4) * 13 * Math.sqrt(i);
                 y = py + Math.sin(i * 2.4) * 13 * Math.sqrt(i);
             }
             if (x !== px || y !== py) {
-                ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(x,y-20);
+                ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(x,y-(dense ? 14 : 20));
                 ctx.lineWidth = 1; ctx.strokeStyle = '#70232c'; ctx.stroke();
             }
             bouton.style.left = x + 'px';
             bouton.style.top = y + 'px';
-            occupes.push([x-22,y-45,x+22,y+4]);
-            marques.push([g.liste[0].commune, x, y]);
+            occupes.push([x-taille/2,y-taille-1,x+taille/2,y+4]);
+            marques.push([g.liste[0].commune, x, y, g.liste.includes(actif)]);
             noms.add(g.liste[0].commune);
         }
         ctx.textBaseline = 'middle';
         ctx.lineJoin = 'round';
         function nom(texte, x, y, important, marque) {
             if (x < 0 || y < 0 || x > largeur || y > hauteur) return;
-            ctx.font = (important ? 'bold 16px' : '14px') + ' Georgia, serif';
+            ctx.font = (dense ? (important ? 'bold 13px' : '12px') : important ? 'bold 16px' : '14px') + ' Georgia, serif';
             const l = ctx.measureText(texte).width;
             const centre = limiter(x - l/2, 10, largeur - l - 10) - x;
             const positions = marque ? [[centre,16],[28,-19],[-l-28,-19],[centre,-57]] : [[9,0],[-l-9,0],[-l/2,15],[-l/2,-15]];
+            if (archives && marque) {
+                const pas = taille / 2 + 6;
+                positions.push([centre, 24], [centre, -taille-13], [pas,-15], [-l-pas,-15],
+                    [-l+10,16], [-10,16], [-10,-taille-13], [-l+10,-taille-13]);
+            }
             for (const [dx,dy] of positions) {
                 const a = x + dx, b = y + dy;
                 const boite = [a-4, b-10, a+l+4, b+10];
@@ -180,7 +219,7 @@ export async function creerCarte(cadre, ouvrir) {
                 ctx.strokeText(texte, a, b);
                 ctx.fillStyle = important ? '#641525' : '#443827';
                 ctx.fillText(texte, a, b);
-                occupes.push([a-20,b-19,a+l+20,b+19]);
+                occupes.push(archives && marque ? [a-6,b-11,a+l+6,b+11] : [a-20,b-19,a+l+20,b+19]);
                 if (!marque) {
                     ctx.beginPath(); ctx.arc(x, y, important ? 5 : 2.8, 0, Math.PI*2);
                     ctx.fill(); ctx.strokeStyle = '#fff7df'; ctx.lineWidth = 1.5; ctx.stroke();
@@ -188,6 +227,7 @@ export async function creerCarte(cadre, ouvrir) {
                 break;
             }
         }
+        if (archives) marques.sort((a,b) => b[3] - a[3] || b[0].length - a[0].length);
         for (const [ville,x,y] of marques) nom(ville,x,y,true,true);
         const rose = cadre.querySelector('.rose');
         const coin = [largeur-116,hauteur-136,largeur-10,hauteur-30];
@@ -248,16 +288,17 @@ export async function creerCarte(cadre, ouvrir) {
     canvas.onlostpointercapture = () => { origine = null; };
 
     function charger(liste) {
+        actif = null;
         legende.replaceChildren();
         const etats = new Set(liste.filter(e => e.position).map(e => e.statut));
-        for (const valeur of ['pressenti', 'confirmé']) {
+        for (const valeur of archives ? ['effectué', 'confirmé'] : ['pressenti', 'confirmé']) {
             if (!etats.has(valeur)) continue;
             const label = document.createElement('span');
             label.className = valeur;
-            label.textContent = statut({statut: valeur});
+            label.textContent = statut({statut: valeur}, archives);
             legende.append(label);
         }
-        legende.hidden = !etats.size;
+        legende.hidden = !etats.size || (archives && !etats.has('confirmé'));
         groupes.clear();
         reperes.replaceChildren();
         for (const e of liste) {
@@ -275,8 +316,10 @@ export async function creerCarte(cadre, ouvrir) {
             const premier = g.liste[0];
             const pressenti = premier.statut === 'pressenti';
             b.classList.toggle('pressenti', pressenti);
+            const etatsGroupe = [...new Set(g.liste.map(e => statut(e, archives)))];
+            b.classList.toggle('echue', archives && g.liste.every(e => e.statut === 'confirmé'));
             b.setAttribute('aria-label', [premier.commune, n > 1 ? n + ' manifestations' : premier.titre,
-                statut(premier), echelleLieu(premier)].filter(Boolean).join(' · '));
+                etatsGroupe.join(' / '), echelleLieu(premier)].filter(Boolean).join(' · '));
             b.title = b.getAttribute('aria-label');
             b.textContent = (pressenti ? '?' : '') + (n > 1 ? n : '');
             b.onclick = () => ouvrir(g.liste[(g.liste.indexOf(actif) + 1) % n], b);

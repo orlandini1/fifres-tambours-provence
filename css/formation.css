@@ -216,6 +216,32 @@
 .ceremonie .texte { padding-top: 2vw; }
 .ceremonie h3 { font-size: clamp(40px, 4.3vw, 67px); }
 .ceremonie figure:last-child { width: 74%; align-self: end; }
+.premiere .discours {
+    max-width: 860px;
+    margin: 0 auto calc(var(--espace) * .7);
+    color: var(--ivoire);
+    text-align: center;
+    text-wrap: balance;
+    font: italic clamp(21px, 2vw, 31px)/1.44 Georgia, serif;
+}
+.premiere .discours::before {
+    content: "";
+    display: block;
+    margin: 0 auto 1em;
+    width: 82px;
+    border-top: 1px solid var(--filet);
+}
+.premiere .discours blockquote { margin: 0; }
+.premiere .discours p {
+    margin-top: 1.3em;
+    font: 15px/1.6 Arial, sans-serif;
+    color: var(--ivoire);
+}
+.premiere .discours strong {
+    display: block;
+    font: normal 18px/1.45 Georgia, serif;
+    color: var(--or);
+}
 .premiere > figure { max-width: 1151px; margin-inline: auto; }
 .premiere .defile {
     max-width: 1151px;

@@ -441,3 +441,71 @@
     #frise .quoi strong { font-size: 21px; letter-spacing: -.025em; }
     #frise .quand em { font-size: 14px; }
 }
+
+/* Archives : le choix de l’année reste disponible dans les deux vues. */
+.agenda[data-archives] .filtre:not([hidden]) {
+    position: sticky;
+    top: var(--header-height);
+    z-index: 3;
+    background: var(--papier);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 20px auto 0;
+    max-width: 610px;
+    border-bottom: 1px solid #d6bd94;
+    padding: 5px 0;
+}
+.agenda[data-archives] select {
+    font: 18px Georgia, serif;
+    color: var(--vin);
+    background-color: var(--papier);
+    border: 0;
+    max-width: 100%;
+    min-height: 44px;
+    cursor: pointer;
+}
+.agenda .bilan { font: italic 16px Georgia, serif; color: #73512b; }
+.agenda[data-archives] #fiche select {
+    display: block;
+    margin-top: 6px;
+    background-color: transparent;
+    border-block: 1px solid #d6bd94;
+    font-size: 16px;
+    text-overflow: ellipsis;
+}
+.agenda[data-archives] #frise li > button { scroll-margin-top: 70px; }
+.agenda[data-archives] #frise li:not(:first-child) .annee { margin-top: 32px; }
+.agenda[data-archives] .reperes button.echue::before { background: #795321; }
+@media (max-width: 860px), (max-height: 520px) {
+    .agenda[data-archives] .fleur { display: flex; margin-top: 12px; }
+    .agenda[data-archives] .filtre:not([hidden]) {
+        max-width: none;
+        margin-top: 12px;
+        padding: 0 var(--bord);
+    }
+    .agenda[data-archives] .bascule:not([hidden]) {
+        margin: 0;
+        position: static;
+        border: 0;
+        gap: 14px;
+    }
+    .agenda[data-archives] .bascule button { min-width: 48px; gap: 5px; }
+    .agenda[data-archives] .bascule svg { width: 18px; height: 18px; }
+    .agenda[data-archives] .bilan { display: none; }
+    .agenda[data-archives] #annees { font-size: 16px; }
+    .agenda[data-archives] #atlas #fiche { max-height: 48%; }
+}
+@media (max-width: 380px) {
+    .agenda[data-archives] .bascule svg { display: none; }
+}
+@media (min-width: 620px) and (max-height: 520px) {
+    .agenda[data-archives] #atlas #fiche { max-height: 100%; }
+}
+.agenda[data-archives] .legende-carte .confirmé::before { background: #795321; border-color: #795321; }
+.agenda[data-archives] .reperes.dense button { width: 32px; height: 32px; font-size: 12px; padding-bottom: 4px; }
+.agenda[data-archives] .reperes.dense button::before { inset: 2px 4px 6px; }
+.agenda[data-archives] .reperes.dense button:empty::after { width: 8px; height: 8px; }
+.agenda[data-archives] .legende-carte[hidden] { display: none; }
