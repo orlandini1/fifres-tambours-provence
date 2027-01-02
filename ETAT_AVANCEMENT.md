@@ -1660,3 +1660,5 @@ Le calendrier de travail 2027 a été communiqué dans la conversation de concep
 ### 2 janvier 2027 — Orientation graphique d'Agenda et d'Archives
 
 Jérôme souhaite un Agenda très visuel, efficace et interactif, avec peu ou pas de texte superflu, en contraste avec les pages riches en contenu éditorial. Il propose de combiner une frise chronologique et une carte géographique des lieux des manifestations ; les manifestations futures relèvent d'Agenda, les manifestations passées d'Archives. Retenir cette orientation pour la conception commune. Les modalités précises (disposition, interactions, fond de carte, informations des repères, affichage mobile) restent à définir et à valider avant intervention de Codex. Aucun changement de code ni publication.
+
+Jérôme valide également le principe de synchronisation entre frise chronologique et carte géographique (sélection dans l'une répercutée dans l'autre) et le basculement entre les vues sur smartphone. Pour les Archives, la carte permettra notamment de visualiser le rayonnement géographique du régiment depuis sa création. Les modalités graphiques de réalisation restent à définir.
