@@ -1806,3 +1806,21 @@ Pour la Foire aux santons du 18 décembre 2021, Jérôme ne dispose que d'une vi
 ### 2 janvier 2027 — Archives : rectification de la date d'Entrevaux en 2022
 
 Jérôme corrige la date de la prestation d'Entrevaux initialement recensée le 14 juillet 2022 : elle a eu lieu le dimanche 10 juillet 2022, avant Le Muy du 13 juillet. Rectifier l'entrée `prestation-2022-07-14-04076` dans `data/agenda.json` ainsi que les éventuelles références et listes de secours lors de la prochaine mission Codex ; ne pas créer de doublon. Le total corrigé reste de 39 manifestations. Commencer la collecte 2022 par Entrevaux le 10 juillet. Site et code inchangés à ce stade.
+
+### 2 janvier 2027 — Archives : Entrevaux, 10 juillet 2022, sélection proposée
+
+17 photographies reçues ; Jérôme précise qu'il ne dispose pas de vidéo. Proposition de 9 photographies, en ordre narratif (chronologie exacte non vérifiée), à valider :
+
+| Ordre | Repère de travail (pas une légende publique) | Fichier source |
+|---|---|---|
+| 1 | Pont, formation et citadelle, couverture proposée | 470589378_893127562809344_6814015569900642151_n.webp |
+| 2 | Porte-drapeau dans les ruelles | 904704335_1418795646909197_2379818373981534827_n.webp |
+| 3 | Fifres en défilé dans le village | 904965625_1418795566909205_6617738278014189268_n.webp |
+| 4 | Musiciens jouant devant le public | 470521843_893127416142692_6985642635371932651_n.webp |
+| 5 | Formation sur les marches, tambours et drapeau | 470561061_893128456142588_7174390907192463038_n.webp |
+| 6 | Pupitre des fifres devant la porte d'Italie | 470680288_893128522809248_6517542683720765116_n.webp |
+| 7 | Sept tambours avec leurs instruments | 905457355_1418795046909257_5517309868230029464_n.webp |
+| 8 | Dames en costumes civils du XVIIIe siècle et musiciens | 470568424_893127649476002_7547891467320101799_n.jpg |
+| 9 | Enfants de la formation | 470585743_893127759475991_3775214761669670875_n.jpg |
+
+Écarter les vues redondantes. Originaux dans la Bibliothèque ; aucune retouche ni modification de code. Sélection et ordre en attente de validation de Jérôme.
