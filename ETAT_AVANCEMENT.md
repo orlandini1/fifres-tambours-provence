@@ -1824,3 +1824,7 @@ Jérôme corrige la date de la prestation d'Entrevaux initialement recensée le 
 | 9 | Enfants de la formation | 470585743_893127759475991_3775214761669670875_n.jpg |
 
 Écarter les vues redondantes. Originaux dans la Bibliothèque ; aucune retouche ni modification de code. Jérôme valide les neuf photographies, leur ordre narratif et la couverture (plan le plus large du pont et de la citadelle).
+
+### 2 janvier 2027 — Archives : Le Muy, 13 juillet 2022
+
+Jérôme confirme ne disposer d'aucune photographie ni vidéo pour cette manifestation. Conserver la prestation dans la frise et la carte, sans galerie ni média de substitution. Collecte terminée pour cette date ; prochaine manifestation : Fête du raisin, Fréjus, vendredi 5 août 2022. Aucun changement de code.
