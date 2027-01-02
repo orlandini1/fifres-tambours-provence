@@ -1,0 +1,58 @@
+[
+  {
+    "id": "demo-remparts", "titre": "La ronde des remparts", "commune": "Avignon",
+    "debut": "2027-03-20", "heure": "15:30", "heureFin": "17:00",
+    "type": "Défilé", "lieu": "Place du Palais", "statut": "confirmé",
+    "position": [4.80892, 43.94834], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-port", "titre": "Les musiques du port", "commune": "Toulon",
+    "debut": "2027-05-15", "fin": "2027-05-16", "horaires": "Samedi à 16 h et dimanche à 10 h",
+    "type": "Défilés", "statut": "confirmé",
+    "position": [5.92836, 43.12442], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-cours", "titre": "Sérénade dans les cours", "commune": "Grasse",
+    "debut": "2027-06-26", "heure": "18:00", "type": "Orchestre de chambre", "statut": "pressenti", "annonce": true,
+    "position": [6.92537, 43.65783], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-places", "titre": "De place en place", "commune": "Avignon",
+    "debut": "2027-09-11", "type": "Défilé", "statut": "confirmé",
+    "position": [4.80892, 43.94834], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-vergers", "titre": "La ronde des vergers", "commune": "Manosque",
+    "debut": "2027-10-17", "statut": "confirmé",
+    "position": [5.78688, 43.82883], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-lanternes", "titre": "Les lanternes de l’hiver", "commune": "Sisteron",
+    "debut": "2027-12-11", "statut": "confirmé",
+    "position": [5.94643, 44.19002], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-automne", "titre": "Les rencontres d’automne", "commune": "Digne-les-Bains",
+    "periode": "Automne 2027 · date à préciser", "statut": "confirmé",
+    "position": [6.23199, 44.09252], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-collines", "titre": "L’écho des collines", "commune": "Aix-en-Provence",
+    "exception": "reportée", "statut": "confirmé",
+    "position": [5.44973, 43.5283], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-passee", "titre": "La marche du solstice", "commune": "Lyon",
+    "debut": "2026-12-19", "statut": "confirmé",
+    "position": [4.84789, 45.74906], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-effectuee", "titre": "L’aubade des jardins", "commune": "Arles",
+    "debut": "2026-09-13", "statut": "effectué",
+    "position": [4.63031, 43.67681], "source": "GeoNames", "precision": "commune"
+  },
+  {
+    "id": "demo-annulee", "titre": "Pas cadencés", "commune": "Nice",
+    "debut": "2027-01-30", "exception": "annulée", "statut": "confirmé"
+  }
+]

@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "miramas-racino-2027",
+    "titre": "Racino e Jitello",
+    "commune": "Miramas",
+    "debut": "2027-05-02",
+    "statut": "pressenti",
+    "annonce": true,
+    "position": [5.01398, 43.58412],
+    "precision": "commune",
+    "source": "IGN ADMIN EXPRESS COG 2018, commune 13063, centroïde"
+  },
+  {
+    "id": "colmars-fete-1700-2027",
+    "titre": "Fête 1700",
+    "commune": "Colmars-les-Alpes",
+    "debut": "2027-06-12",
+    "statut": "pressenti",
+    "annonce": true,
+    "position": [6.66171, 44.17241],
+    "precision": "commune",
+    "source": "IGN ADMIN EXPRESS COG 2018, commune 04061, centroïde"
+  }
+]
