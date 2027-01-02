@@ -1758,3 +1758,25 @@ Mission [MISSION_CODEX_ARCHIVES_V1_ET_COMPLEMENTS.md](MISSION_CODEX_ARCHIVES_V1_
 Jérôme valide le rendu sur smartphone et ordinateur après les deux compléments (La Garde dans le Var et nouvelle illustration des fifres à dix trous). Conserver le graphisme, l’ergonomie et la cartographie appréciés ; validation de cette étape de revue, distincte de l’autorisation de publication finale.
 
 Jérôme souhaite enrichir les Archives par l’accès à une galerie de photographies à partir du repère d’une ville lorsque l’on consulte une année. Proposition de conception à examiner : accès également par la frise, aperçu et bouton « Voir la galerie » dans la fiche de la manifestation, galerie agrandissable avec navigation entre les images ; distinguer les différentes manifestations d’une même commune dans une même année. Les associations date–manifestation–photographies restent à établir à partir des ressources existantes et à valider avec Jérôme. Ne pas attribuer une photographie à une manifestation sans identification certaine. Aucune intervention sur le code ni nouvelle mission Codex à ce stade.
+### 2 janvier 2027 — Archives : sélection photographique validée, Fréjus, 8 août 2020
+
+Jérôme a terminé la collecte de cette manifestation (26 photographies candidates supplémentaires). Il valide une galerie resserrée de 12 photographies, dont 8 nouvelles et 4 déjà présentes sur le site, et leur ordre ci-dessous. Couverture proposée : série 1, photo 2. Les originaux des nouvelles photographies sont dans la Bibliothèque ; réutiliser les fichiers du site sans duplication pour les quatre autres. Les numéros des séries correspondent à l'ordre des envois dans la conversation.
+
+| Ordre | Sujet / repère de travail (pas une légende publique) | Fichier source |
+|---|---|---|
+| 1 | Départ du défilé devant le buste de l'abbé Sieyès | images/formation/reportage/01/premier-defile-lumiere.webp |
+| 2 | Fifres et tambours en défilé (série 1, photo 2 ; couverture proposée) | P1080025(1).webp |
+| 3 | Les cinq tambours (série 1, photo 4) | P1080032.webp |
+| 4 | Musiciens devant les anciennes pierres de Fréjus (série 2, photo 3) | 117590866_1613806822113115_2443102219787344299_o.webp |
+| 5 | Vue d'ensemble de la cérémonie (série 1, photo 8) | P1080053.webp |
+| 6 | Remise du drapeau | images/formation/reportage/01/remise-drapeau.webp |
+| 7 | Drapeau déployé (série 1, photo 12) | P1080059 - 2(1).webp |
+| 8 | Drapeau du régiment et bannière des Amis de Saint-François de Paule (série 1, photo 16) | P1080072 - Copie.webp |
+| 9 | Bénédiction du drapeau | images/formation/reportage/01/benediction-drapeau.webp |
+| 10 | Fifres dans la cathédrale (série 1, photo 18) | 117431846_10218185211966965_2099120812047441197_o(1).webp |
+| 11 | Formation en nocturne (série 2, photo 1) | P1080106.webp |
+| 12 | Jérôme Orlandini et Rolland Peyré | images/formation/reportage/01/rolland-peyre.webp |
+
+Jérôme confirme l'ordre chronologique hormis la photographie de Rolland Peyré, prise avant le défilé et placée volontairement en conclusion. Précision factuelle de Jérôme : la bannière visible sur la photo 16 appartient aux Amis de Saint-François de Paule, présents avec des bravadeurs qui ont tiré des salves de mousqueterie. Ne pas l'appeler bannière de Fréjus.
+
+Orientation éditoriale demandée : privilégier un récit de la journée plutôt que des légendes décrivant chaque image ; ne conserver une légende ponctuelle que si elle apporte un renseignement utile. Le texte du récit reste à proposer et à valider. Les descriptions du tableau servent uniquement à identifier les fichiers. Poursuivre la collecte dans l'ordre des manifestations à partir du 13 juillet 2021, Le Muy. Pas de modification du code ni de nouvelle mission Codex à ce stade.
