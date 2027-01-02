@@ -58,6 +58,27 @@
     max-width: min(280px, 42svh);
 }
 .design-v2 #instruments .instrument-layout a { scroll-margin-top: 85px; }
+/* Présenter les deux fifres en entier sans réencoder la photographie verticale. */
+#instruments .fifres-dix-trous {
+    position: relative;
+    aspect-ratio: 2048 / 579;
+    overflow: hidden;
+}
+#instruments .fifres-dix-trous img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(100% * 579 / 2048);
+    transform: translate(-50%, -50%) rotate(-90deg);
+}
+@container (orientation: landscape) {
+    .pat-viewer .viewer-stage img[src$="/fifre_healy_3.webp"] {
+        position: absolute;
+        width: min(100cqh, 100cqw * var(--ratio));
+        max-height: none;
+        transform: rotate(-90deg);
+    }
+}
 @media (max-width: 760px) {
     .design-v2 #instruments .instrument-layout {
         grid-template-columns: minmax(0, 1fr);

@@ -247,7 +247,10 @@
     "titre": "Obtention du label Félibrige",
     "commune": "La Garde",
     "debut": "2025-05-18",
-    "statut": "effectué"
+    "statut": "effectué",
+    "position": [6.01929, 43.12678],
+    "precision": "commune",
+    "source": "IGN ADMIN EXPRESS COG 2018, commune 83062, centroïde"
   },
   {
     "id": "prestation-2025-06-29-13108",
