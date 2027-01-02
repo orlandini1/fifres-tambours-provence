@@ -1787,4 +1787,4 @@ En complément des 12 photographies déjà validées, Jérôme valide le choix d
 
 ### 2 janvier 2027 — Archives : Le Muy, 13 juillet 2021
 
-Jérôme confirme l'absence de photographies pour cette manifestation et sélectionne comme unique média la vidéo `le_muy_2021.mp4` (Bibliothèque, identifiant `libfile_fde3_f-b245978a2f28819188bce14bdeba6b40_e1e7686d8cd081918ba8405517346178`). Découpage à définir avec Jérôme avant intégration ; version finale en attente. Aucun changement de code ni nouvelle mission Codex.
+Jérôme confirme l'absence de photographies pour cette manifestation et propose comme unique média candidat la vidéo `le_muy_2021.mp4` (Bibliothèque, identifiant `libfile_fde3_f-b245978a2f28819188bce14bdeba6b40_e1e7686d8cd081918ba8405517346178`). Sélection à confirmer par Jérôme après examen, puis éventuel découpage à définir avant intégration. Aucun changement de code ni nouvelle mission Codex.
