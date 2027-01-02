@@ -1790,3 +1790,7 @@ En complément des 12 photographies déjà validées, Jérôme valide le choix d
 Jérôme confirme l'absence de photographies pour cette manifestation et propose comme unique média candidat la vidéo `le_muy_2021.mp4` (Bibliothèque, identifiant `libfile_fde3_f-b245978a2f28819188bce14bdeba6b40_e1e7686d8cd081918ba8405517346178`). Sélection à confirmer par Jérôme après examen, puis éventuel découpage à définir avant intégration. Aucun changement de code ni nouvelle mission Codex.
 
 Jérôme a raccourci lui-même la vidéo et transmet `le_muy_2021_2.mp4` (Bibliothèque, identifiant `libfile_fde3_f-3371a834009c8191afc5f5088a4c5906_e1e7686d8cd081918ba8405517346178`). Jérôme confirme cette version raccourcie comme unique média de la manifestation ; aucune autre coupe demandée. Aucun changement de code.
+
+### 2 janvier 2027 — Archives : Fréjus, Fête du raisin, 6 août 2021
+
+Jérôme transmet les deux seuls documents dont il dispose pour cette manifestation : une photographie de groupe (`230797540_1905546869604943_8220949202030097742_n.webp`, Bibliothèque `libfile_fde3_f-eddf46460d6081919e8de7512e50432c_e1e7686d8cd081918ba8405517346178`) et la vidéo `frejus_2021.mp4` (Bibliothèque `libfile_fde3_f-c85ff3a242f481918ba71725a8662aee_e1e7686d8cd081918ba8405517346178`, 4 min 05 s, 1920 × 1080). Proposition : conserver la photo et une version raccourcie de la vidéo (prestation nocturne devant la mairie et défilé ; alternance de plans horizontaux et verticaux). Sélection et découpage à confirmer par Jérôme ; aucune modification des fichiers ni du code.
