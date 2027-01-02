@@ -1705,3 +1705,5 @@ Jérôme a transmis trois PDF d'une page conservés dans la Bibliothèque, origi
 - Doc. 04 : déroulement annoncé de la Fête du raisin, messe de bénédiction puis retraite aux flambeaux et programme du lendemain. Intérêt documentaire pour la chronologie de la journée inaugurale, sans assimiler le programme annoncé à une preuve d'exécution. Moins pertinent pour une publication autonome.
 
 Les trois documents sont répertoriés, sans intégration au site, publication, retouche des pages validées ou nouvelle mission Codex. L'attribution, la date correspondant précisément au dossier et l'autorisation de diffusion restent à valider.
+
+Jérôme approuve le principe d'un extrait du discours présenté entre guillemets, dans l'esprit des citations de Rousseau et de Grétry déjà présentes sur le site. Proposition d'extrait à lui soumettre : « Sans le savoir, nos musiciens et musiciennes défendaient et développaient un savoir faire particulier, une pratique propre alliant la rigueur militaire à la gaieté provençale. » Le choix exact, l'attribution et la disposition restent à valider avant ajout à La formation. Aucun changement de texte validé, aucune mission Codex.
