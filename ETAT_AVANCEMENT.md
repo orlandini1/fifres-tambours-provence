@@ -1784,3 +1784,7 @@ Orientation éditoriale demandée : privilégier un récit de la journée plutô
 ### 2 janvier 2027 — Archives : vidéo validée, Fréjus, 8 août 2020
 
 En complément des 12 photographies déjà validées, Jérôme valide le choix d'une seule vidéo de défilé. Il a lui-même effectué le découpage du fichier initial `defile_04.mp4` et transmet la version définitive à retenir : `defile_04(1).mp4` (Bibliothèque, identifiant `libfile_fde3_f-d0c0ba02701c819181756d019be22e19_e1e7686d8cd081918ba8405517346178`). Utiliser cette version et non le fichier initial ; ne pas la redécouper sans accord explicite. Lecture à la demande avec son original. Les 12 photographies et leur ordre restent inchangés. Le récit de la journée reste à valider avant intégration. Aucune intervention sur le code ni nouvelle mission Codex à ce stade.
+
+### 2 janvier 2027 — Archives : Le Muy, 13 juillet 2021
+
+Jérôme confirme l'absence de photographies pour cette manifestation et sélectionne comme unique média la vidéo `le_muy_2021.mp4` (Bibliothèque, identifiant `libfile_fde3_f-b245978a2f28819188bce14bdeba6b40_e1e7686d8cd081918ba8405517346178`). Découpage à définir avec Jérôme avant intégration ; version finale en attente. Aucun changement de code ni nouvelle mission Codex.
