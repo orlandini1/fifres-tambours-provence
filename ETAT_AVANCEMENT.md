@@ -1823,4 +1823,4 @@ Jérôme corrige la date de la prestation d'Entrevaux initialement recensée le 
 | 8 | Dames en costumes civils du XVIIIe siècle et musiciens | 470568424_893127649476002_7547891467320101799_n.jpg |
 | 9 | Enfants de la formation | 470585743_893127759475991_3775214761669670875_n.jpg |
 
-Écarter les vues redondantes. Originaux dans la Bibliothèque ; aucune retouche ni modification de code. Sélection et ordre en attente de validation de Jérôme.
+Écarter les vues redondantes. Originaux dans la Bibliothèque ; aucune retouche ni modification de code. Jérôme valide les neuf photographies, leur ordre narratif et la couverture (plan le plus large du pont et de la citadelle).
